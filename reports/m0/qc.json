@@ -1,0 +1,219 @@
+{
+  "milestone": "M0",
+  "calibration_status": "uncalibrated",
+  "overall_passed": false,
+  "frames_generated": 141,
+  "physics_failures": 0,
+  "nan_frames": 0,
+  "mean_physics_step_wall_s": 0.016858401431402725,
+  "render_times_s": {
+    "frame_0": 1.098,
+    "frame_70": 0.311
+  },
+  "tests": [
+    {
+      "name": "pyuipc CUDA diagnostics",
+      "threshold": "exit_code == 0 and CUDA engine probe OK",
+      "actual": "exit_code=0",
+      "passed": true
+    },
+    {
+      "name": "Minimal FEM contact run (140 steps)",
+      "threshold": "0 failed steps, 0 NaNs, min_gap > 0 m",
+      "actual": "failed=0, nan=0, min_gap=1.319e-08 m",
+      "passed": true
+    },
+    {
+      "name": "Physics reproducibility (2 fresh runs)",
+      "threshold": "max |dx| <= 1.0e-07 m",
+      "actual": "surface_max=4.419e-06 m, bitwise=False",
+      "passed": false
+    },
+    {
+      "name": "Headless Blender Cycles GPU render",
+      "threshold": "GPU backend active (OPTIX/CUDA), exit 0",
+      "actual": "backend=OPTIX, device=NVIDIA GeForce RTX 5090 Laptop GPU",
+      "passed": true
+    },
+    {
+      "name": "NPZ -> Blender vertex round-trip",
+      "threshold": "max |dx| <= 1.0e-8 m, identical vertex/tri counts",
+      "actual": "max_err=2.327e-10 m, topo_ok=True",
+      "passed": true
+    },
+    {
+      "name": "Render reproducibility (2 fresh Blender runs)",
+      "threshold": "PSNR >= 50.0 dB, within-1 >= 0.999",
+      "actual": "PSNR=inf dB, within_1=1.000000",
+      "passed": true
+    }
+  ],
+  "stage_status": {
+    "s00_system_info": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s00_system_info.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s00_system_info.py",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\system_info.json",
+        "--workspace",
+        "D:\\Desktop\\projects\\segment_gaussian",
+        "--wsl-info",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\wsl_info.json",
+        "--pip-freeze",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\pip_freeze.txt",
+        "--blender",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.tools\\blender-5.2.5-windows-x64\\blender.exe",
+        "--repro-cmd",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\run_m0.py --blender dualtac_twin\\.tools\\blender-5.2.5-windows-x64\\blender.exe --out dualtac_twin\\reports\\m0 --runs dualtac_twin\\runs"
+      ]
+    },
+    "s01_uipc_doctor": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s01_uipc_doctor.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "-m",
+        "uipc",
+        "doctor",
+        "--probe-cuda"
+      ]
+    },
+    "s02_uipc_api_inventory": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s02_uipc_api_inventory.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s02_uipc_api_inventory.py",
+        "--json-out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\api_inventory.json",
+        "--md-out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\api_inventory.md"
+      ]
+    },
+    "s03_minimal_fem": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s03_minimal_fem.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s03_minimal_fem.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m0_minimal.yaml",
+        "--out-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\main",
+        "--run-id",
+        "m0_minimal_main"
+      ]
+    },
+    "s04_physics_repro": {
+      "returncode": 1,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s04_physics_repro.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s04_physics_repro.py",
+        "--python",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "--s03-script",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s03_minimal_fem.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m0_minimal.yaml",
+        "--run-a-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\repro_a",
+        "--run-b-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\repro_b",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\physics_repro.json",
+        "--max-diff-threshold",
+        "1.0e-7"
+      ]
+    },
+    "s05_blender_render": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s05_blender_render.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.tools\\blender-5.2.5-windows-x64\\blender.exe",
+        "-b",
+        "--factory-startup",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s05_blender_render.py",
+        "--",
+        "--npz",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\main\\surface_frames.npz",
+        "--out-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0",
+        "--frames",
+        "0",
+        "70",
+        "--seed",
+        "42",
+        "--samples",
+        "64",
+        "--device-pref",
+        "OPTIX",
+        "--roundtrip-json",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\blender_render.json",
+        "--tag",
+        "m0_render"
+      ]
+    },
+    "s06a_blender_repro_render": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s06a_blender_repro_render.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.tools\\blender-5.2.5-windows-x64\\blender.exe",
+        "-b",
+        "--factory-startup",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s05_blender_render.py",
+        "--",
+        "--npz",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\main\\surface_frames.npz",
+        "--out-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\blender_repro",
+        "--frames",
+        "70",
+        "--seed",
+        "42",
+        "--samples",
+        "64",
+        "--device-pref",
+        "OPTIX",
+        "--roundtrip-json",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\blender_repro\\blender_render_b.json",
+        "--tag",
+        "m0_repro_b"
+      ]
+    },
+    "s06b_render_repro_cmp": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s06b_render_repro_cmp.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s06_render_repro.py",
+        "--img-a",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\m0_render_frame_0070.png",
+        "--img-b",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\blender_repro\\m0_repro_b_frame_0070.png",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\render_repro.json"
+      ]
+    },
+    "s07_asset_inventory": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\logs\\s07_asset_inventory.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\s07_asset_inventory.py",
+        "--workspace",
+        "D:\\Desktop\\projects\\segment_gaussian",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\asset_inventory.json"
+      ]
+    }
+  }
+}

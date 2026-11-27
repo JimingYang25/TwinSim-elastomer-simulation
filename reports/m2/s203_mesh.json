@@ -1,0 +1,76 @@
+{
+  "meshes": {
+    "coarse": {
+      "n_verts": 34170,
+      "n_tets": 180576,
+      "n_film_tets": 13920,
+      "n_gel_tets": 166656,
+      "min_tet_vol_m3": 2.1213203435596342e-12,
+      "max_tet_vol_m3": 9.52798097707706e-10,
+      "min_edge_len_m": 8.000000000000021e-05,
+      "max_edge_len_m": 0.0030987429173948756,
+      "max_aspect_ratio": 13.832182811384659,
+      "median_aspect_ratio": 2.2620236676032976,
+      "min_dihedral_deg": 2.5192693350435786,
+      "total_area_m2": 0.0016000000000000003,
+      "interior_hanging_edges": 0,
+      "duplicate_verts": 0,
+      "npz_path": "dualtac_twin\\runs\\m2\\meshes\\mesh_coarse.npz"
+    },
+    "medium": {
+      "n_verts": 92411,
+      "n_tets": 497520,
+      "n_film_tets": 40536,
+      "n_gel_tets": 456984,
+      "min_tet_vol_m3": 7.97822751028068e-13,
+      "max_tet_vol_m3": 4.79415409904323e-10,
+      "min_edge_len_m": 8.000000000000021e-05,
+      "max_edge_len_m": 0.0025133722710272014,
+      "max_aspect_ratio": 10.023635638202201,
+      "median_aspect_ratio": 2.605291069856563,
+      "min_dihedral_deg": 3.5493025922511205,
+      "total_area_m2": 0.0016000000000000003,
+      "interior_hanging_edges": 0,
+      "duplicate_verts": 0,
+      "npz_path": "dualtac_twin\\runs\\m2\\meshes\\mesh_medium.npz"
+    },
+    "fine": {
+      "n_verts": 167775,
+      "n_tets": 927696,
+      "n_film_tets": 53976,
+      "n_gel_tets": 873720,
+      "min_tet_vol_m3": 6.703011780515394e-13,
+      "max_tet_vol_m3": 4.838488473799674e-10,
+      "min_edge_len_m": 8.000000000000021e-05,
+      "max_edge_len_m": 0.002471160682313128,
+      "max_aspect_ratio": 11.08999418040882,
+      "median_aspect_ratio": 2.4011969254639323,
+      "min_dihedral_deg": 3.1846718414336634,
+      "total_area_m2": 0.0016,
+      "interior_hanging_edges": 0,
+      "duplicate_verts": 0,
+      "npz_path": "dualtac_twin\\runs\\m2\\meshes\\mesh_fine.npz"
+    }
+  },
+  "checks": [
+    {
+      "name": "Conforming mesh QC (coarse)",
+      "threshold": "dup=0, hang=0, area=1.6e-3, min_vol>0",
+      "actual": "verts=34170, tets=180576, film_tets=13920, min_vol=2.121e-12, max_ar=13.83, min_dih=2.52deg",
+      "passed": true
+    },
+    {
+      "name": "Conforming mesh QC (medium)",
+      "threshold": "dup=0, hang=0, area=1.6e-3, min_vol>0",
+      "actual": "verts=92411, tets=497520, film_tets=40536, min_vol=7.978e-13, max_ar=10.02, min_dih=3.55deg",
+      "passed": true
+    },
+    {
+      "name": "Conforming mesh QC (fine)",
+      "threshold": "dup=0, hang=0, area=1.6e-3, min_vol>0",
+      "actual": "verts=167775, tets=927696, film_tets=53976, min_vol=6.703e-13, max_ar=11.09, min_dih=3.18deg",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

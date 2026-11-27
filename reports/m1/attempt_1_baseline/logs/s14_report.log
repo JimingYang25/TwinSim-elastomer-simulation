@@ -1,0 +1,21 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m1\s14_m1_report.py --out-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1 --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m1
+EXIT: 1
+
+--- STDOUT ---
+
+--- STDERR ---
+Traceback (most recent call last):
+  File "D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m1\s14_m1_report.py", line 369, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m1\s14_m1_report.py", line 36, in main
+    s10 = json.loads((out / "s10_constitutive.json").read_text(encoding="utf-8"))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\21327\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\21327\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s10_constitutive.json'
+

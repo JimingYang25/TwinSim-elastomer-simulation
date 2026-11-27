@@ -1,0 +1,68 @@
+{
+  "pyuipc_version": "0.0.29",
+  "gel": {
+    "E_target_pa": 100000.0,
+    "nu_target": 0.45,
+    "E_measured_pa": 99999.9999999993,
+    "nu_measured": 0.4499999999999894,
+    "E_rel_err": 6.984919309616089e-15,
+    "nu_abs_err": 1.0602629885170245e-14,
+    "pk1_equilibrium_rel_err": 1.8125428468617471e-13,
+    "pyuipc_version": "0.0.29"
+  },
+  "polymer_film": {
+    "E_target_pa": 2000000000.0,
+    "nu_target": 0.38,
+    "E_measured_pa": 1999999999.9999444,
+    "nu_measured": 0.37999999999996154,
+    "E_rel_err": 2.7775764465332032e-14,
+    "nu_abs_err": 3.8469227803261674e-14,
+    "pk1_equilibrium_rel_err": 2.227252650223715e-13,
+    "pyuipc_version": "0.0.29"
+  },
+  "checks": [
+    {
+      "name": "pyuipc version lock (0.0.29 pre-Oct-19-2026 SNH mapping)",
+      "threshold": "== 0.0.29",
+      "actual": "0.0.29",
+      "passed": true
+    },
+    {
+      "name": "Gel SNH regression E_eff",
+      "threshold": "rel_err <= 0.005",
+      "actual": "100000.00 Pa (target=1.00e+05, rel_err=6.985e-15)",
+      "passed": true
+    },
+    {
+      "name": "Gel SNH regression nu_eff",
+      "threshold": "abs_err <= 0.002",
+      "actual": "0.450000 (target=0.45, abs_err=1.060e-14)",
+      "passed": true
+    },
+    {
+      "name": "Gel NumPy PK1 equilibrium",
+      "threshold": "<= 1.0e-05",
+      "actual": "1.813e-13",
+      "passed": true
+    },
+    {
+      "name": "Polymer Film SNH regression E_eff",
+      "threshold": "rel_err <= 0.005",
+      "actual": "2000000000.00 Pa (target=2.00e+09, rel_err=2.778e-14)",
+      "passed": true
+    },
+    {
+      "name": "Polymer Film SNH regression nu_eff",
+      "threshold": "abs_err <= 0.002",
+      "actual": "0.380000 (target=0.38, abs_err=3.847e-14)",
+      "passed": true
+    },
+    {
+      "name": "Polymer Film NumPy PK1 equilibrium",
+      "threshold": "<= 1.0e-05",
+      "actual": "2.227e-13",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,115 @@
+{
+  "contact_gradient_validation_status": "unvalidated",
+  "failed_steps": 0,
+  "dt2_ratio": 3.9977084333562507,
+  "dt2_ratio_rel_err": 0.0005728916609373247,
+  "dt_force_invariance_rel_err": 0.000572891660937358,
+  "mean_coulomb_ratio_steady": 0.4871052386080002,
+  "coulomb_rel_err": 0.025789522783999597,
+  "hold_end": {
+    "step": 50,
+    "t_s": 0.5,
+    "cmd_dx_m": 0.0,
+    "actual_dx_m": -8.563497223149759e-11,
+    "cmd_dz_m": -0.0006,
+    "actual_dz_m": -0.0005994251807544273,
+    "F_ind_x_N": -9.568691118436344e-05,
+    "F_ind_z_N": 0.4783442843304592,
+    "F_ind_norm_x_N": -0.000503221021740654,
+    "F_ind_norm_z_N": 0.4783437876811166,
+    "F_ind_fric_x_N": 0.0004075341105562905,
+    "F_ind_fric_z_N": 4.966493425892863e-07,
+    "F_gel_x_N": 9.568691118436583e-05,
+    "F_gel_z_N": -0.4783442843304593,
+    "R_base_x_N": -5.4819700130133344e-05,
+    "R_base_z_N": 0.48358107456560356,
+    "coulomb_ratio": 0.0002000377433552841,
+    "free_eq_rel": 0.002247343601836754,
+    "free_sum_eq_rel": 0.0001223753024025795,
+    "base_eq_rel": 2.0219196165581277,
+    "act_react_rel": 1.419169816974202e-16,
+    "wall_s": 0.015998
+  },
+  "slide_end": {
+    "step": 100,
+    "t_s": 1.0,
+    "cmd_dx_m": 0.0015,
+    "actual_dx_m": 0.0014995050644655617,
+    "cmd_dz_m": -0.0006,
+    "actual_dz_m": -0.0005994704336811332,
+    "F_ind_x_N": -0.20530016225891803,
+    "F_ind_z_N": 0.4407616170082568,
+    "F_ind_norm_x_N": 0.0029077500360969377,
+    "F_ind_norm_z_N": 0.4293808613954103,
+    "F_ind_fric_x_N": -0.20820791229501498,
+    "F_ind_fric_z_N": 0.011380755612846509,
+    "F_gel_x_N": 0.2053001622589181,
+    "F_gel_z_N": -0.4407616170082565,
+    "R_base_x_N": -0.20532700747916607,
+    "R_base_z_N": 0.4459670547649871,
+    "coulomb_ratio": 0.465785028316275,
+    "free_eq_rel": 0.0001241411137673182,
+    "free_sum_eq_rel": 0.0001151359322713788,
+    "base_eq_rel": 2.0195327430076806,
+    "act_react_rel": 5.746198394302454e-16,
+    "wall_s": 0.232767
+  },
+  "csv_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\force_val\\force_validation.csv",
+  "checks": [
+    {
+      "name": "Vertex partitioning (0 unassigned contact verts)",
+      "threshold": "== 0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "name": "Global action-reaction balance (all 100 steps)",
+      "threshold": "<= 1.0e-10",
+      "actual": "5.746e-16",
+      "passed": true
+    },
+    {
+      "name": "Sign & +N/+F separation (press & +X slide)",
+      "threshold": "F_ind_z>0, F_ind_x<0, |F_fric_x|>|F_norm_x|",
+      "actual": "hold_Fz=+0.4783 N, slide_Fx=-0.2053 N (fric=-0.2082, norm=+0.0029)",
+      "passed": true
+    },
+    {
+      "name": "dt^2 scaling ratio (Hertz med dt=0.01 vs 0.005)",
+      "threshold": "|ratio - 4.0|/4.0 <= 0.02",
+      "actual": "ratio=3.99771 (rel_err=5.7289e-04)",
+      "passed": true
+    },
+    {
+      "name": "Physical force invariance across dt",
+      "threshold": "rel_diff <= 0.02",
+      "actual": "5.7289e-04",
+      "passed": true
+    },
+    {
+      "name": "Independent FEM normal equilibrium (hold step 50)",
+      "threshold": "free <= 0.01, base <= 0.01",
+      "actual": "free=2.247e-03, base=2.022e+00",
+      "passed": false
+    },
+    {
+      "name": "Independent FEM tangential+normal equilibrium (slide step 100)",
+      "threshold": "free <= 0.01, base <= 0.01",
+      "actual": "free=1.241e-04, base=2.020e+00",
+      "passed": false
+    },
+    {
+      "name": "Dynamic Coulomb friction ratio (steps 75-100)",
+      "threshold": "|ratio - 0.5|/0.5 <= 0.1",
+      "actual": "mean=0.4871 (rel_err=0.0258)",
+      "passed": true
+    },
+    {
+      "name": "Analytical Hertz fine force agreement",
+      "threshold": "<= 0.05",
+      "actual": "0.0351",
+      "passed": true
+    }
+  ],
+  "passed": false
+}

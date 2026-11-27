@@ -1,0 +1,21 @@
+{
+  "img_a": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\m0_render_frame_0070.png",
+  "img_b": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\blender_repro\\m0_repro_b_frame_0070.png",
+  "shape": [
+    480,
+    640,
+    3
+  ],
+  "bitwise_identical": true,
+  "mse": 0.0,
+  "psnr_db": 999.0,
+  "psnr_is_inf": true,
+  "frac_exact": 1.0,
+  "frac_within_1_level": 1.0,
+  "max_abs_diff_u8": 0,
+  "thresholds": {
+    "min_psnr_db": 50.0,
+    "min_within_1_level_frac": 0.999
+  },
+  "passed": true
+}

@@ -1,0 +1,29 @@
+{
+  "E_stiff_pa": 500000.0,
+  "E_soft_pa": 100000.0,
+  "nu": 0.45,
+  "eps_stiff_mid": 0.001725416491859884,
+  "eps_soft_mid": 0.008683535511941228,
+  "strain_ratio": 5.032718507623024,
+  "ratio_rel_err": 0.0065437015246047284,
+  "sigma_zz_stiff_pa": 809.2260114549362,
+  "sigma_zz_soft_pa": 814.7975347536076,
+  "dL_actual_m": 0.0001997539671981241,
+  "dL_series_formula_m": 0.00019488282554502525,
+  "elongation_rel_err": 0.02499523310725724,
+  "checks": [
+    {
+      "name": "Serial tensile bar central strain ratio (eps_soft / eps_stiff)",
+      "threshold": "5.0 +- 3.0%",
+      "actual": "5.0327 (rel_err=0.654%, eps_soft=8.683536e-03, eps_stiff=1.725416e-03)",
+      "passed": true
+    },
+    {
+      "name": "Serial tensile bar total elongation vs series formula",
+      "threshold": "rel_err <= 3.0%",
+      "actual": "dL_act=0.19975 mm vs dL_series=0.19488 mm (rel_err=2.500%)",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,257 @@
+{
+  "cases": {
+    "coarse": {
+      "case": "coarse",
+      "dt_s": 0.01,
+      "n_verts": 6877,
+      "n_tets": 29040,
+      "core_dx_m": 0.0012000000000000001,
+      "total_steps": 100,
+      "failed_steps": 0,
+      "nan_steps": 0,
+      "strict_err_steps": 0,
+      "min_tet_J_overall": 0.8871686037492169,
+      "min_gap_overall_m": -6.216977787963651e-05,
+      "max_tracking_lag_m": 1.7428616113247114e-10,
+      "hold_delta_actual_m": 0.000609750222663893,
+      "hold_F_sim_z_N": 0.3358172999509742,
+      "hold_F_hertz_N": 0.3119897265732459,
+      "hold_F_dimitriadis_N": 0.3181018848885501,
+      "hold_force_rel_err_hertz": 0.0763729422742203,
+      "hold_force_rel_err_dimitriadis": 0.055691009402949104,
+      "curve_force_rel_rmse": 0.10465150810592397,
+      "hold_a_sim_lo_m": 0.0037947331922020557,
+      "hold_a_sim_mid_m": 0.0040606973613794214,
+      "hold_a_sim_hi_m": 0.004326661530556788,
+      "hold_a_hertz_m": 0.00349213465566233,
+      "hold_a_rel_err": 0.16281236601091373,
+      "hold_profile_nrmse": 0.050483238535824246,
+      "hold_eq_residual_rel": 8.235754010060423e-05,
+      "hold_grad_details": {
+        "raw_ind_grad_z": -3.358172999509742e-05,
+        "f_sim_z_N": 0.3358172999509742,
+        "eq_res_rel": 8.235754010060423e-05,
+        "base_reaction_z_N": 0.3362150542840073
+      },
+      "max_energy_ratio_loading": 0.00238755177246593,
+      "max_energy_ratio_hold": 4.2217418346334134e-06,
+      "mean_newton_iters": 7.64,
+      "mean_pcg_iters": 556.0,
+      "total_wall_s": 12.81686,
+      "hertz_assumptions": {
+        "delta_over_R": 0.03048751113319465,
+        "a_over_R": 0.1746067327831165,
+        "half_width_over_a": 34.36293609280665,
+        "thickness_over_a": 45.8172481237422
+      },
+      "csv_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\coarse\\metrics.csv",
+      "profile_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\coarse\\profile_hold.npz"
+    },
+    "medium": {
+      "case": "medium",
+      "dt_s": 0.01,
+      "n_verts": 16337,
+      "n_tets": 72000,
+      "core_dx_m": 0.00075,
+      "total_steps": 100,
+      "failed_steps": 0,
+      "nan_steps": 0,
+      "strict_err_steps": 0,
+      "min_tet_J_overall": 0.8567964749885959,
+      "min_gap_overall_m": -6.316273791548074e-05,
+      "max_tracking_lag_m": 1.6530874509968624e-10,
+      "hold_delta_actual_m": 0.0006097426815069421,
+      "hold_F_sim_z_N": 0.3186198915100676,
+      "hold_F_hertz_N": 0.3119839387371783,
+      "hold_F_dimitriadis_N": 0.3180959451463037,
+      "hold_force_rel_err_hertz": 0.02127017435496759,
+      "hold_force_rel_err_dimitriadis": 0.0016471331111213114,
+      "curve_force_rel_rmse": 0.13289559188537534,
+      "hold_a_sim_lo_m": 0.0038242646351945887,
+      "hold_a_sim_mid_m": 0.003931569120272734,
+      "hold_a_sim_hi_m": 0.004038873605350878,
+      "hold_a_hertz_m": 0.0034921130609043634,
+      "hold_a_rel_err": 0.12584244888524976,
+      "hold_profile_nrmse": 0.06493802483284328,
+      "hold_eq_residual_rel": 9.068620760891735e-05,
+      "hold_grad_details": {
+        "raw_ind_grad_z": -3.186198915100676e-05,
+        "f_sim_z_N": 0.3186198915100676,
+        "eq_res_rel": 9.068620760891735e-05,
+        "base_reaction_z_N": 0.3190166572711668
+      },
+      "max_energy_ratio_loading": 0.0013707016411950612,
+      "max_energy_ratio_hold": 4.507351328449599e-06,
+      "mean_newton_iters": 9.64,
+      "mean_pcg_iters": 804.75,
+      "total_wall_s": 23.412495,
+      "hertz_assumptions": {
+        "delta_over_R": 0.030487134075347103,
+        "a_over_R": 0.17460565304521816,
+        "half_width_over_a": 34.36314858858643,
+        "thickness_over_a": 45.817531451448566
+      },
+      "csv_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\medium\\metrics.csv",
+      "profile_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\medium\\profile_hold.npz"
+    },
+    "fine": {
+      "case": "fine",
+      "dt_s": 0.01,
+      "n_verts": 30420,
+      "n_tets": 137180,
+      "core_dx_m": 0.0005,
+      "total_steps": 100,
+      "failed_steps": 0,
+      "nan_steps": 0,
+      "strict_err_steps": 0,
+      "min_tet_J_overall": 0.8260425722906113,
+      "min_gap_overall_m": -6.386374020040872e-05,
+      "max_tracking_lag_m": 1.6746191857253817e-10,
+      "hold_delta_actual_m": 0.0006096706579175543,
+      "hold_F_sim_z_N": 0.3228650549455177,
+      "hold_F_hertz_N": 0.3119286624537182,
+      "hold_F_dimitriadis_N": 0.3180392181430148,
+      "hold_force_rel_err_hertz": 0.0350605564931763,
+      "hold_force_rel_err_dimitriadis": 0.015173716092877765,
+      "curve_force_rel_rmse": 0.15153375059096097,
+      "hold_a_sim_lo_m": 0.004031128874149275,
+      "hold_a_sim_mid_m": 0.004077117249883468,
+      "hold_a_sim_hi_m": 0.00412310562561766,
+      "hold_a_hertz_m": 0.0034919068083714786,
+      "hold_a_rel_err": 0.1675905096061009,
+      "hold_profile_nrmse": 0.07995496451622723,
+      "hold_eq_residual_rel": 8.478652389615637e-05,
+      "hold_grad_details": {
+        "raw_ind_grad_z": -3.228650549455177e-05,
+        "f_sim_z_N": 0.3228650549455177,
+        "eq_res_rel": 8.478652389615637e-05,
+        "base_reaction_z_N": 0.3232659000578212
+      },
+      "max_energy_ratio_loading": 0.0006512655387594981,
+      "max_energy_ratio_hold": 4.295181266931804e-06,
+      "mean_newton_iters": 11.44,
+      "mean_pcg_iters": 1250.0,
+      "total_wall_s": 44.499996,
+      "hertz_assumptions": {
+        "delta_over_R": 0.030483532895877713,
+        "a_over_R": 0.1745953404185739,
+        "half_width_over_a": 34.36517827804357,
+        "thickness_over_a": 45.8202377040581
+      },
+      "csv_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\fine\\metrics.csv",
+      "profile_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\fine\\profile_hold.npz"
+    },
+    "medium_dt005": {
+      "case": "medium_dt005",
+      "dt_s": 0.005,
+      "n_verts": 16337,
+      "n_tets": 72000,
+      "core_dx_m": 0.00075,
+      "total_steps": 200,
+      "failed_steps": 0,
+      "nan_steps": 0,
+      "strict_err_steps": 0,
+      "min_tet_J_overall": 0.8564393766206203,
+      "min_gap_overall_m": -6.303958541372182e-05,
+      "max_tracking_lag_m": 4.965501263203692e-11,
+      "hold_delta_actual_m": 0.0006098514637362291,
+      "hold_F_sim_z_N": 0.3188025308214609,
+      "hold_F_hertz_N": 0.31206743253640223,
+      "hold_F_dimitriadis_N": 0.31818163039719255,
+      "hold_force_rel_err_hertz": 0.021582188920893097,
+      "hold_force_rel_err_dimitriadis": 0.0019514024850941127,
+      "curve_force_rel_rmse": 0.13167958532006496,
+      "hold_a_sim_lo_m": 0.0038242646351945887,
+      "hold_a_sim_mid_m": 0.003931569120272734,
+      "hold_a_sim_hi_m": 0.004038873605350878,
+      "hold_a_hertz_m": 0.0034924245553375356,
+      "hold_a_rel_err": 0.12574203335732642,
+      "hold_profile_nrmse": 0.06488109963856759,
+      "hold_eq_residual_rel": 8.666332172182084e-05,
+      "hold_grad_details": {
+        "raw_ind_grad_z": -7.970063270536523e-06,
+        "f_sim_z_N": 0.3188025308214609,
+        "eq_res_rel": 8.666332172182084e-05,
+        "base_reaction_z_N": 0.3190973614401865
+      },
+      "max_energy_ratio_loading": 0.0030879653796253227,
+      "max_energy_ratio_hold": 1.1508026758748086e-05,
+      "mean_newton_iters": 9.45,
+      "mean_pcg_iters": 673.125,
+      "total_wall_s": 43.2131,
+      "hertz_assumptions": {
+        "delta_over_R": 0.030492573186811454,
+        "a_over_R": 0.17462122776687677,
+        "half_width_over_a": 34.36008368931029,
+        "thickness_over_a": 45.81344491908039
+      },
+      "csv_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\medium_dt005\\metrics.csv",
+      "profile_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz\\medium_dt005\\profile_hold.npz"
+    }
+  },
+  "mesh_conv_force_med_vs_fine": 0.013148414083297037,
+  "dt_conv_force": 0.000572891660937358,
+  "checks": [
+    {
+      "name": "Hertz solver health (all 4 runs)",
+      "threshold": "0 failed/NaN/strict, J>0, gap>0",
+      "actual": "all_healthy=False",
+      "passed": false
+    },
+    {
+      "name": "Hertz fine max-press force error",
+      "threshold": "|rel_err| <= 0.05",
+      "actual": "+0.0351 (0.32287 vs 0.31193 N)",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine loading curve RMSE",
+      "threshold": "rel_rmse <= 0.06",
+      "actual": "0.1515",
+      "passed": false
+    },
+    {
+      "name": "Hertz fine contact radius",
+      "threshold": "|a_sim - a_H| <= 0.500 mm",
+      "actual": "a_sim=4.077 [4.03,4.12] vs 3.492 mm",
+      "passed": false
+    },
+    {
+      "name": "Hertz fine surface profile NRMSE",
+      "threshold": "NRMSE <= 0.05",
+      "actual": "0.0800",
+      "passed": false
+    },
+    {
+      "name": "Hertz mesh convergence (med vs fine force)",
+      "threshold": "rel_diff <= 0.05",
+      "actual": "0.0131",
+      "passed": true
+    },
+    {
+      "name": "Hertz timestep convergence (dt 0.01 vs 0.005)",
+      "threshold": "rel_diff <= 0.02",
+      "actual": "0.0006",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine static equilibrium (hold)",
+      "threshold": "rel <= 0.01",
+      "actual": "8.479e-05",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine quasi-static energy ratio",
+      "threshold": "hold <= 0.001, load <= 0.01",
+      "actual": "hold=4.295e-06, load=6.513e-04",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine indenter tracking lag",
+      "threshold": "<= 1.0e-05 m",
+      "actual": "1.675e-10 m",
+      "passed": true
+    }
+  ],
+  "passed": false
+}

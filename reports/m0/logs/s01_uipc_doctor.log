@@ -1,0 +1,26 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe -m uipc doctor --probe-cuda
+EXIT: 0
+
+--- STDOUT ---
+[2026-11-26 14:35:44.416] [info] Synchronize backend module [cuda]'s Polymorphic Memory Resource: 0x7ffe4b015000->0x7ffe4b015000
+[2026-11-26 14:35:44.416] [info] [cuda] Initializing Cuda Backend...
+[2026-11-26 14:35:44.440] [info] [cuda] Device: [0] NVIDIA GeForce RTX 5090 Laptop GPU
+[2026-11-26 14:35:44.440] [info] [cuda] Compute Capability: 12.0
+[2026-11-26 14:35:44.440] [info] [cuda] Total Global Memory: 24435 MB
+CUDA Backend Kernel Console Init Success!
+[2026-11-26 14:35:48.395] [info] [cuda] Cuda Backend Init Success.
+[2026-11-26 14:35:48.395] [info] Cuda Backend Shutdown Success.
+Libuipc compatibility doctor
+============================================================
+[OK  ] Python: CPython 3.12.10 (cp312, AMD64)
+[OK  ] pyuipc package: version 0.0.29 at D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Lib\site-packages\uipc
+[OK  ] Native ABI: extension=cp312, interpreter=cp312
+[OK  ] CUDA backend: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Lib\site-packages\uipc\_native\uipc_backend_cuda.dll
+[OK  ] CUDA runtime: self-contained runtime built with CUDA 12.8.93; no system CUDA Toolkit is required
+[OK  ] CUDA backend load: backend and its dynamic dependencies loaded
+[OK  ] NVIDIA driver: NVIDIA GeForce RTX 5090 Laptop GPU (sm_120, driver 616.92, SASS, requires >= 528.33)
+[OK  ] GPU architecture #0: sm_120 against [75-real,80-real,86-real,89-real,120-real,89-virtual] (native build metadata, selected SASS)
+[OK  ] CUDA engine probe: Engine('cuda') constructed and destroyed successfully
+
+--- STDERR ---
+

@@ -1,0 +1,8 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m1\s14_m1_report.py --out-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1 --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m1
+EXIT: 0
+
+--- STDOUT ---
+Wrote D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1\M1_REPORT.md and D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1\qc_m1.json (overall_passed=True)
+
+--- STDERR ---
+

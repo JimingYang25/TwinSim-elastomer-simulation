@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-26T14:23:18+08:00",
+  "wsl_list_v": [
+    {"name": "Ubuntu-24.04", "default": true, "state": "Stopped", "version": 2},
+    {"name": "docker-desktop", "default": false, "state": "Stopped", "version": 2}
+  ],
+  "ubuntu_24_04_uname": "Linux Jiming 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux",
+  "ubuntu_24_04_nvidia_smi": {
+    "driver_version_linux_bridge": "615.71.08",
+    "kmd_version": "616.92",
+    "cuda_umd_version": "13.4",
+    "gpu_name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "memory_total_mib": 24463
+  },
+  "notes": "Inventoried read-only during M0; M0 execution runs natively on Windows Python 3.12."
+}

@@ -1,0 +1,38 @@
+{
+  "pyuipc_version": "0.0.29",
+  "compat_note": "Version-locked to pyuipc 0.0.29 (Oct 18, 2026 wheel prior to Oct 19, 2026 libuipc StableNeoHookean conversion fix).",
+  "E_target_pa": 100000.0,
+  "nu_target": 0.45,
+  "E_measured_pa": 100000.0000000024,
+  "nu_measured": 0.4500000000000345,
+  "E_rel_err": 2.4010660126805305e-14,
+  "nu_abs_err": 3.447242491461111e-14,
+  "pk1_equilibrium_rel_err": 2.720030197962698e-13,
+  "checks": [
+    {
+      "name": "pyuipc version lock (0.0.29 pre-Oct-19-2026 SNH mapping)",
+      "threshold": "== 0.0.29",
+      "actual": "0.0.29",
+      "passed": true
+    },
+    {
+      "name": "SNH regression E_eff (nu=0.45)",
+      "threshold": "rel_err <= 0.005",
+      "actual": "100000.00 Pa (rel_err=2.401e-14)",
+      "passed": true
+    },
+    {
+      "name": "SNH regression nu_eff",
+      "threshold": "abs_err <= 0.002",
+      "actual": "0.450000 (abs_err=3.447e-14)",
+      "passed": true
+    },
+    {
+      "name": "NumPy PK1 equilibrium check",
+      "threshold": "<= 1.0e-05",
+      "actual": "2.720e-13",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

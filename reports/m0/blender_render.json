@@ -1,0 +1,74 @@
+{
+  "blender_version": "5.2.5 LTS",
+  "gpu_info": {
+    "chosen_backend": "OPTIX",
+    "enabled_gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+        "type": "OPTIX",
+        "id": "CUDA_NVIDIA GeForce RTX 5090 Laptop GPU_0000:02:00_OptiX"
+      }
+    ],
+    "probed_backends": {
+      "OPTIX": [
+        {
+          "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+          "type": "CUDA",
+          "id": "CUDA_NVIDIA GeForce RTX 5090 Laptop GPU_0000:02:00"
+        },
+        {
+          "name": "Intel Core Ultra 9 290HX Plus",
+          "type": "CPU",
+          "id": "CPU"
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+          "type": "OPTIX",
+          "id": "CUDA_NVIDIA GeForce RTX 5090 Laptop GPU_0000:02:00_OptiX"
+        },
+        {
+          "name": "Intel(R) Graphics",
+          "type": "ONEAPI",
+          "id": "ONEAPI_Intel(R) oneAPI Unified Runtime over Level-Zero V2_Intel(R) Graphics_0000:00:02.0"
+        }
+      ]
+    }
+  },
+  "seed": 42,
+  "samples": 64,
+  "denoiser": false,
+  "resolution": [
+    640,
+    480
+  ],
+  "frames": [
+    {
+      "frame_index": 0,
+      "sim_time_s": 0.0,
+      "npz_vertex_count": 402,
+      "blender_vertex_count": 402,
+      "npz_tri_count": 800,
+      "blender_poly_count": 800,
+      "roundtrip_max_abs_err_m": 1.899898051382909e-10,
+      "roundtrip_mean_abs_err_m": 8.3247573381652e-11,
+      "png_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\m0_render_frame_0000.png",
+      "exr_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\m0_render_frame_0000.exr",
+      "render_time_png_s": 1.098,
+      "render_time_exr_s": 0.306
+    },
+    {
+      "frame_index": 70,
+      "sim_time_s": 0.7000000000000001,
+      "npz_vertex_count": 402,
+      "blender_vertex_count": 402,
+      "npz_tri_count": 800,
+      "blender_poly_count": 800,
+      "roundtrip_max_abs_err_m": 2.326567046656569e-10,
+      "roundtrip_mean_abs_err_m": 7.653480106634006e-11,
+      "png_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\m0_render_frame_0070.png",
+      "exr_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m0\\m0_render_frame_0070.exr",
+      "render_time_png_s": 0.311,
+      "render_time_exr_s": 0.297
+    }
+  ]
+}

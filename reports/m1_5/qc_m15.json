@@ -1,0 +1,162 @@
+{
+  "milestone": "M1.5",
+  "calibration_status": "uncalibrated",
+  "conditional_scope": "homogeneous_gel_only_virtual_markers",
+  "pyuipc_version": "0.0.29",
+  "overall_passed": true,
+  "stage_passed": {
+    "s150_constitutive": true,
+    "s151_trajectories": true,
+    "s152_observability": true
+  },
+  "checks": [
+    {
+      "name": "pyuipc version lock (0.0.29 pre-Oct-19-2026 SNH mapping)",
+      "threshold": "== 0.0.29",
+      "actual": "0.0.29",
+      "passed": true
+    },
+    {
+      "name": "SNH regression E_eff (nu=0.45)",
+      "threshold": "rel_err <= 0.005",
+      "actual": "100000.00 Pa (rel_err=2.401e-14)",
+      "passed": true
+    },
+    {
+      "name": "SNH regression nu_eff",
+      "threshold": "abs_err <= 0.002",
+      "actual": "0.450000 (abs_err=3.447e-14)",
+      "passed": true
+    },
+    {
+      "name": "NumPy PK1 equilibrium check",
+      "threshold": "<= 1.0e-05",
+      "actual": "2.720e-13",
+      "passed": true
+    },
+    {
+      "name": "Barycentric aperture embedding rest accuracy",
+      "threshold": "<= 1.0e-12 m",
+      "actual": "3.903e-18 m",
+      "passed": true
+    },
+    {
+      "name": "Trajectory solver health (all 16 train+test runs)",
+      "threshold": "0 failed/NaN/strict, J>0, poly_gap>0",
+      "actual": "all_healthy=True",
+      "passed": true
+    },
+    {
+      "name": "Max indenter center tracking lag (all 16 runs)",
+      "threshold": "<= 1.0e-05 m",
+      "actual": "4.161e-08 m",
+      "passed": true
+    },
+    {
+      "name": "Top-surface foldovers across all saved frames",
+      "threshold": "<= 0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "name": "Zero out-of-FOV projected aperture samples (primary 30 mm)",
+      "threshold": "<= 0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "name": "3D Oracle (Center+Shape) Median Full-Grid NRMSE",
+      "threshold": "<= 0.08",
+      "actual": "0.0139",
+      "passed": true
+    },
+    {
+      "name": "3D Oracle (Center+Shape) Median Deformed-Region NRMSE",
+      "threshold": "<= 0.15",
+      "actual": "0.0588",
+      "passed": true
+    },
+    {
+      "name": "3D Oracle (Center+Shape) P90 Full-Grid NRMSE",
+      "threshold": "<= 0.15",
+      "actual": "0.0219",
+      "passed": true
+    },
+    {
+      "name": "Ideal 2D (Center+Shape) Median Full-Grid NRMSE",
+      "threshold": "<= 0.12",
+      "actual": "0.0171",
+      "passed": true
+    },
+    {
+      "name": "Ideal 2D (Center+Shape) Median Deformed-Region NRMSE",
+      "threshold": "<= 0.22",
+      "actual": "0.0708",
+      "passed": true
+    },
+    {
+      "name": "Ideal 2D (Center+Shape) P90 Full-Grid NRMSE",
+      "threshold": "<= 0.2",
+      "actual": "0.0373",
+      "passed": true
+    }
+  ],
+  "stage_status": {
+    "s150_constitutive": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s150_constitutive.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s150_constitutive_regression.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s150_constitutive_regression.json"
+      ]
+    },
+    "s151_trajectories": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s151_trajectories.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s151_generate_trajectories.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+        "--runs-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1_5",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s151_trajectories.json"
+      ]
+    },
+    "s152_observability": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s152_observability.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s152_observability_eval.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+        "--s151-json",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s151_trajectories.json",
+        "--runs-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1_5",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s152_observability.json"
+      ]
+    },
+    "s153_report": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s153_report.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s153_m15_report.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+        "--out-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5",
+        "--runs-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1_5"
+      ]
+    }
+  }
+}

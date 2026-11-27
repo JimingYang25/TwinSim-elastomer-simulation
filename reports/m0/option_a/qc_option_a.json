@@ -1,0 +1,20 @@
+{
+  "milestone": "M0_Option_A",
+  "calibration_status": "uncalibrated",
+  "overall_passed": true,
+  "trials": 5,
+  "all_trials_ok": true,
+  "repro_passed": true,
+  "threshold_max_abs_diff_m": 1e-07,
+  "overall_surface_max_abs_diff_m": 2.1166398928712526e-11,
+  "overall_surface_mean_abs_diff_m": 2.4910089319642454e-14,
+  "overall_indenter_max_abs_diff_m": 2.8454398125904445e-14,
+  "frames_exceeding_threshold": [],
+  "discrepancy_diagnosis": {
+    "inspected_frame_count": 10,
+    "active_set_differed": 0,
+    "newton_iters_differed": 0,
+    "linear_iters_differed_only": 0,
+    "fp_nondeterminism_same_iters_and_active_set": 10
+  }
+}

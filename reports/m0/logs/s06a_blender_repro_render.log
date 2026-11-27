@@ -1,0 +1,16 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.tools\blender-5.2.5-windows-x64\blender.exe -b --factory-startup --python-exit-code 1 -P D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\s05_blender_render.py -- --npz D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m0_minimal\main\surface_frames.npz --out-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m0_minimal\blender_repro --frames 70 --seed 42 --samples 64 --device-pref OPTIX --roundtrip-json D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m0_minimal\blender_repro\blender_render_b.json --tag m0_repro_b
+EXIT: 0
+
+--- STDOUT ---
+00:00.719  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:01.235  render           | Saved: 'D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m0_minimal\blender_repro\m0_repro_b_frame_0070.png'
+00:01.547  render           | Saved: 'D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m0_minimal\blender_repro\m0_repro_b_frame_0070.exr'
+Blender 5.2.5 LTS (hash 5f2fd03c4701 built 2026-11-24 01:34:44)
+Blender render + roundtrip complete: D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m0_minimal\blender_repro\blender_render_b.json
+
+--- STDERR ---
+D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\s05_blender_render.py:97: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\s05_blender_render.py:136: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+

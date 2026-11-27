@@ -1,0 +1,56 @@
+{
+  "raw_youngs_poisson_030_unmatched": {
+    "E_target_pa": 100000.0,
+    "nu_target": 0.3,
+    "use_lame_matching": false,
+    "E_measured_pa": 124542.12454211283,
+    "nu_measured": 0.21428571428559967,
+    "E_rel_err": 0.24542124542112825,
+    "nu_abs_err": 0.08571428571440032,
+    "pk1_equilibrium_rel_err": 0.0,
+    "strain_zz": -0.00018968181818186658
+  },
+  "matched_030": {
+    "E_target_pa": 100000.0,
+    "nu_target": 0.3,
+    "use_lame_matching": true,
+    "E_measured_pa": 99999.99999999897,
+    "nu_measured": 0.29999999999998683,
+    "E_rel_err": 1.0331859812140465e-14,
+    "nu_abs_err": 1.3156142841808105e-14,
+    "pk1_equilibrium_rel_err": 2.720030197962698e-13,
+    "strain_zz": -0.00019871428571429511
+  },
+  "matched_045": {
+    "E_target_pa": 100000.0,
+    "nu_target": 0.45,
+    "use_lame_matching": true,
+    "E_measured_pa": 100000.0000000024,
+    "nu_measured": 0.4500000000000345,
+    "E_rel_err": 2.4010660126805305e-14,
+    "nu_abs_err": 3.447242491461111e-14,
+    "pk1_equilibrium_rel_err": 2.720030197962698e-13,
+    "strain_zz": -7.0522727272683e-05
+  },
+  "checks": [
+    {
+      "name": "Derived Lame-matched E (nu=0.30)",
+      "threshold": "rel_err <= 0.005",
+      "actual": "E=100000.00 Pa (rel_err=1.033e-14)",
+      "passed": true
+    },
+    {
+      "name": "Derived Lame-matched E (nu=0.45)",
+      "threshold": "rel_err <= 0.01",
+      "actual": "E=100000.00 Pa (rel_err=2.401e-14), nu=0.45000",
+      "passed": true
+    },
+    {
+      "name": "NumPy StableNeoHookean PK1 equilibrium check",
+      "threshold": "pk1_rel_err <= 1.0e-5",
+      "actual": "rel_err_030=2.720e-13, rel_err_045=2.720e-13",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,8 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\s00_system_info.py --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\system_info.json --workspace D:\Desktop\projects\segment_gaussian --wsl-info D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\wsl_info.json --pip-freeze D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\pip_freeze.txt --blender D:\Desktop\projects\segment_gaussian\dualtac_twin\.tools\blender-5.2.5-windows-x64\blender.exe --repro-cmd D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\run_m0.py --blender dualtac_twin\.tools\blender-5.2.5-windows-x64\blender.exe --out dualtac_twin\reports\m0 --runs dualtac_twin\runs
+EXIT: 0
+
+--- STDOUT ---
+Wrote system info to D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\system_info.json
+
+--- STDERR ---
+

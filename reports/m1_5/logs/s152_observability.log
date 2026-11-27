@@ -1,0 +1,14 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m1_5\s152_observability_eval.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m15_observability.yaml --s151-json D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1_5\s151_trajectories.json --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m1_5 --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1_5\s152_observability.json
+EXIT: 0
+
+--- STDOUT ---
+{
+  "passed": true,
+  "3D_center_shape_med_full": 0.013902572261490125,
+  "3D_center_shape_med_def": 0.058838886792947395,
+  "2D_center_shape_med_full": 0.017053069942845323,
+  "2D_center_shape_med_def": 0.07083052582747644
+}
+
+--- STDERR ---
+

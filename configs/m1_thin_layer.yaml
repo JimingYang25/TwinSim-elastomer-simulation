@@ -1,0 +1,160 @@
+# DualTac Digital Twin — M1 Thin-Layer (7 mm Gel-Only) Benchmark Configuration
+# Units: strict SI (metres, kilograms, seconds, pascals)
+
+seed:
+  value: 42
+  status: assumed
+
+units:
+  length: m
+  mass: kg
+  time: s
+  stress: Pa
+
+gel_block:
+  size_m:
+    value: [0.040, 0.040, 0.007]
+    status: user_reported
+    note: "DualTac 40 x 40 x 7 mm gel layer (without embedded paper insert for M1)"
+  core_half_width_m:
+    value: 0.008
+    status: numerical
+    note: "Uniform fine resolution in [-8, +8] mm under spherical indenter"
+  youngs_modulus_pa:
+    value: 100000.0
+    status: assumed
+    note: "0.1 MPa candidate silicone modulus (uncalibrated until M6)"
+  poisson_ratio:
+    value: 0.45
+    status: assumed
+  diagnostic_poisson_ratio:
+    value: 0.48
+    status: assumed
+    note: "Non-gating sensitivity check for near-incompressible stiffening / P1 locking"
+  density_kg_m3:
+    value: 1070.0
+    status: assumed
+  lame_matching:
+    value: true
+    status: derived
+    formula: "mu_in = 0.75 * mu_t, lam_in = lam_t + 0.375 * mu_t"
+    inputs: {youngs_modulus_pa: 100000.0, poisson_ratio: 0.45}
+  bottom_constraint:
+    value: fixed_z_bottom_plane
+    status: user_reported
+    note: "Bottom bonded to ~2 mm acrylic backing (assumed rigid constraint in M1); sides free"
+
+indenter:
+  shape: sphere
+  radius_m:
+    value: 0.006
+    status: assumed
+    note: "6 mm radius rigid spherical indenter"
+  icosphere_subdiv:
+    value: 4
+    status: numerical
+    note: "2562 vertices, 5120 triangles; chord sagitta ~4.8 um at R=6 mm"
+  initial_gap_m:
+    value: 0.0002
+    status: assumed
+  abd_stiffness_pa:
+    value: 1000000000.0
+    status: numerical
+  abd_density_kg_m3:
+    value: 2700.0
+    status: assumed
+  constraint_strength_ratio:
+    value: [10000000.0, 10000000.0]
+    status: numerical
+  motion:
+    gravity_settle_steps:
+      value: 5
+      status: numerical
+      note: "Static gravity baseline reference before indentation"
+    total_travel_m:
+      value: 0.0014
+      status: assumed
+      note: "0.2 mm gap + 1.2 mm nominal indentation (17.1% of 7 mm thickness)"
+    press_steps:
+      value: 60
+      status: numerical
+    hold_steps:
+      value: 10
+      status: numerical
+    retract_steps:
+      value: 40
+      status: numerical
+
+physics_solver:
+  backend:
+    value: cuda
+    status: numerical
+  dt_s:
+    value: 0.01
+    status: numerical
+  gravity_m_s2:
+    value: [0.0, 0.0, -9.81]
+    status: assumed
+  d_hat_m:
+    value: 1.0e-5
+    status: numerical
+  friction_enable:
+    value: 1
+    status: assumed
+  friction_mu:
+    value: 0.5
+    status: assumed
+  contact_eps_velocity_m_s:
+    value: 1.0e-4
+    status: numerical
+  contact_resistance_pa:
+    value: 100000000.0
+    status: numerical
+  newton_velocity_tol_m_s:
+    value: 1.0e-5
+    status: numerical
+  newton_velocity_tol_relative:
+    value: 0.0
+    status: numerical
+  newton_semi_implicit_enable:
+    value: 0
+    status: numerical
+  linear_tol_rate:
+    value: 1.0e-6
+    status: numerical
+  strict_mode_enable:
+    value: 1
+    status: numerical
+
+meshes:
+  coarse:
+    n_core_half: 5
+    n_out_xy: 4
+    nz: 4
+    note: "core_dx = 1.60 mm, dz = 1.75 mm"
+  medium:
+    n_core_half: 8
+    n_out_xy: 5
+    nz: 6
+    note: "core_dx = 1.00 mm, dz = 1.17 mm"
+  fine:
+    n_core_half: 12
+    n_out_xy: 6
+    nz: 8
+    note: "core_dx = 0.67 mm, dz = 0.875 mm"
+
+timestep_study:
+  mesh: medium
+  dt_fine_s: 0.005
+
+thresholds:
+  mesh_conv_force_med_vs_fine: 0.05
+  mesh_conv_profile_nrmse: 0.03
+  profile_r_max_m: 0.015
+  contact_radius_rel_tol: 0.15
+  dt_conv_force: 0.02
+  static_eq_residual_fine: 0.01
+  energy_ratio_hold_max: 0.001
+  energy_ratio_loading_max: 0.01
+  retraction_recovery_rel_max: 0.01
+  tracking_lag_max_m: 1.0e-5

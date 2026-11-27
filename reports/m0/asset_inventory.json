@@ -1,0 +1,140 @@
+{
+  "workspace": "D:\\Desktop\\projects\\segment_gaussian",
+  "entries": [
+    {
+      "path": "metadata/calibration_usb_20261122_181008.json",
+      "exists": true,
+      "kind": "file",
+      "size_bytes": 10182,
+      "sha256": "75dca395d648b4be900e5c9448cacffd55f1d784e5a01607f26bc811d5e0fb4b",
+      "classification": "measured_candidate",
+      "note": "640x480 OpenCV radial2 USB calibration (held-out RMS 0.281 px); pending confirmation of sensor camera identity and focus setting"
+    },
+    {
+      "path": "metadata/calibration.json",
+      "exists": true,
+      "kind": "file",
+      "size_bytes": 24809,
+      "sha256": "5e7a50796777e2896b68786b8138535944ab552d32d80fc1103baf33a517bc49",
+      "classification": "provisional_superseded",
+      "note": "Historical provisional calibration superseded by calibration_usb_20261122_181008.json per docs/CALIBRATION.md"
+    },
+    {
+      "path": "metadata/calibration_review",
+      "exists": true,
+      "kind": "directory",
+      "file_count": 6,
+      "total_size_bytes": 7546456,
+      "classification": "calibration_evidence",
+      "note": "Corner detections, 5-fold CV, undistortion comparison, validation.json"
+    },
+    {
+      "path": "docs/CALIBRATION.md",
+      "exists": true,
+      "kind": "file",
+      "size_bytes": 1513,
+      "sha256": "28f69a5332a7b6d37d47efdce8e6681df8a25fb39114ddb7d68d678f5678aab4",
+      "classification": "documentation",
+      "note": "Documents OpenCV integer pixel-center convention (+0.5 px offset) and square_size_mm=null"
+    },
+    {
+      "path": "data/mesh_extraction/manifest.csv",
+      "exists": true,
+      "kind": "file",
+      "size_bytes": 3512,
+      "sha256": "671ad25f3031be15768f8f6fba0948899c5445decbb3c5990c78df725f16472f",
+      "classification": "real_capture_annotations",
+      "note": "Real mesh extraction manifest"
+    },
+    {
+      "path": "data/mesh_extraction/masks",
+      "exists": true,
+      "kind": "directory",
+      "file_count": 0,
+      "total_size_bytes": 0,
+      "classification": "real_capture_annotations",
+      "note": "Real capture mesh mask annotations"
+    },
+    {
+      "path": "data/mesh_extraction/synthetic_v1/synthetic_meta.json",
+      "exists": true,
+      "kind": "file",
+      "size_bytes": 4174,
+      "sha256": "b1c00d8fc5ff255a14c3c5894f9a906622d32ae5b669da5684a64d68858873b7",
+      "classification": "synthetic_approximation",
+      "note": "2D-warp synthetic lattice dataset metadata (1000 train / 160 val, seed 42); not FEM physics"
+    },
+    {
+      "path": "data/mesh_extraction/synthetic_v1",
+      "exists": true,
+      "kind": "directory",
+      "file_count": 2323,
+      "total_size_bytes": 579201099,
+      "classification": "synthetic_approximation",
+      "note": "2D-warp synthetic lattice images & masks; usable only for segmentation pretraining, not real geometry measurement"
+    },
+    {
+      "path": "outputs/mesh_assets",
+      "exists": true,
+      "kind": "directory",
+      "file_count": 7,
+      "total_size_bytes": 2238505,
+      "classification": "mesh_assets",
+      "note": "Mesh extraction assets referenced by synthetic_v1 (inspect provenance before trusting physical dimensions)"
+    },
+    {
+      "path": "src/segment_gaussian/mesh_extraction",
+      "exists": true,
+      "kind": "directory",
+      "file_count": 17,
+      "total_size_bytes": 418392,
+      "classification": "reusable_code",
+      "note": "U-Net++/ResNet34 lattice segmenter pipeline (candidate M5 feature extractor)"
+    },
+    {
+      "path": "models",
+      "exists": true,
+      "kind": "directory",
+      "file_count": 3,
+      "total_size_bytes": 93457904,
+      "classification": "model_weights",
+      "note": "Pre-existing YOLO & resnet34_imagenet weights"
+    }
+  ],
+  "usb_calibration_summary": {
+    "image_size_px": [
+      640,
+      480
+    ],
+    "model": "OpenCV pinhole radial2",
+    "camera_matrix": [
+      [
+        364.6215105140544,
+        0.0,
+        335.91806976529415
+      ],
+      [
+        0.0,
+        364.82290135707973,
+        211.42870137666281
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_coefficients": [
+      0.06507361185137213,
+      -0.0750539341960638,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "square_size_mm": null,
+    "fit_reprojection_rms_px": 0.27410980614859665,
+    "blocked_5fold_heldout_rms_px": 0.2807657210465611,
+    "used_frame_count": 23,
+    "source_frame_count": 33
+  }
+}

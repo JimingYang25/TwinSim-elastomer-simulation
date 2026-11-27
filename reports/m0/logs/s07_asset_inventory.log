@@ -1,0 +1,8 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\s07_asset_inventory.py --workspace D:\Desktop\projects\segment_gaussian --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\asset_inventory.json
+EXIT: 0
+
+--- STDOUT ---
+Wrote asset inventory to D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\asset_inventory.json
+
+--- STDERR ---
+

@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-11-26T06:35:43.285611+00:00",
+  "reproduction_command": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m0\\run_m0.py --blender dualtac_twin\\.tools\\blender-5.2.5-windows-x64\\blender.exe --out dualtac_twin\\reports\\m0 --runs dualtac_twin\\runs",
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "cpu_count": 24,
+    "ram_bytes": 68112736256,
+    "ram_gib": 63.43
+  },
+  "python": {
+    "executable": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+    "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "prefix": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv"
+  },
+  "gpu_nvidia_smi": {
+    "cmd": [
+      "nvidia-smi",
+      "--query-gpu=name,driver_version,memory.total,compute_cap",
+      "--format=csv,noheader"
+    ],
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 5090 Laptop GPU, 616.92, 24463 MiB, 12.0",
+    "stderr": ""
+  },
+  "nvcc": {
+    "cmd": [
+      "nvcc",
+      "--version"
+    ],
+    "returncode": 0,
+    "stdout": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Tue_Jun__9_14:30:19_Pacific_Daylight_Time_2026\nCuda compilation tools, release 13.3, V13.3.73\nBuild cuda_13.3.r13.3/compiler.38244171_0",
+    "stderr": ""
+  },
+  "git": {
+    "is_repo": false,
+    "head": null,
+    "head_err": "fatal: not a git repository (or any of the parent directories): .git",
+    "dirty_file_count": null
+  },
+  "pip_freeze_sha256": "c3dcacc4540070890973d89a57e3f8629526e148b2f7352d32184c550115bdb6",
+  "blender_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.tools\\blender-5.2.5-windows-x64\\blender.exe",
+  "blender_version": {
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.tools\\blender-5.2.5-windows-x64\\blender.exe",
+      "--version"
+    ],
+    "returncode": 0,
+    "stdout": "Blender 5.2.5 LTS\n\tbuild date: 2026-11-24\n\tbuild time: 01:34:44\n\tbuild commit date: 2026-11-23\n\tbuild commit time: 15:02\n\tbuild hash: 5f2fd03c4701\n\tbuild branch: blender-v5.2-release\n\tbuild platform: Windows\n\tbuild type: Release\n\tbuild c flags:  /W3 -Werror=implicit-function-declaration -Werror=return-type -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wstrict-prototypes -Wmissing-prototypes -Wunused-parameter -Wundef -Wundef-prefix -Werror=unguarded-availability-new /DWIN32 /D_WINDOWS /MP /nologo /J /Gy /Gd /showFilenames -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 \n\tbuild c++ flags:  /W3 -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wno-overloaded-virtual -Wno-sign-compare -Wno-invalid-offsetof -Wno-suggest-override -Wundef -Wundef-prefix -Wunused-parameter -Wmismatched-tags -Werror=unguarded-availability-new /DWIN32 /D_WINDOWS /EHsc  /Gy /MP /nologo /J /Gd /showFilenames /EHsc -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 \n\tbuild link flags: /MACHINE:X64  /SUBSYSTEM:CONSOLE /STACK:2097152 /ignore:4049 /ignore:4217 /ignore:4221\n\tbuild system: CMake",
+    "stderr": ""
+  },
+  "wsl_inventory": {
+    "checked_at": "2026-11-26T14:23:18+08:00",
+    "wsl_list_v": [
+      {
+        "name": "Ubuntu-24.04",
+        "default": true,
+        "state": "Stopped",
+        "version": 2
+      },
+      {
+        "name": "docker-desktop",
+        "default": false,
+        "state": "Stopped",
+        "version": 2
+      }
+    ],
+    "ubuntu_24_04_uname": "Linux Jiming 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux",
+    "ubuntu_24_04_nvidia_smi": {
+      "driver_version_linux_bridge": "615.71.08",
+      "kmd_version": "616.92",
+      "cuda_umd_version": "13.4",
+      "gpu_name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "memory_total_mib": 24463
+    },
+    "notes": "Inventoried read-only during M0; M0 execution runs natively on Windows Python 3.12."
+  }
+}

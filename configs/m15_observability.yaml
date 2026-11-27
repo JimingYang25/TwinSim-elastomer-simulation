@@ -1,0 +1,384 @@
+# DualTac Digital Twin — M1.5 Early Virtual-Marker Observability Configuration
+# Scope: Homogeneous 40x40x7 mm gel-only solver with buried virtual aperture samples at z = -2 mm.
+# Units: strict SI (metres, kilograms, seconds, pascals) unless field suffix indicates mm or px.
+
+seed:
+  value: 42
+  status: assumed
+  note: Fixed random seed for reproducibility
+
+calibration_status: uncalibrated
+conditional_scope: homogeneous_gel_only_virtual_markers
+
+units:
+  length: m
+  mass: kg
+  time: s
+  stress: Pa
+
+gel_block:
+  size_m:
+    value: [0.040, 0.040, 0.007]
+    status: user_reported
+    note: "DualTac 40 x 40 x 7 mm elastomer layer without embedded paper stiffness (M1.5)"
+  grid_cells:
+    value: [32, 32, 7]
+    status: numerical
+    note: "dx = dy = 1.25 mm, dz = 1.00 mm (8712 verts, 35840 tets); k=5 plane lies exactly on z = -2.0 mm"
+  youngs_modulus_pa:
+    value: 100000.0
+    status: assumed
+    note: "0.1 MPa candidate silicone modulus (real 5:5 Shore 0A/5A blend uncalibrated until M6)"
+  poisson_ratio:
+    value: 0.45
+    status: assumed
+  density_kg_m3:
+    value: 1070.0
+    status: assumed
+  snh_compat_pyuipc_version:
+    value: "0.0.29"
+    status: derived
+    formula: "mu_in = 0.75 * mu_t, lam_in = lam_t + 0.375 * mu_t; version-locked to pyuipc 0.0.29 (Oct 18, 2026 wheel before Oct 19 libuipc conversion fix)"
+    inputs: {youngs_modulus_pa: 100000.0, poisson_ratio: 0.45}
+  bottom_constraint:
+    value: fixed_z_bottom_plane
+    status: user_reported
+    note: "Bottom bonded to ~2 mm acrylic backing (rigid constraint in M1.5); lateral sides free"
+
+virtual_apertures:
+  plane_z_m:
+    value: -0.002
+    status: user_reported
+    note: "Embedded paper plane approximately 2 mm below upper contact surface z = 0"
+  grid_count:
+    value: [16, 16]
+    status: user_reported
+    note: "256 virtual apertures in a square 16x16 grid"
+  aperture_diameter_m:
+    value: 0.0015
+    status: user_reported
+    note: "1.5 mm nominal aperture diameter (r_ap = 0.75 mm)"
+  pitch_m:
+    value: 0.0021
+    status: assumed_provisional
+    note: "Provisional center-to-center pitch until CAD/physical pitch & border margin are confirmed; spans [-15.75, +15.75] mm center-to-center (3.50 mm margin to 40 mm boundary). Not inferred from raster images."
+  boundary_samples_per_aperture:
+    value: 16
+    status: numerical
+    note: "16 material points uniformly sampled on each hole perimeter; hole centers are never sampled as material points"
+
+camera_ideal_pinhole:
+  calibration_file:
+    value: metadata/calibration_usb_20261122_181008.json
+    status: measured_candidate
+  image_size_px:
+    value: [640, 480]
+    status: measured_candidate
+  cam_to_gel_bottom_m:
+    value: 0.030
+    status: assumed_provisional
+    note: "Midpoint of user-reported 20-40 mm range (camera optical center at z_S = -0.037 m; Z0 = 35.0 mm to paper plane)"
+  standoff_sensitivity_m:
+    value: [0.020, 0.030, 0.040]
+    status: user_reported
+    note: "Non-gating sweep across candidate T_CS range"
+  refraction_and_distortion_enabled:
+    value: false
+    status: assumed
+    note: "Ideal pinhole projection only in M1.5; refraction and distortion deferred to M4"
+
+evaluation_grid:
+  size_m:
+    value: [0.032, 0.032]
+    status: derived
+    formula: "Active [-16, +16] mm x [-16, +16] mm domain covering 16x16 provisional aperture array"
+    inputs: {grid_count: [16, 16], pitch_m: 0.0021, aperture_diameter_m: 0.0015}
+  resolution:
+    value: [33, 33]
+    status: numerical
+    note: "1.00 mm regular Eulerian grid (1089 points)"
+  active_frame_min_peak_delta_m:
+    value: 0.00015
+    status: numerical
+    note: "0.15 mm minimum peak surface indentation for active-contact observability evaluation"
+  deformed_region_abs_min_m:
+    value: 0.00005
+    status: numerical
+    note: "0.05 mm absolute floor for deformed/contact evaluation mask"
+  deformed_region_rel_peak:
+    value: 0.10
+    status: numerical
+    note: "Deformed mask: delta_gt >= max(0.05 mm, 0.10 * max(delta_gt))"
+
+physics_solver:
+  backend:
+    value: cuda
+    status: numerical
+  dt_s:
+    value: 0.01
+    status: numerical
+  gravity_m_s2:
+    value: [0.0, 0.0, -9.81]
+    status: assumed
+  d_hat_m:
+    value: 1.0e-5
+    status: numerical
+  friction_enable:
+    value: 1
+    status: assumed
+  friction_mu:
+    value: 0.5
+    status: assumed
+  contact_eps_velocity_m_s:
+    value: 1.0e-4
+    status: numerical
+  contact_resistance_pa:
+    value: 100000000.0
+    status: numerical
+  newton_velocity_tol_m_s:
+    value: 1.0e-5
+    status: numerical
+  newton_velocity_tol_relative:
+    value: 0.0
+    status: numerical
+  newton_semi_implicit_enable:
+    value: 0
+    status: numerical
+  linear_tol_rate:
+    value: 1.0e-6
+    status: numerical
+  strict_mode_enable:
+    value: 1
+    status: numerical
+  initial_gap_m:
+    value: 0.0002
+    status: assumed
+  abd_stiffness_pa:
+    value: 1000000000.0
+    status: numerical
+  abd_density_kg_m3:
+    value: 2700.0
+    status: assumed
+  constraint_strength_ratio:
+    value: [10000000.0, 10000000.0]
+    status: numerical
+
+baselines:
+  ridge_alphas: [0.01, 0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0]
+  local_patch_size: 5
+  noise_sensitivity_px: [0.0, 0.05, 0.10, 0.25]
+
+trajectories:
+  train:
+    - id: train_01_sphere_r6_center_press
+      shape: sphere
+      radius_m: 0.006
+      xy_m: [0.0, 0.0]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0014
+      move_xy_m: [0.0, 0.0]
+    - id: train_02_sphere_r6_offcenter_press
+      shape: sphere
+      radius_m: 0.006
+      xy_m: [0.0060, -0.0045]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0013
+      move_xy_m: [0.0, 0.0]
+    - id: train_03_sphere_r9_press
+      shape: sphere
+      radius_m: 0.009
+      xy_m: [-0.0050, 0.0045]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0012
+      move_xy_m: [0.0, 0.0]
+    - id: train_04_sphere_r4_press
+      shape: sphere
+      radius_m: 0.004
+      xy_m: [0.0035, 0.0055]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0012
+      move_xy_m: [0.0, 0.0]
+    - id: train_05_sphere_r6_slide_x
+      shape: sphere
+      radius_m: 0.006
+      xy_m: [-0.0040, -0.0010]
+      mode: slide
+      settle_steps: 3
+      press_steps: 18
+      hold_steps: 0
+      move_steps: 24
+      depth_m: 0.0010
+      move_xy_m: [0.0045, 0.0]
+    - id: train_06_cyl_r5_roll_x
+      shape: cylinder
+      radius_m: 0.005
+      length_m: 0.014
+      yaw_deg: 0.0
+      xy_m: [-0.0035, 0.0]
+      mode: roll
+      settle_steps: 3
+      press_steps: 18
+      hold_steps: 0
+      move_steps: 24
+      depth_m: 0.0010
+      move_xy_m: [0.0045, 0.0]
+    - id: train_07_cyl_r5_oblique_press
+      shape: cylinder
+      radius_m: 0.005
+      length_m: 0.014
+      yaw_deg: 35.0
+      xy_m: [-0.0025, -0.0035]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0012
+      move_xy_m: [0.0, 0.0]
+    - id: train_08_rbox_tilted_asym_press
+      shape: superellipsoid_box
+      half_extents_m: [0.0045, 0.0045, 0.0020]
+      power_p: 0.35
+      euler_xyz_deg: [0.0, 12.0, 0.0]
+      xy_m: [0.0020, -0.0020]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0012
+      move_xy_m: [0.0, 0.0]
+    - id: train_09_rbox_flat_press
+      shape: superellipsoid_box
+      half_extents_m: [0.0040, 0.0040, 0.0020]
+      power_p: 0.35
+      euler_xyz_deg: [0.0, 0.0, 0.0]
+      xy_m: [-0.0040, -0.0040]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0011
+      move_xy_m: [0.0, 0.0]
+    - id: train_10_sphere_r5_slide_diag
+      shape: sphere
+      radius_m: 0.005
+      xy_m: [-0.0030, -0.0030]
+      mode: slide
+      settle_steps: 3
+      press_steps: 18
+      hold_steps: 0
+      move_steps: 24
+      depth_m: 0.0010
+      move_xy_m: [0.0036, 0.0036]
+
+  test:
+    - id: test_01_ellipsoid_asym_press
+      shape: ellipsoid
+      radii_m: [0.0080, 0.0035, 0.0045]
+      euler_xyz_deg: [0.0, 10.0, 45.0]
+      xy_m: [0.0045, -0.0040]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0013
+      move_xy_m: [0.0, 0.0]
+    - id: test_02_wedge_ridge_press
+      shape: rounded_wedge
+      r_tip_m: 0.0012
+      half_w_m: 0.0035
+      height_m: 0.0045
+      length_m: 0.014
+      yaw_deg: 25.0
+      xy_m: [-0.0015, 0.0020]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0012
+      move_xy_m: [0.0, 0.0]
+    - id: test_03_double_bump_asym_press
+      shape: twin_spheres
+      radius_1_m: 0.0045
+      xy_1_m: [-0.0045, -0.0015]
+      z_offset_1_m: 0.0
+      radius_2_m: 0.0040
+      xy_2_m: [0.0050, 0.0025]
+      z_offset_2_m: 0.00025
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0012
+      move_xy_m: [0.0, 0.0]
+    - id: test_04_sphere_r7p5_roll_diag
+      shape: sphere
+      radius_m: 0.0075
+      xy_m: [-0.0035, 0.0020]
+      mode: roll
+      settle_steps: 3
+      press_steps: 18
+      hold_steps: 0
+      move_steps: 24
+      depth_m: 0.0010
+      move_xy_m: [0.0045, -0.0025]
+    - id: test_05_tilted_cube_corner_slide
+      shape: superellipsoid_box
+      half_extents_m: [0.0030, 0.0030, 0.0030]
+      power_p: 0.30
+      euler_xyz_deg: [20.0, 18.0, 0.0]
+      xy_m: [-0.0020, 0.0015]
+      mode: slide
+      settle_steps: 3
+      press_steps: 18
+      hold_steps: 0
+      move_steps: 24
+      depth_m: 0.0011
+      move_xy_m: [0.0036, -0.0024]
+    - id: test_06_sphere_r3_edge_press
+      shape: sphere
+      radius_m: 0.003
+      xy_m: [0.0125, 0.0105]
+      mode: press
+      settle_steps: 3
+      press_steps: 28
+      hold_steps: 2
+      move_steps: 0
+      depth_m: 0.0012
+      move_xy_m: [0.0, 0.0]
+
+thresholds:
+  constitutive_E_rel_err_max: 0.005
+  constitutive_nu_abs_err_max: 0.002
+  constitutive_pk1_rel_err_max: 1.0e-5
+  barycentric_rest_err_max_m: 1.0e-12
+  tracking_lag_max_m: 1.0e-5
+  surface_foldover_max: 0
+  out_of_fov_max: 0
+  oracle_3d_median_full_nrmse_max: 0.08
+  oracle_3d_median_def_nrmse_max: 0.15
+  oracle_3d_p90_full_nrmse_max: 0.15
+  proj_2d_median_full_nrmse_max: 0.12
+  proj_2d_median_def_nrmse_max: 0.22
+  proj_2d_p90_full_nrmse_max: 0.20

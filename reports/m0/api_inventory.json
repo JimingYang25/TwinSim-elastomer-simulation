@@ -1,0 +1,1310 @@
+{
+  "package_dir": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Lib\\site-packages\\uipc",
+  "uipc_version": "0.0.29",
+  "file_count": 100,
+  "bundled_blender_or_examples": [],
+  "top_level_attrs": [
+    "AngleAxis",
+    "Animation",
+    "Engine",
+    "Exception",
+    "Float",
+    "I32",
+    "I64",
+    "IndexT",
+    "Logger",
+    "Matrix12x12",
+    "Matrix2x2",
+    "Matrix3x3",
+    "Matrix4x4",
+    "Matrix6x6",
+    "Matrix9x9",
+    "Quaternion",
+    "ResidentThread",
+    "Scene",
+    "SceneIO",
+    "SizeT",
+    "Timer",
+    "Transform",
+    "U32",
+    "U64",
+    "Vector12",
+    "Vector2",
+    "Vector3",
+    "Vector4",
+    "Vector6",
+    "Vector9",
+    "World",
+    "adapter",
+    "assets",
+    "backend",
+    "build_info",
+    "builtin",
+    "cli",
+    "config",
+    "constitution",
+    "core",
+    "default_config",
+    "dev",
+    "diff_sim",
+    "geometry",
+    "init",
+    "pathlib",
+    "profile",
+    "pyuipc",
+    "unit",
+    "usd",
+    "view"
+  ],
+  "submodules": {
+    "uipc": [
+      "AngleAxis",
+      "Animation",
+      "Engine",
+      "Exception",
+      "Float",
+      "I32",
+      "I64",
+      "IndexT",
+      "Logger",
+      "Matrix12x12",
+      "Matrix2x2",
+      "Matrix3x3",
+      "Matrix4x4",
+      "Matrix6x6",
+      "Matrix9x9",
+      "Quaternion",
+      "ResidentThread",
+      "Scene",
+      "SceneIO",
+      "SizeT",
+      "Timer",
+      "Transform",
+      "U32",
+      "U64",
+      "Vector12",
+      "Vector2",
+      "Vector3",
+      "Vector4",
+      "Vector6",
+      "Vector9",
+      "World",
+      "adapter",
+      "assets",
+      "backend",
+      "build_info",
+      "builtin",
+      "cli",
+      "config",
+      "constitution",
+      "core",
+      "default_config",
+      "dev",
+      "diff_sim",
+      "geometry",
+      "init",
+      "pathlib",
+      "profile",
+      "pyuipc",
+      "unit",
+      "usd",
+      "view"
+    ],
+    "uipc.__main__": [
+      "COMMANDS",
+      "Sequence",
+      "annotations",
+      "importlib",
+      "main",
+      "sys"
+    ],
+    "uipc.adapter": [],
+    "uipc.adapter.torch": [
+      "<import_error: No module named 'torch'>"
+    ],
+    "uipc.adapter.warp": [
+      "<import_error: No module named 'warp'>"
+    ],
+    "uipc.assets": [
+      "HfApi",
+      "REPO_ID",
+      "RepoFolder",
+      "Scene",
+      "SceneIO",
+      "SimplicialComplex",
+      "SimplicialComplexIO",
+      "asset_path",
+      "importlib",
+      "list_assets",
+      "load",
+      "pathlib",
+      "read_mesh",
+      "show",
+      "snapshot_download",
+      "strip_constitutions"
+    ],
+    "uipc.backend": [
+      "AnimatorVisitor",
+      "Buffer",
+      "BufferView",
+      "DiffSimVisitor",
+      "SceneVisitor",
+      "WorldVisitor"
+    ],
+    "uipc.builtin": [
+      "AbstractSimplicialComplex",
+      "AffineBody",
+      "ConstitutionUIDCollection",
+      "Constraint",
+      "FiniteElement",
+      "Geometry",
+      "ImplicitGeometry",
+      "ImplicitGeometryUIDCollection",
+      "InterAffineBody",
+      "InterPrimitive",
+      "SimplicialComplex",
+      "UIDInfo",
+      "UIDRegister",
+      "abd_mass",
+      "abd_mass_x_bar",
+      "abd_mass_x_bar_x_bar",
+      "adaptive",
+      "aim_position",
+      "aim_transform",
+      "backend_abd_body_offset",
+      "backend_fem_vertex_offset",
+      "constitution_uid",
+      "constraint_uids",
+      "contact_element_id",
+      "d_hat",
+      "dof_count",
+      "dof_offset",
+      "external_kinetic",
+      "extra_constitution_uids",
+      "global_vertex_offset",
+      "gravity",
+      "implicit_geometry_uid",
+      "is_codim",
+      "is_constrained",
+      "is_dynamic",
+      "is_facet",
+      "is_fixed",
+      "is_surf",
+      "mass_density",
+      "orient",
+      "parent_id",
+      "position",
+      "self_collision",
+      "subscene_element_id",
+      "thickness",
+      "topo",
+      "transform",
+      "velocity",
+      "volume"
+    ],
+    "uipc.cli": [],
+    "uipc.cli.__main__": [
+      "Path",
+      "discover_cli_tools",
+      "importlib",
+      "inspect",
+      "main",
+      "sys"
+    ],
+    "uipc.cli.benchmark": [
+      "argparse",
+      "main",
+      "sys"
+    ],
+    "uipc.cli.config_schema": [
+      "Scene",
+      "Sequence",
+      "annotations",
+      "argparse",
+      "json",
+      "main"
+    ],
+    "uipc.cli.doctor": [
+      "Any",
+      "Iterable",
+      "Path",
+      "Sequence",
+      "annotations",
+      "architecture_code_path",
+      "architecture_supports",
+      "argparse",
+      "collect_diagnostics",
+      "contextlib",
+      "csv",
+      "ctypes",
+      "find_cuda_backend",
+      "importlib",
+      "json",
+      "load_backend_library",
+      "load_policy",
+      "main",
+      "os",
+      "parse_architectures",
+      "parse_nvidia_smi_rows",
+      "platform",
+      "print_report",
+      "query_gpus",
+      "re",
+      "required_driver_for_architecture",
+      "shutil",
+      "subprocess",
+      "sys",
+      "tempfile",
+      "version_at_least"
+    ],
+    "uipc.cli.mesh_doctor": [
+      "AffineBodyConstitution",
+      "MeshDoctor",
+      "SimplicialComplexIO",
+      "ap",
+      "main",
+      "os",
+      "sys",
+      "uipc"
+    ],
+    "uipc.cli.uid_info": [
+      "ConstitutionUIDInfo",
+      "ImplicitGeometryUIDInfo",
+      "ap",
+      "main"
+    ],
+    "uipc.constitution": [
+      "ARAP",
+      "AffineBodyConstitution",
+      "AffineBodyDrivingPrismaticJoint",
+      "AffineBodyDrivingRevoluteJoint",
+      "AffineBodyExternalBodyForce",
+      "AffineBodyFixedJoint",
+      "AffineBodyPrismaticJoint",
+      "AffineBodyPrismaticJointExternalForce",
+      "AffineBodyPrismaticJointLimit",
+      "AffineBodyRevoluteJoint",
+      "AffineBodyRevoluteJointExternalForce",
+      "AffineBodyRevoluteJointLimit",
+      "AffineBodyRod",
+      "AffineBodyShell",
+      "AffineBodySphericalJoint",
+      "Constraint",
+      "DiscreteShellBending",
+      "ElasticModuli",
+      "ElasticModuli2D",
+      "Empty",
+      "ExternalArticulationConstraint",
+      "FiniteElementConstitution",
+      "FiniteElementExternalForce",
+      "FiniteElementExtraConstitution",
+      "HookeanSpring",
+      "IConstitution",
+      "InterAffineBodyConstitution",
+      "InterAffineBodyExtraConstitution",
+      "InterPrimitiveConstitution",
+      "KirchhoffRodBending",
+      "LinearMotor",
+      "NeoHookeanShell",
+      "Particle",
+      "RotatingMotor",
+      "SoftPositionConstraint",
+      "SoftTransformConstraint",
+      "SoftVertexEdgeStitch",
+      "SoftVertexStitch",
+      "SoftVertexTriangleStitch",
+      "StableNeoHookean",
+      "StrainLimitingBaraffWitkinShell",
+      "StrainPlasticDiscreteShellBending",
+      "StressPlasticDiscreteShellBending"
+    ],
+    "uipc.core": [
+      "AffineBodyStateAccessorFeature",
+      "Animation",
+      "Animator",
+      "ConstitutionTabular",
+      "ContactElement",
+      "ContactModel",
+      "ContactModelCollection",
+      "ContactSystemFeature",
+      "ContactTabular",
+      "DiffSim",
+      "DistanceDiagnoserFeature",
+      "Engine",
+      "EngineStatus",
+      "EngineStatusCollection",
+      "Error",
+      "Feature",
+      "FeatureCollection",
+      "FiniteElementStateAccessorFeature",
+      "IEngine",
+      "Object",
+      "PyIEngine",
+      "SanityCheckMessage",
+      "SanityCheckResult",
+      "SanityChecker",
+      "Scene",
+      "SceneFactory",
+      "SceneIO",
+      "SceneSnapshot",
+      "SceneSnapshotCommit",
+      "SubsceneElement",
+      "SubsceneModel",
+      "SubsceneModelCollection",
+      "SubsceneTabular",
+      "Success",
+      "Warning",
+      "World"
+    ],
+    "uipc.dev": [
+      "ConstitutionUIDInfo",
+      "ImplicitGeometryUIDInfo",
+      "MeshDoctor",
+      "mesh_doctor",
+      "uid_info"
+    ],
+    "uipc.dev.mesh_doctor": [
+      "AffineBodyConstitution",
+      "IConstitution",
+      "MeshDoctor",
+      "SimplicialComplex",
+      "SimplicialComplexIO",
+      "imgui",
+      "label_open_edge",
+      "linemesh",
+      "np",
+      "os",
+      "ps",
+      "uipc"
+    ],
+    "uipc.dev.uid_info": [
+      "ConstitutionUIDInfo",
+      "ImplicitGeometryUIDInfo",
+      "UIDInfo",
+      "builtin"
+    ],
+    "uipc.diff_sim": [
+      "ParameterCollection"
+    ],
+    "uipc.geometry": [
+      "AttributeCollection",
+      "AttributeIO",
+      "AttributeSlotFloat",
+      "AttributeSlotI32",
+      "AttributeSlotI64",
+      "AttributeSlotMatrix12x12",
+      "AttributeSlotMatrix2x2",
+      "AttributeSlotMatrix3x3",
+      "AttributeSlotMatrix4x4",
+      "AttributeSlotMatrix6x6",
+      "AttributeSlotMatrix9x9",
+      "AttributeSlotString",
+      "AttributeSlotU32",
+      "AttributeSlotU64",
+      "AttributeSlotVector12",
+      "AttributeSlotVector2",
+      "AttributeSlotVector2i",
+      "AttributeSlotVector3",
+      "AttributeSlotVector3i",
+      "AttributeSlotVector4",
+      "AttributeSlotVector4i",
+      "AttributeSlotVector6",
+      "AttributeSlotVector9",
+      "CStringSpan",
+      "Geometry",
+      "GeometryAtlas",
+      "GeometrySlot",
+      "IAttributeSlot",
+      "IGeometry",
+      "ImplicitGeometry",
+      "ImplicitGeometrySlot",
+      "SimplicialComplex",
+      "SimplicialComplexIO",
+      "SimplicialComplexSlot",
+      "SpreadSheetIO",
+      "StringSpan",
+      "UrdfController",
+      "UrdfIO",
+      "affine_body",
+      "apply_region",
+      "apply_transform",
+      "closest_vertex_edge_pairs",
+      "closest_vertex_triangle_pairs",
+      "compute_mesh_d_hat",
+      "constitution_type",
+      "extract_surface",
+      "facet_closure",
+      "flip_inward_triangles",
+      "ground",
+      "halfplane",
+      "is_trimesh_closed",
+      "label_connected_vertices",
+      "label_open_edge",
+      "label_region",
+      "label_surface",
+      "label_triangle_orient",
+      "linemesh",
+      "merge",
+      "optimal_transform",
+      "pointcloud",
+      "points_from_volume",
+      "tetmesh",
+      "tetrahedralization_default_config",
+      "tetrahedralize",
+      "trimesh"
+    ],
+    "uipc.gui": [
+      "Callable",
+      "Literal",
+      "Scene",
+      "SceneGUI",
+      "SceneIO",
+      "SceneVisitor",
+      "SimplicialComplex",
+      "SimplicialComplexSlot",
+      "Vector3",
+      "apply_transform",
+      "builtin",
+      "core",
+      "extract_surface",
+      "merge",
+      "np",
+      "ps",
+      "view"
+    ],
+    "uipc.profile": [
+      "Session",
+      "TYPE_CHECKING",
+      "annotations",
+      "check_baseline",
+      "compare",
+      "create_baseline",
+      "json",
+      "load_result",
+      "pathlib",
+      "platform",
+      "run",
+      "session",
+      "sys",
+      "time",
+      "traceback"
+    ],
+    "uipc.profile.baseline": [
+      "Any",
+      "Iterable",
+      "PathLike",
+      "SCHEMA_VERSION",
+      "annotations",
+      "check_baseline",
+      "create_baseline",
+      "format_check_report",
+      "json",
+      "math",
+      "pathlib",
+      "result_metrics"
+    ],
+    "uipc.profile.nsight": [
+      "Any",
+      "Session",
+      "TYPE_CHECKING",
+      "analyze_bottlenecks",
+      "annotations",
+      "csv",
+      "export_csv",
+      "find_ncu",
+      "io",
+      "json",
+      "os",
+      "parse_ncu_csv",
+      "pathlib",
+      "platform",
+      "re",
+      "run",
+      "session",
+      "shutil",
+      "subprocess",
+      "sys"
+    ],
+    "uipc.stats": [
+      "Any",
+      "Iterable",
+      "Literal",
+      "Logger",
+      "Mapping",
+      "MaxNLocator",
+      "PathLike",
+      "SimulationStats",
+      "annotations",
+      "copy",
+      "json",
+      "mpatches",
+      "np",
+      "os",
+      "pathlib",
+      "plt",
+      "re"
+    ],
+    "uipc.unit": [
+      "GPa",
+      "MPa",
+      "N",
+      "Pa",
+      "kPa",
+      "km",
+      "m",
+      "mm",
+      "s"
+    ]
+  },
+  "scene_default_config": {
+    "cfl": {
+      "enable": 0
+    },
+    "collision_detection": {
+      "method": "info_stackless_bvh"
+    },
+    "contact": {
+      "adaptive": {
+        "init_kappa": 1000000000.0,
+        "kappa_eval_scale": 1e-16,
+        "max_kappa": 100000000000.0,
+        "min_kappa": 100000000.0
+      },
+      "al-ipc": {
+        "alpha_lower_bound": 1e-06,
+        "decay_factor": 0.3,
+        "mu_scale_abd": 100000.0,
+        "mu_scale_diag_norm": 0.1,
+        "mu_scale_fem": 50000000.0,
+        "mu_scale_mode": "per_vertex",
+        "toi_threshold": 0.1
+      },
+      "constitution": "ipc",
+      "d_hat": 0.01,
+      "d_hat_relative": 0.0,
+      "enable": 1,
+      "eps_velocity": 0.01,
+      "eps_velocity_relative": 0.0,
+      "friction": {
+        "enable": 1
+      }
+    },
+    "diff_sim": {
+      "enable": 0
+    },
+    "dt": 0.01,
+    "extras": {
+      "debug": {
+        "dump_linear_pcg": 0,
+        "dump_linear_system": 0,
+        "dump_mas_matrices": 0,
+        "dump_surface": 0
+      },
+      "strict_mode": {
+        "enable": 0
+      }
+    },
+    "gravity": [
+      [
+        0.0
+      ],
+      [
+        -9.8
+      ],
+      [
+        0.0
+      ]
+    ],
+    "integrator": {
+      "type": "bdf1"
+    },
+    "line_search": {
+      "max_iter": 8,
+      "report_energy": 0
+    },
+    "linear_system": {
+      "check_interval": 5,
+      "fem_preconditioner": "diag",
+      "solver": "fused_pcg",
+      "tol_rate": 0.001,
+      "use_cuda_graph": 1
+    },
+    "newton": {
+      "ccd_tol": 1.0,
+      "max_iter": 1024,
+      "min_iter": 0,
+      "semi_implicit": {
+        "K_min": 6,
+        "beta_tol": 0.001,
+        "enable": 1
+      },
+      "transrate_tol": 0.1,
+      "use_adaptive_tol": 0,
+      "velocity_tol": 0.05,
+      "velocity_tol_relative": 0.0
+    },
+    "sanity_check": {
+      "enable": 1,
+      "mode": "normal"
+    }
+  },
+  "scene_attrs": [
+    "ConfigAttributes",
+    "Geometries",
+    "Objects",
+    "animator",
+    "config",
+    "config_schema",
+    "constitution_tabular",
+    "contact_tabular",
+    "default_config",
+    "diff_sim",
+    "geometries",
+    "objects",
+    "subscene_tabular",
+    "validate_config"
+  ],
+  "constitutions": {
+    "ARAP": "ARAP (As-Rigid-As-Possible) constitution for elastic deformation.",
+    "AffineBodyConstitution": "AffineBodyConstitution for rigid body simulation with affine transformations.",
+    "AffineBodyDrivingPrismaticJoint": "AffineBodyDrivingPrismaticJoint constitution for driving prismatic (sliding) joints between affine bodies.",
+    "AffineBodyDrivingRevoluteJoint": "AffineBodyDrivingRevoluteJoint constitution for driving revolute (hinge) joints between affine bodies.",
+    "AffineBodyExternalBodyForce": "IConstitution interface for all constitution types (material models and constraints).",
+    "AffineBodyFixedJoint": "AffineBodyFixedJoint constitution for fixed (rigid) joints between affine bodies.",
+    "AffineBodyPrismaticJoint": "AffineBodyPrismaticJoint constitution for prismatic (sliding) joints between affine bodies.",
+    "AffineBodyPrismaticJointExternalForce": "Applies external force along the prismatic joint axis between two connected affine bodies.",
+    "AffineBodyPrismaticJointLimit": "AffineBodyPrismaticJointLimit cubic penalty limit on prismatic joint value.",
+    "AffineBodyRevoluteJoint": "AffineBodyRevoluteJoint constitution for revolute (hinge) joints between affine bodies.",
+    "AffineBodyRevoluteJointExternalForce": "Applies external torque around the revolute joint axis between two connected affine bodies.",
+    "AffineBodyRevoluteJointLimit": "AffineBodyRevoluteJointLimit cubic penalty limit on revolute joint angle.",
+    "AffineBodyRod": "Codimensional 1D (rod) affine body constitution. |  | Convenience subclass of AffineBodyConstitution for edge meshes (polylines) | treated as thin rods with a circular cross-section of a given radius.",
+    "AffineBodyShell": "Codimensional 2D (shell) affine body constitution. |  | Convenience subclass of AffineBodyConstitution for open triangle meshes | treated as thin shells with a given thickness.",
+    "AffineBodySphericalJoint": "AffineBodySphericalJoint constitution for ball-and-socket joints between affine bodies. | Constrains only the translational degrees of freedom (anchor points coincide), | while allowing free relative rotation.",
+    "Constraint": "Constraint base class for simulation constraints.",
+    "DiscreteShellBending": "DiscreteShellBending constitution for shell bending energy.",
+    "ElasticModuli": "ElasticModuli class for elastic material parameters (Lame parameters).",
+    "ElasticModuli2D": "ElasticModuli2D class for codim 2D elastic material parameters (Lame parameters).",
+    "Empty": "Empty constitution (no material properties, used for mass-only elements).",
+    "ExternalArticulationConstraint": "External articulation constraint for incorporating external kinetic energy into the IPC system. |  | Controls motion of affine bodies by prescribing articulation DOFs (joint positions, angles, etc.). | Kinetic energy: K = 1/2(delta_theta - delta_theta_tilde)^T M^t (delta_theta - delta_theta_tilde).",
+    "FiniteElementConstitution": "FiniteElementConstitution base class for finite element material models.",
+    "FiniteElementExternalForce": "IConstitution interface for all constitution types (material models and constraints).",
+    "FiniteElementExtraConstitution": "FiniteElementExtraConstitution base class for extra finite element constitutions (e.g., bending).",
+    "HookeanSpring": "HookeanSpring constitution for linear elastic spring behavior.",
+    "IConstitution": "IConstitution interface for all constitution types (material models and constraints).",
+    "InterAffineBodyConstitution": "InterAffineBodyConstitution base class for constitutions between affine bodies (e.g., joints).",
+    "InterAffineBodyExtraConstitution": "InterAffineBodyExtraConstitution base class for extra constitutions on inter-affine-body geometries.",
+    "InterPrimitiveConstitution": "InterPrimitiveConstitution base class for constitutions between primitives (e.g., stitching).",
+    "KirchhoffRodBending": "KirchhoffRodBending constitution for rod bending energy.",
+    "LinearMotor": "LinearMotor constraint for applying linear motion to affine bodies.",
+    "NeoHookeanShell": "NeoHookeanShell constitution for neo-Hookean shell material.",
+    "Particle": "Particle constitution for point-mass simulation.",
+    "RotatingMotor": "RotatingMotor constraint for applying rotational motion to affine bodies.",
+    "SoftPositionConstraint": "SoftPositionConstraint for constraining vertex positions with soft (penalty-based) constraints.",
+    "SoftTransformConstraint": "SoftTransformConstraint for constraining affine transforms with soft (penalty-based) constraints.",
+    "SoftVertexEdgeStitch": "SoftVertexEdgeStitch: (vertex, edge) pairs form triangles with NeoHookeanShell energy. UID 29.",
+    "SoftVertexStitch": "SoftVertexStitch constitution for stitching vertices between geometries with soft constraints.",
+    "SoftVertexTriangleStitch": "SoftVertexTriangleStitch: (vertex, triangle) pairs form tetrahedra with StableNeoHookean energy. UID 30.",
+    "StableNeoHookean": "StableNeoHookean constitution for stable neo-Hookean hyperelastic material.",
+    "StrainLimitingBaraffWitkinShell": "StrainLimitingBaraffWitkinShell constitution with strain limiting (Baraff-Witkin method).",
+    "StrainPlasticDiscreteShellBending": "StrainPlasticDiscreteShellBending constitution for shell bending with strain-threshold plastic rest-angle evolution.",
+    "StressPlasticDiscreteShellBending": "StressPlasticDiscreteShellBending constitution for stress-based ECI shell bending plasticity."
+  },
+  "geometry_sigs": {
+    "AttributeCollection": "AttributeCollection class for managing collections of attributes (scalars, vectors, matrices, strings).",
+    "AttributeIO": "AttributeIO class for reading attributes from files.",
+    "AttributeSlotFloat": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotI32": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotI64": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotMatrix12x12": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotMatrix2x2": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotMatrix3x3": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotMatrix4x4": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotMatrix6x6": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotMatrix9x9": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotString": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotU32": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotU64": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector12": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector2": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector2i": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector3": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector3i": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector4": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector4i": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector6": "IAttributeSlot interface for attribute slots.",
+    "AttributeSlotVector9": "IAttributeSlot interface for attribute slots.",
+    "CStringSpan": "",
+    "Geometry": "Geometry class representing geometric data with meta and instance attributes.",
+    "GeometryAtlas": "GeometryAtlas class for managing multiple geometries and attribute collections.",
+    "GeometrySlot": "GeometrySlot class representing a slot containing a geometry.",
+    "IAttributeSlot": "IAttributeSlot interface for attribute slots.",
+    "IGeometry": "Interface for geometry types.",
+    "ImplicitGeometry": "ImplicitGeometry class representing implicit surfaces (defined by functions, e.g., planes, spheres).",
+    "ImplicitGeometrySlot": "ImplicitGeometrySlot class representing a slot containing an implicit geometry.",
+    "SimplicialComplex": "SimplicialComplex class representing a simplicial complex (mesh) with vertices, edges, triangles, and tetrahedra.",
+    "SimplicialComplexIO": "SimplicialComplexIO class for reading and writing simplicial complexes to/from files.",
+    "SimplicialComplexSlot": "SimplicialComplexSlot class representing a slot containing a simplicial complex.",
+    "SpreadSheetIO": "SpreadSheetIO class for writing simplicial complexes to spreadsheet formats (JSON, CSV).",
+    "StringSpan": "",
+    "UrdfController": "UrdfController class for controlling URDF robot models.",
+    "UrdfIO": "UrdfIO class for loading URDF robot models.",
+    "affine_body": "",
+    "apply_region": "apply_region(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> list |  | Split a simplicial complex by regions. | Args",
+    "apply_transform": "apply_transform(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> list |  | Apply transforms to a simplicial complex, splitting into multiple complexes. | Args",
+    "closest_vertex_edge_pairs": "closest_vertex_edge_pairs(vertex_mesh: uipc._native.pyuipc.geometry.SimplicialComplex, edge_mesh: uipc._native.pyuipc.geometry.SimplicialComplex, max_distance: typing.SupportsFloat | typing.SupportsIndex) -> uipc._native.pyuipc.geometry.Geometry |  | Find vertex-edge pairs between two meshes within max_distance. |",
+    "closest_vertex_triangle_pairs": "closest_vertex_triangle_pairs(vertex_mesh: uipc._native.pyuipc.geometry.SimplicialComplex, triangle_mesh: uipc._native.pyuipc.geometry.SimplicialComplex, max_distance: typing.SupportsFloat | typing.SupportsIndex, max_distance_attr: str = '', group: str = '') -> uipc._native.pyuipc.geometry.Geometry |  | Find vertex\u2013triangle pairs between two meshes within max_distance. |",
+    "compute_mesh_d_hat": "compute_mesh_d_hat(sc: uipc._native.pyuipc.geometry.SimplicialComplex, max_d_hat: typing.SupportsFloat | typing.SupportsIndex) -> uipc._native.pyuipc.geometry.AttributeSlotFloat |  | Compute mesh d_hat (characteristic length) parameter. | Args",
+    "constitution_type": "constitution_type(geo: uipc._native.pyuipc.geometry.Geometry) -> str |  | Get the constitution type for a geometry. | Args",
+    "extract_surface": "extract_surface(*args, **kwargs) | Overloaded function. |  | 1. extract_surface(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> uipc._native.pyuipc.geometry.SimplicialComplex",
+    "facet_closure": "facet_closure(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Compute the facet closure of a simplicial complex. | Args",
+    "flip_inward_triangles": "flip_inward_triangles(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Flip inward-facing triangles to face outward. | Args",
+    "ground": "ground(height: typing.SupportsFloat | typing.SupportsIndex = 0.0, N: typing.Annotated[numpy.typing.ArrayLike, numpy.float64] = array([[0.], [1.], [0.]])) -> uipc._native.pyuipc.geometry.ImplicitGeometry |  | Create a ground plane implicit geometry. | Args",
+    "halfplane": "halfplane(P: typing.Annotated[numpy.typing.ArrayLike, numpy.float64] = array([[0.], [0.], [0.]]), N: typing.Annotated[numpy.typing.ArrayLike, numpy.float64] = array([[0.], [1.], [0.]])) -> uipc._native.pyuipc.geometry.ImplicitGeometry |  | Create a half-plane implicit geometry. | Args",
+    "is_trimesh_closed": "is_trimesh_closed(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> bool |  | Check if a triangular mesh is closed (watertight). | Args",
+    "label_connected_vertices": "label_connected_vertices(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> uipc._native.pyuipc.geometry.AttributeSlotI32 |  | Label connected components of vertices. | Args",
+    "label_open_edge": "label_open_edge(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> uipc._native.pyuipc.geometry.AttributeSlotI32 |  | Label open edges in a trimesh. | An edge is considered open if it is shared by exactly 1 triangle.",
+    "label_region": "label_region(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> None |  | Label regions in a simplicial complex. | Args",
+    "label_surface": "label_surface(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> None |  | Label surface elements in a simplicial complex. | Args",
+    "label_triangle_orient": "label_triangle_orient(sc: uipc._native.pyuipc.geometry.SimplicialComplex) -> uipc._native.pyuipc.geometry.AttributeSlotI32 |  | Label triangle orientations in a simplicial complex. | Args",
+    "linemesh": "linemesh(Vs: typing.Annotated[numpy.typing.ArrayLike, numpy.float64], Es: typing.Annotated[numpy.typing.ArrayLike, numpy.int32]) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Create a line mesh from vertices and edges. | Args",
+    "merge": "merge(sc_list: list) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Merge multiple simplicial complexes into one. | Args",
+    "optimal_transform": "optimal_transform(*args, **kwargs) | Overloaded function. |  | 1. optimal_transform(src: typing.Annotated[numpy.typing.ArrayLike, numpy.float64], dst: typing.Annotated[numpy.typing.ArrayLike, numpy.float64]) -> numpy.typing.NDArray[numpy.float64]",
+    "pointcloud": "pointcloud(Vs: typing.Annotated[numpy.typing.ArrayLike, numpy.float64]) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Create a point cloud from vertices. | Args",
+    "points_from_volume": "points_from_volume(sc: uipc._native.pyuipc.geometry.SimplicialComplex, resolution: typing.SupportsFloat | typing.SupportsIndex = 0.01) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Generate points from a volume mesh. | Args",
+    "tetmesh": "tetmesh(Vs: typing.Annotated[numpy.typing.ArrayLike, numpy.float64], Ts: typing.Annotated[numpy.typing.ArrayLike, numpy.int32]) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Create a tetrahedral mesh from vertices and tetrahedra. | Args",
+    "tetrahedralization_default_config": "tetrahedralization_default_config() -> json |  | Return native tetrahedralization options. Strict surface preservation is enabled by default.",
+    "tetrahedralize": "tetrahedralize(surface: uipc._native.pyuipc.geometry.SimplicialComplex, config: json = {'preserve_surface': True, 'quality_passes': 4, 'refinement_budget': 256, 'target_edge_length': 0.0}) -> tuple[uipc._native.pyuipc.geometry.SimplicialComplex, json] |  | Build a tetrahedral solid and return (mesh, report). | preserve_surface=True locks the original vertex coordinates/indices and every",
+    "trimesh": "trimesh(Vs: typing.Annotated[numpy.typing.ArrayLike, numpy.float64], Fs: typing.Annotated[numpy.typing.ArrayLike, numpy.int32]) -> uipc._native.pyuipc.geometry.SimplicialComplex |  | Create a triangular mesh from vertices and faces. | Args"
+  },
+  "tet_probe": {
+    "tetmesh_attrs": [
+      "EdgeAttributes",
+      "InstanceAttributes",
+      "MetaAttributes",
+      "TetrahedronAttributes",
+      "TriangleAttributes",
+      "VertexAttributes",
+      "clone",
+      "copy",
+      "dim",
+      "edges",
+      "instances",
+      "meta",
+      "positions",
+      "tetrahedra",
+      "to_json",
+      "transforms",
+      "triangles",
+      "type",
+      "vertices"
+    ],
+    "snh_attrs": [
+      "apply_to",
+      "default_config",
+      "name",
+      "type",
+      "uid"
+    ],
+    "mesh_attribute_slots": {
+      "vertices": {
+        "methods": [
+          "clear",
+          "create",
+          "destroy",
+          "find",
+          "reserve",
+          "resize",
+          "share",
+          "size",
+          "to_json"
+        ],
+        "names": [],
+        "found_candidates": {
+          "is_fixed": {
+            "type": "AttributeSlotI32",
+            "view_writable": true
+          },
+          "thickness": {
+            "type": "AttributeSlotFloat",
+            "view_writable": true
+          }
+        }
+      },
+      "edges": {
+        "methods": [
+          "clear",
+          "create",
+          "destroy",
+          "find",
+          "reserve",
+          "resize",
+          "share",
+          "size",
+          "to_json",
+          "topo"
+        ],
+        "names": [],
+        "found_candidates": {}
+      },
+      "triangles": {
+        "methods": [
+          "clear",
+          "create",
+          "destroy",
+          "find",
+          "reserve",
+          "resize",
+          "share",
+          "size",
+          "to_json",
+          "topo"
+        ],
+        "names": [],
+        "found_candidates": {}
+      },
+      "tetrahedra": {
+        "methods": [
+          "clear",
+          "create",
+          "destroy",
+          "find",
+          "reserve",
+          "resize",
+          "share",
+          "size",
+          "to_json",
+          "topo"
+        ],
+        "names": [],
+        "found_candidates": {
+          "mu": {
+            "type": "AttributeSlotFloat",
+            "view_writable": true
+          },
+          "lambda": {
+            "type": "AttributeSlotFloat",
+            "view_writable": true
+          }
+        }
+      },
+      "instances": {
+        "methods": [
+          "clear",
+          "create",
+          "destroy",
+          "find",
+          "reserve",
+          "resize",
+          "share",
+          "size",
+          "to_json"
+        ],
+        "names": [],
+        "found_candidates": {}
+      },
+      "meta": {
+        "methods": [
+          "create",
+          "destroy",
+          "find",
+          "share",
+          "to_json"
+        ],
+        "names": [],
+        "found_candidates": {
+          "mass_density": {
+            "type": "AttributeSlotFloat",
+            "view_writable": true
+          },
+          "constitution_uid": {
+            "type": "AttributeSlotU64",
+            "view_writable": true
+          }
+        }
+      }
+    }
+  },
+  "scene_probe": {
+    "scene_instance_attrs": [
+      "ConfigAttributes",
+      "Geometries",
+      "Objects",
+      "animator",
+      "config",
+      "config_schema",
+      "constitution_tabular",
+      "contact_tabular",
+      "default_config",
+      "diff_sim",
+      "geometries",
+      "objects",
+      "subscene_tabular",
+      "validate_config"
+    ],
+    "contact_tabular_attrs": [
+      "at",
+      "contact_models",
+      "create",
+      "default_element",
+      "default_model",
+      "element_count",
+      "insert"
+    ],
+    "contact_tabular_sigs": {
+      "at": "at(self: uipc._native.pyuipc.core.ContactTabular, i: typing.SupportsInt | typing.SupportsIndex, j: typing.SupportsInt | typing.SupportsIndex) -> uipc._native.pyuipc.core.ContactModel |  | Get the contact model between two elements. | Args",
+      "contact_models": "contact_models(self: uipc._native.pyuipc.core.ContactTabular) -> uipc._native.pyuipc.core.ContactModelCollection |  | Get the contact model collection. | Returns",
+      "create": "create(self: uipc._native.pyuipc.core.ContactTabular, name: str = '') -> uipc._native.pyuipc.core.ContactElement |  | Create a new contact element. | Args",
+      "default_element": "default_element(self: uipc._native.pyuipc.core.ContactTabular) -> uipc._native.pyuipc.core.ContactElement |  | Get the default contact element. | Returns",
+      "default_model": "default_model(*args, **kwargs) | Overloaded function. |  | 1. default_model(self: uipc._native.pyuipc.core.ContactTabular, friction_rate: typing.SupportsFloat | typing.SupportsIndex, resistance: typing.SupportsFloat | typing.SupportsIndex, enable: bool = True, config: json = {}) -> None",
+      "element_count": "element_count(self: uipc._native.pyuipc.core.ContactTabular) -> int |  | Get the number of contact elements. | Returns",
+      "insert": "insert(self: uipc._native.pyuipc.core.ContactTabular, L: uipc._native.pyuipc.core.ContactElement, R: uipc._native.pyuipc.core.ContactElement, friction_rate: typing.SupportsFloat | typing.SupportsIndex, resistance: typing.SupportsFloat | typing.SupportsIndex, enable: bool = True, config: json = {}) -> int |  | Insert a contact model between two elements. | Args"
+    },
+    "animator_attrs": [
+      "animation_count",
+      "animation_ids",
+      "erase",
+      "has_animation",
+      "insert",
+      "substep"
+    ],
+    "animator_sigs": {
+      "animation_count": "animation_count(self: uipc._native.pyuipc.core.Animator) -> int |  | Get the number of animated objects. | Returns",
+      "animation_ids": "animation_ids(self: uipc._native.pyuipc.core.Animator) -> list[int] |  | Get sorted object ids that have registered animation callbacks. | Returns",
+      "erase": "erase(self: uipc._native.pyuipc.core.Animator, object: typing.SupportsInt | typing.SupportsIndex) -> None |  | Remove animation callback for an object. | Args",
+      "has_animation": "has_animation(self: uipc._native.pyuipc.core.Animator, object_id: typing.SupportsInt | typing.SupportsIndex) -> bool |  | Check whether an object has a registered animation callback. | Args",
+      "insert": "insert(self: uipc._native.pyuipc.core.Animator, object: uipc._native.pyuipc.core.Object, callable: collections.abc.Callable) -> None |  | Insert an animation callback for an object. | Args",
+      "substep": "substep(*args, **kwargs) | Overloaded function. |  | 1. substep(self: uipc._native.pyuipc.core.Animator, substep: typing.SupportsInt | typing.SupportsIndex) -> None"
+    },
+    "constitution_tabular_attrs": [
+      "insert",
+      "types",
+      "uids"
+    ],
+    "objects_attrs": [
+      "create",
+      "created_count",
+      "destroy",
+      "find",
+      "size"
+    ]
+  },
+  "engine_probe": {
+    "Engine_doc": "Engine class for running simulations with a specific backend.",
+    "Engine_attrs": [
+      "backend_name",
+      "default_config",
+      "features",
+      "frame_stats",
+      "status",
+      "to_json",
+      "workspace"
+    ],
+    "World_attrs": [
+      "advance",
+      "dump",
+      "features",
+      "frame",
+      "init",
+      "is_valid",
+      "recover",
+      "retrieve",
+      "sanity_checker",
+      "sync"
+    ],
+    "World_sigs": {
+      "advance": "advance(self: uipc._native.pyuipc.core.World) -> None |  | Advance the simulation by one step.",
+      "dump": "dump(self: uipc._native.pyuipc.core.World) -> bool |  | Dump the world state.",
+      "features": "features(self: uipc._native.pyuipc.core.World) -> uipc._native.pyuipc.core.FeatureCollection |  | Get the feature collection. | Returns",
+      "frame": "frame(self: uipc._native.pyuipc.core.World) -> int |  | Get the current frame number. | Returns",
+      "init": "init(self: uipc._native.pyuipc.core.World, scene: uipc._native.pyuipc.core.Scene) -> None |  | Initialize the world with a scene. | Args",
+      "is_valid": "is_valid(self: uipc._native.pyuipc.core.World) -> bool |  | Check if the world is in a valid state. | Returns",
+      "recover": "recover(self: uipc._native.pyuipc.core.World, dst_frame: typing.SupportsInt | typing.SupportsIndex = 18446744073709551615) -> bool |  | Recover the world state to a specific frame. | Args",
+      "retrieve": "retrieve(self: uipc._native.pyuipc.core.World) -> None |  | Retrieve the world state.",
+      "sanity_checker": "sanity_checker(self: uipc._native.pyuipc.core.World) -> uipc._native.pyuipc.core.SanityChecker |  | Get the sanity checker. | Returns",
+      "sync": "sync(self: uipc._native.pyuipc.core.World) -> None |  | Synchronize the world state."
+    }
+  },
+  "keyword_hits": {
+    "uipc": [
+      "Engine",
+      "World",
+      "backend"
+    ],
+    "uipc.backend": [
+      "AnimatorVisitor",
+      "WorldVisitor"
+    ],
+    "uipc.builtin": [
+      "Constraint",
+      "backend_abd_body_offset",
+      "backend_fem_vertex_offset",
+      "constraint_uids",
+      "contact_element_id",
+      "is_constrained",
+      "is_fixed"
+    ],
+    "uipc.cli.doctor": [
+      "find_cuda_backend",
+      "load_backend_library"
+    ],
+    "uipc.constitution": [
+      "AffineBodyExternalBodyForce",
+      "AffineBodyFixedJoint",
+      "AffineBodyPrismaticJointExternalForce",
+      "AffineBodyRevoluteJointExternalForce",
+      "Constraint",
+      "ExternalArticulationConstraint",
+      "FiniteElementExternalForce",
+      "SoftPositionConstraint",
+      "SoftTransformConstraint",
+      "SoftVertexEdgeStitch",
+      "SoftVertexStitch",
+      "SoftVertexTriangleStitch"
+    ],
+    "uipc.core": [
+      "AffineBodyStateAccessorFeature",
+      "Animator",
+      "ContactElement",
+      "ContactModel",
+      "ContactModelCollection",
+      "ContactSystemFeature",
+      "ContactTabular",
+      "DistanceDiagnoserFeature",
+      "Engine",
+      "EngineStatus",
+      "EngineStatusCollection",
+      "Feature",
+      "FeatureCollection",
+      "FiniteElementStateAccessorFeature",
+      "IEngine",
+      "PyIEngine",
+      "World"
+    ],
+    "uipc.geometry": [
+      "extract_surface",
+      "label_surface",
+      "tetmesh",
+      "tetrahedralization_default_config",
+      "tetrahedralize"
+    ],
+    "uipc.gui": [
+      "extract_surface"
+    ]
+  },
+  "checks": {
+    "uipc_version": {
+      "status": "verified",
+      "value": "0.0.29"
+    },
+    "cuda_engine": {
+      "status": "verified",
+      "evidence": "uipc.Engine"
+    },
+    "constitutions_fem": {
+      "status": "verified",
+      "evidence": [
+        "ARAP",
+        "AffineBodyConstitution",
+        "AffineBodyDrivingPrismaticJoint",
+        "AffineBodyDrivingRevoluteJoint",
+        "AffineBodyExternalBodyForce",
+        "AffineBodyFixedJoint",
+        "AffineBodyPrismaticJoint",
+        "AffineBodyPrismaticJointExternalForce",
+        "AffineBodyPrismaticJointLimit",
+        "AffineBodyRevoluteJoint",
+        "AffineBodyRevoluteJointExternalForce",
+        "AffineBodyRevoluteJointLimit",
+        "AffineBodyRod",
+        "AffineBodyShell",
+        "AffineBodySphericalJoint",
+        "Constraint",
+        "DiscreteShellBending",
+        "ElasticModuli",
+        "ElasticModuli2D",
+        "Empty",
+        "ExternalArticulationConstraint",
+        "FiniteElementConstitution",
+        "FiniteElementExternalForce",
+        "FiniteElementExtraConstitution",
+        "HookeanSpring",
+        "IConstitution",
+        "InterAffineBodyConstitution",
+        "InterAffineBodyExtraConstitution",
+        "InterPrimitiveConstitution",
+        "KirchhoffRodBending",
+        "LinearMotor",
+        "NeoHookeanShell",
+        "Particle",
+        "RotatingMotor",
+        "SoftPositionConstraint",
+        "SoftTransformConstraint",
+        "SoftVertexEdgeStitch",
+        "SoftVertexStitch",
+        "SoftVertexTriangleStitch",
+        "StableNeoHookean",
+        "StrainLimitingBaraffWitkinShell",
+        "StrainPlasticDiscreteShellBending",
+        "StressPlasticDiscreteShellBending"
+      ]
+    },
+    "affine_body": {
+      "status": "verified",
+      "evidence": [
+        "AffineBodyConstitution",
+        "AffineBodyDrivingPrismaticJoint",
+        "AffineBodyDrivingRevoluteJoint",
+        "AffineBodyExternalBodyForce",
+        "AffineBodyFixedJoint",
+        "AffineBodyPrismaticJoint",
+        "AffineBodyPrismaticJointExternalForce",
+        "AffineBodyPrismaticJointLimit",
+        "AffineBodyRevoluteJoint",
+        "AffineBodyRevoluteJointExternalForce",
+        "AffineBodyRevoluteJointLimit",
+        "AffineBodyRod",
+        "AffineBodyShell",
+        "AffineBodySphericalJoint",
+        "InterAffineBodyConstitution",
+        "InterAffineBodyExtraConstitution"
+      ]
+    },
+    "constraints_soft_or_stitch": {
+      "status": "verified",
+      "evidence": [
+        "Constraint",
+        "ExternalArticulationConstraint",
+        "SoftPositionConstraint",
+        "SoftTransformConstraint",
+        "SoftVertexEdgeStitch",
+        "SoftVertexStitch",
+        "SoftVertexTriangleStitch"
+      ]
+    },
+    "per_element_material_attrs": {
+      "status": "verified",
+      "evidence": {
+        "methods": [
+          "clear",
+          "create",
+          "destroy",
+          "find",
+          "reserve",
+          "resize",
+          "share",
+          "size",
+          "to_json",
+          "topo"
+        ],
+        "names": [],
+        "found_candidates": {
+          "mu": {
+            "type": "AttributeSlotFloat",
+            "view_writable": true
+          },
+          "lambda": {
+            "type": "AttributeSlotFloat",
+            "view_writable": true
+          }
+        }
+      }
+    },
+    "animator_motion_control": {
+      "status": "verified",
+      "evidence": {
+        "animation_count": "animation_count(self: uipc._native.pyuipc.core.Animator) -> int |  | Get the number of animated objects. | Returns",
+        "animation_ids": "animation_ids(self: uipc._native.pyuipc.core.Animator) -> list[int] |  | Get sorted object ids that have registered animation callbacks. | Returns",
+        "erase": "erase(self: uipc._native.pyuipc.core.Animator, object: typing.SupportsInt | typing.SupportsIndex) -> None |  | Remove animation callback for an object. | Args",
+        "has_animation": "has_animation(self: uipc._native.pyuipc.core.Animator, object_id: typing.SupportsInt | typing.SupportsIndex) -> bool |  | Check whether an object has a registered animation callback. | Args",
+        "insert": "insert(self: uipc._native.pyuipc.core.Animator, object: uipc._native.pyuipc.core.Object, callable: collections.abc.Callable) -> None |  | Insert an animation callback for an object. | Args",
+        "substep": "substep(*args, **kwargs) | Overloaded function. |  | 1. substep(self: uipc._native.pyuipc.core.Animator, substep: typing.SupportsInt | typing.SupportsIndex) -> None"
+      }
+    },
+    "fixed_vertex_attr": {
+      "status": "verified",
+      "evidence": {
+        "vertices": {
+          "is_fixed": {
+            "type": "AttributeSlotI32",
+            "view_writable": true
+          },
+          "thickness": {
+            "type": "AttributeSlotFloat",
+            "view_writable": true
+          }
+        },
+        "instances": {}
+      }
+    },
+    "contact_force_output_api": {
+      "status": "partial",
+      "evidence": {
+        "uipc": [
+          "Engine",
+          "World",
+          "backend"
+        ],
+        "uipc.backend": [
+          "AnimatorVisitor",
+          "WorldVisitor"
+        ],
+        "uipc.builtin": [
+          "Constraint",
+          "backend_abd_body_offset",
+          "backend_fem_vertex_offset",
+          "constraint_uids",
+          "contact_element_id",
+          "is_constrained",
+          "is_fixed"
+        ],
+        "uipc.cli.doctor": [
+          "find_cuda_backend",
+          "load_backend_library"
+        ],
+        "uipc.constitution": [
+          "AffineBodyExternalBodyForce",
+          "AffineBodyFixedJoint",
+          "AffineBodyPrismaticJointExternalForce",
+          "AffineBodyRevoluteJointExternalForce",
+          "Constraint",
+          "ExternalArticulationConstraint",
+          "FiniteElementExternalForce",
+          "SoftPositionConstraint",
+          "SoftTransformConstraint",
+          "SoftVertexEdgeStitch",
+          "SoftVertexStitch",
+          "SoftVertexTriangleStitch"
+        ],
+        "uipc.core": [
+          "AffineBodyStateAccessorFeature",
+          "Animator",
+          "ContactElement",
+          "ContactModel",
+          "ContactModelCollection",
+          "ContactSystemFeature",
+          "ContactTabular",
+          "DistanceDiagnoserFeature",
+          "Engine",
+          "EngineStatus",
+          "EngineStatusCollection",
+          "Feature",
+          "FeatureCollection",
+          "FiniteElementStateAccessorFeature",
+          "IEngine",
+          "PyIEngine",
+          "World"
+        ],
+        "uipc.geometry": [
+          "extract_surface",
+          "label_surface",
+          "tetmesh",
+          "tetrahedralization_default_config",
+          "tetrahedralize"
+        ],
+        "uipc.gui": [
+          "extract_surface"
+        ]
+      }
+    }
+  }
+}

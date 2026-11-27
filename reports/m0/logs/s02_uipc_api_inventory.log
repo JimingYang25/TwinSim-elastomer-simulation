@@ -1,0 +1,8 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\s02_uipc_api_inventory.py --json-out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\api_inventory.json --md-out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\api_inventory.md
+EXIT: 0
+
+--- STDOUT ---
+Wrote API inventory to D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\api_inventory.json and D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\api_inventory.md
+
+--- STDERR ---
+

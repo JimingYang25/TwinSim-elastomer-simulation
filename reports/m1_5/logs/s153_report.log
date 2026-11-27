@@ -1,0 +1,8 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m1_5\s153_m15_report.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m15_observability.yaml --out-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1_5 --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m1_5
+EXIT: 0
+
+--- STDOUT ---
+Wrote D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1_5\M1_5_REPORT.md and D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m1_5\qc_m15.json (overall_passed=True)
+
+--- STDERR ---
+

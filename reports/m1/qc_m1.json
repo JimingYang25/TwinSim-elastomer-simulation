@@ -1,0 +1,268 @@
+{
+  "milestone": "M1",
+  "calibration_status": "uncalibrated",
+  "overall_passed": true,
+  "contact_gradient_validation_status": "validated",
+  "stage_passed": {
+    "s10_constitutive": true,
+    "s11_hertz": true,
+    "s12_force_validation": true,
+    "s13_thin_layer": true
+  },
+  "checks": [
+    {
+      "name": "Derived Lame-matched E (nu=0.30)",
+      "threshold": "rel_err <= 0.005",
+      "actual": "E=100000.00 Pa (rel_err=1.033e-14)",
+      "passed": true
+    },
+    {
+      "name": "Derived Lame-matched E (nu=0.45)",
+      "threshold": "rel_err <= 0.01",
+      "actual": "E=100000.00 Pa (rel_err=2.401e-14), nu=0.45000",
+      "passed": true
+    },
+    {
+      "name": "NumPy StableNeoHookean PK1 equilibrium check",
+      "threshold": "pk1_rel_err <= 1.0e-5",
+      "actual": "rel_err_030=2.720e-13, rel_err_045=2.720e-13",
+      "passed": true
+    },
+    {
+      "name": "Hertz solver health (all 4 runs)",
+      "threshold": "0 failed/NaN/strict, J>0, gap>0",
+      "actual": "all_healthy=True",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine max-press force error",
+      "threshold": "|rel_err| <= 0.05",
+      "actual": "+0.0324 (0.32171 vs 0.31163 N)",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine loading curve RMSE",
+      "threshold": "rel_rmse <= 0.06",
+      "actual": "0.0184",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine contact radius",
+      "threshold": "|a_sim - a_H| <= 0.600 mm",
+      "actual": "a_sim=3.818 [3.79,3.84] vs 3.491 mm",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine surface profile NRMSE",
+      "threshold": "NRMSE <= 0.05",
+      "actual": "0.0186",
+      "passed": true
+    },
+    {
+      "name": "Hertz mesh convergence (med vs fine force)",
+      "threshold": "rel_diff <= 0.05",
+      "actual": "0.0054",
+      "passed": true
+    },
+    {
+      "name": "Hertz timestep convergence (dt 0.01 vs 0.005)",
+      "threshold": "rel_diff <= 0.02",
+      "actual": "0.0013",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine static equilibrium (hold)",
+      "threshold": "rel <= 0.01",
+      "actual": "3.829e-06",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine quasi-static energy ratio",
+      "threshold": "hold <= 0.001, load <= 0.01",
+      "actual": "hold=1.912e-06, load=1.613e-03",
+      "passed": true
+    },
+    {
+      "name": "Hertz fine indenter tracking lag",
+      "threshold": "<= 1.0e-05 m",
+      "actual": "1.656e-10 m",
+      "passed": true
+    },
+    {
+      "name": "Vertex partitioning (0 unassigned contact verts)",
+      "threshold": "== 0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "name": "Global action-reaction balance (all 100 steps)",
+      "threshold": "<= 1.0e-10",
+      "actual": "6.492e-16",
+      "passed": true
+    },
+    {
+      "name": "Sign & +N/+F separation (press & +X slide)",
+      "threshold": "F_ind_z>0, F_ind_x<0, |F_fric_x|>|F_norm_x|",
+      "actual": "hold_Fz=+0.4783 N, slide_Fx=-0.2053 N (fric=-0.2082, norm=+0.0029)",
+      "passed": true
+    },
+    {
+      "name": "dt^2 scaling ratio (Hertz med dt=0.01 vs 0.005)",
+      "threshold": "|ratio - 4.0|/4.0 <= 0.02",
+      "actual": "ratio=3.99468 (rel_err=1.3298e-03)",
+      "passed": true
+    },
+    {
+      "name": "Physical force invariance across dt",
+      "threshold": "rel_diff <= 0.02",
+      "actual": "1.3298e-03",
+      "passed": true
+    },
+    {
+      "name": "Independent FEM normal equilibrium (hold step 50)",
+      "threshold": "free <= 0.01, base <= 0.01",
+      "actual": "free=2.247e-03, base=1.224e-04",
+      "passed": true
+    },
+    {
+      "name": "Independent FEM tangential+normal equilibrium (slide step 100)",
+      "threshold": "free <= 0.01, base <= 0.01",
+      "actual": "free=1.241e-04, base=1.151e-04",
+      "passed": true
+    },
+    {
+      "name": "Dynamic Coulomb friction ratio (steps 75-100)",
+      "threshold": "|ratio - 0.5|/0.5 <= 0.1",
+      "actual": "mean=0.4871 (rel_err=0.0258)",
+      "passed": true
+    },
+    {
+      "name": "Analytical Hertz fine force agreement",
+      "threshold": "<= 0.05",
+      "actual": "0.0324",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer solver health (4 gated runs)",
+      "threshold": "0 failed/NaN/strict, J>0, gap>0",
+      "actual": "all_healthy=True",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer mesh convergence (med vs fine force)",
+      "threshold": "rel_diff <= 0.05",
+      "actual": "0.0438 (med=0.9388 vs fine=0.8993 N)",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer mesh convergence (profile NRMSE)",
+      "threshold": "NRMSE <= 0.03",
+      "actual": "0.0180",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer mesh convergence (contact radius)",
+      "threshold": "|a_med - a_fine| <= 1.000 mm",
+      "actual": "0.227 mm (med=3.38, fine=3.16)",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer timestep convergence (dt 0.01 vs 0.005)",
+      "threshold": "rel_diff <= 0.02",
+      "actual": "0.0012",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer fine static equilibrium (hold)",
+      "threshold": "rel <= 0.01",
+      "actual": "1.694e-03",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer fine quasi-static energy ratio",
+      "threshold": "hold <= 0.001, load <= 0.01",
+      "actual": "hold=6.196e-11, load=7.376e-05",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer fine retraction recovery",
+      "threshold": "rel <= 0.01",
+      "actual": "3.293e-10 (0.00 um)",
+      "passed": true
+    },
+    {
+      "name": "Thin-layer fine indenter tracking lag",
+      "threshold": "<= 1.0e-05 m",
+      "actual": "7.165e-09 m",
+      "passed": true
+    }
+  ],
+  "stage_status": {
+    "s10_constitutive": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s10_constitutive.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s10_constitutive_check.py",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s10_constitutive.json"
+      ]
+    },
+    "s11_hertz": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s11_hertz.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s11_hertz_benchmark.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m1_hertz.yaml",
+        "--runs-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s11_hertz.json"
+      ]
+    },
+    "s12_force_validation": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s12_force_validation.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s12_contact_force_validation.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m1_force_val.yaml",
+        "--hertz-json",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s11_hertz.json",
+        "--runs-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\force_val",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s12_force_validation.json"
+      ]
+    },
+    "s13_thin_layer": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s13_thin_layer.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s13_thin_layer_benchmark.py",
+        "--config",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m1_thin_layer.yaml",
+        "--runs-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\thin_layer",
+        "--out",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s13_thin_layer.json"
+      ]
+    },
+    "s14_report": {
+      "returncode": 0,
+      "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s14_report.log",
+      "cmd": [
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s14_m1_report.py",
+        "--out-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1",
+        "--runs-dir",
+        "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1"
+      ]
+    }
+  }
+}

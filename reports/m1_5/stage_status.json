@@ -1,0 +1,58 @@
+{
+  "s150_constitutive": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s150_constitutive.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s150_constitutive_regression.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s150_constitutive_regression.json"
+    ]
+  },
+  "s151_trajectories": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s151_trajectories.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s151_generate_trajectories.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1_5",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s151_trajectories.json"
+    ]
+  },
+  "s152_observability": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s152_observability.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s152_observability_eval.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+      "--s151-json",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s151_trajectories.json",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1_5",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\s152_observability.json"
+    ]
+  },
+  "s153_report": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5\\logs\\s153_report.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1_5\\s153_m15_report.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m15_observability.yaml",
+      "--out-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1_5",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1_5"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "s10_constitutive": {
+    "returncode": 3221226505,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s10_constitutive.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s10_constitutive_check.py",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s10_constitutive.json"
+    ]
+  },
+  "s11_hertz": {
+    "returncode": 1,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s11_hertz.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s11_hertz_benchmark.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m1_hertz.yaml",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\hertz",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s11_hertz.json"
+    ]
+  },
+  "s12_force_validation": {
+    "returncode": 1,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s12_force_validation.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s12_contact_force_validation.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m1_force_val.yaml",
+      "--hertz-json",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s11_hertz.json",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\force_val",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s12_force_validation.json"
+    ]
+  },
+  "s13_thin_layer": {
+    "returncode": 1,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s13_thin_layer.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s13_thin_layer_benchmark.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m1_thin_layer.yaml",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1\\thin_layer",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\s13_thin_layer.json"
+    ]
+  },
+  "s14_report": {
+    "returncode": 1,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1\\logs\\s14_report.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m1\\s14_m1_report.py",
+      "--out-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m1",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m1"
+    ]
+  }
+}

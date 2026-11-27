@@ -1,0 +1,8 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m0\s08_report.py --out-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0 --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m0_minimal
+EXIT: 1
+
+--- STDOUT ---
+Wrote D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\M0_REPORT.md and D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m0\qc.json
+
+--- STDERR ---
+

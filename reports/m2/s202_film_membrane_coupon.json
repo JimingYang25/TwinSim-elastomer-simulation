@@ -1,0 +1,44 @@
+{
+  "E_target_pa": 2000000000.0,
+  "nu_target": 0.38,
+  "thickness_m": 8e-05,
+  "one_layer": {
+    "nz_layers": 1,
+    "n_verts": 210,
+    "n_tets": 480,
+    "eps_xx": 0.00127661031498949,
+    "sigma_xx_pa": 2550211.5088264635,
+    "sigma_yy_pa": -4306.163199489077,
+    "sigma_zz_pa": -3306.476229778122,
+    "sigma_yy_over_sigma_xx": -0.0016885513944961583,
+    "E_eff_pa": 1997642881.9999456,
+    "E_eff_rel_err": 0.0011785590000271797
+  },
+  "two_layer_ref": {
+    "nz_layers": 2,
+    "n_verts": 315,
+    "n_tets": 960,
+    "eps_xx": 0.0012774018193020481,
+    "sigma_xx_pa": 2552317.2820193283,
+    "sigma_yy_pa": -4102.4978835308975,
+    "sigma_zz_pa": -1964.276223552078,
+    "sigma_yy_over_sigma_xx": -0.0016073620283937058,
+    "E_eff_pa": 1998053583.0251703,
+    "E_eff_rel_err": 0.0009732084874148369
+  },
+  "checks": [
+    {
+      "name": "Film membrane coupon (1-layer) |E_eff / E - 1|",
+      "threshold": "<= 3.0%",
+      "actual": "E_eff=1.9976 GPa (rel_err=0.118%, sig_yy/sig_xx=-0.0017)",
+      "passed": true
+    },
+    {
+      "name": "Film membrane coupon (2-layer reference) |E_eff / E - 1|",
+      "threshold": "<= 3.0% (reference)",
+      "actual": "E_eff=1.9981 GPa (rel_err=0.097%, sig_yy/sig_xx=-0.0016)",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

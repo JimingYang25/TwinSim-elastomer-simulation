@@ -1,0 +1,15 @@
+{
+  "run_a_npz": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\repro_a\\surface_frames.npz",
+  "run_b_npz": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m0_minimal\\repro_b\\surface_frames.npz",
+  "shape": [
+    141,
+    402,
+    3
+  ],
+  "bitwise_identical": false,
+  "surface_max_abs_diff_m": 4.418698594484753e-06,
+  "surface_mean_abs_diff_m": 1.8687281621974808e-08,
+  "indenter_max_abs_diff_m": 7.650475014343286e-08,
+  "threshold_max_abs_diff_m": 1e-07,
+  "passed": false
+}
