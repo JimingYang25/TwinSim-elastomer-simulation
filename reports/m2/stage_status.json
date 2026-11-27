@@ -1,0 +1,9 @@
+﻿{
+  "s200_constitutive": {"returncode": 0, "out": "dualtac_twin/reports/m2/s200_constitutive_regression.json"},
+  "s201_tensile_bar": {"returncode": 0, "out": "dualtac_twin/reports/m2/s201_tensile_bar.json"},
+  "s202_film_coupon": {"returncode": 0, "out": "dualtac_twin/reports/m2/s202_film_membrane_coupon.json"},
+  "s203_mesh_build": {"returncode": 0, "out": "dualtac_twin/reports/m2/s203_mesh.json"},
+  "s204_trajectories": {"returncode": 1, "note": "15/15 trajectories completed; 9/11 s204 checks pass, 2 gating failures recorded", "out": "dualtac_twin/reports/m2/s204_trajectories.json"},
+  "s205_shell_crosscheck": {"returncode": 0, "allow_fail": true, "note": "membrane_ok=true; coupled coarse C1 shell crashed in 0.0.29 at Frame 11 -> not feasible in 0.0.29", "out": "dualtac_twin/reports/m2/s205_shell_crosscheck.json"},
+  "s206_m2_report": {"returncode": 1, "note": "expected exit=1 reflecting honest overall_passed=false in qc_m2.json", "out": "dualtac_twin/reports/m2/M2_REPORT.md"}
+}

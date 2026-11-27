@@ -313,6 +313,7 @@ def main() -> int:
     parser.add_argument("--config", required=True, type=Path)
     parser.add_argument("--runs-dir", required=True, type=Path)
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--worker-c1", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
 
     cfg = yaml.safe_load(args.config.read_text(encoding="utf-8"))
@@ -322,20 +323,39 @@ def main() -> int:
     rho_film = float(film_cfg["density_kg_m3"]["value"])
     t_nom = float(film_cfg["thickness_m"]["value"])
 
+    if args.worker_c1:
+        res = run_coarse_shell_c1(cfg, kappa=1.0e4)
+        if res.get("status") == "completed" and res.get("max_stitch_gap_m", 1.0) > 1.0e-6:
+            res_hi = run_coarse_shell_c1(cfg, kappa=1.0e6)
+            print("WORKER_JSON:" + json.dumps({"k1e4": res, "res": res_hi}))
+        else:
+            print("WORKER_JSON:" + json.dumps({"res": res}))
+        return 0
+
+    import subprocess
+
     payload: dict[str, Any] = {"non_gating": True}
     try:
         payload["membrane_regression"] = run_shell_membrane_regression(E_film, nu_film, rho_film, t_nom, cfg["physics_solver"])
     except Exception as exc:
         payload["membrane_regression_error"] = repr(exc)
 
-    try:
-        res = run_coarse_shell_c1(cfg, kappa=1.0e4)
-        if res.get("status") == "completed" and res.get("max_stitch_gap_m", 1.0) > 1.0e-6:
-            res_hi = run_coarse_shell_c1(cfg, kappa=1.0e6)
-            payload["coarse_c1_kappa_1e4"] = res
-            res = res_hi
+    proc = subprocess.run(
+        [sys.executable, str(Path(__file__).resolve()), "--config", str(args.config), "--runs-dir", str(args.runs_dir), "--out", str(args.out), "--worker-c1"],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        timeout=600,
+    )
+    tail_lines = (proc.stdout + "\n" + proc.stderr).strip().splitlines()[-15:]
+    worker_line = [ln for ln in proc.stdout.splitlines() if ln.startswith("WORKER_JSON:")]
+    if proc.returncode == 0 and worker_line:
+        wdata = json.loads(worker_line[-1][len("WORKER_JSON:") :])
+        res = wdata["res"]
+        if "k1e4" in wdata:
+            payload["coarse_c1_kappa_1e4"] = wdata["k1e4"]
         payload["coarse_c1_shell"] = res
-        # Compare vs coarse thin-tet Approach L if present
         c1_coarse_sum = args.runs_dir / "conv_C1_coarse" / "case_summary.json"
         c1_coarse_npz = args.runs_dir / "conv_C1_coarse" / "trajectory.npz"
         if res.get("status") == "completed" and c1_coarse_sum.exists() and c1_coarse_npz.exists():
@@ -360,13 +380,13 @@ def main() -> int:
             }
         elif res.get("status") != "completed":
             payload["status"] = "not feasible in 0.0.29"
-    except Exception as exc:
+    else:
         payload["status"] = "not feasible in 0.0.29"
-        payload["error"] = repr(exc)
+        payload["error"] = f"worker exit={proc.returncode}; tail: " + " | ".join(tail_lines[-5:])
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    print(json.dumps({k: v for k, v in payload.items() if k != "coarse_c1_shell"} | {"shell_status": payload.get("coarse_c1_shell", {}).get("status", payload.get("status"))}, indent=2))
+    print(json.dumps({"membrane_ok": "membrane_regression" in payload, "shell_status": payload.get("coarse_c1_shell", {}).get("status", payload.get("status")), "error": payload.get("error")}, indent=2))
     return 0
 
 

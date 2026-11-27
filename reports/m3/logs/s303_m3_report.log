@@ -1,0 +1,8 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m3\s303_m3_report.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m3_observability.yaml --out-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m3 --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m3
+EXIT: 0
+
+--- STDOUT ---
+[s303] Wrote M3_REPORT.md and qc_m3.json (overall_passed=True)
+
+--- STDERR ---
+

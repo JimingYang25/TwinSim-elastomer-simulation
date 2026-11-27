@@ -1,0 +1,1339 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m2\s201_tensile_bar.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m2_gel_film.yaml --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m2\s201_tensile_bar.json
+EXIT: 0
+
+--- STDOUT ---
+[2026-11-27 15:41:52.223] [info] Synchronize backend module [cuda]'s Polymorphic Memory Resource: 0x7ffe33e85000->0x7ffe33e85000
+[2026-11-27 15:41:52.224] [info] [cuda] Initializing Cuda Backend...
+[2026-11-27 15:41:52.251] [info] [cuda] Device: [0] NVIDIA GeForce RTX 5090 Laptop GPU
+[2026-11-27 15:41:52.251] [info] [cuda] Compute Capability: 12.0
+[2026-11-27 15:41:52.251] [info] [cuda] Total Global Memory: 24435 MB
+CUDA Backend Kernel Console Init Success!
+[2026-11-27 15:41:57.723] [info] [cuda] Cuda Backend Init Success.
+[2026-11-27 15:41:57.724] [info] Synchronize module [uipc_sanity_check]'s Polymorphic Memory Resource: 0x7ffe33e85000->0x7ffe33e85000
+[2026-11-27 15:41:57.727] [info] Backend [cuda] insert_sanity_checkers: 3 registered checker(s)
+[2026-11-27 15:41:57.890] [info] SanityCheck Summary: 0 errors, 0 warns, 0 infos
+[2026-11-27 15:41:58.056] [info] [cuda] LinearFusedPCG: max_iter_ratio = 2, tol_rate = 1e-06, check_interval = 5, graph_mode = 1
+[2026-11-27 15:41:58.069] [info] [cuda] System info dumped to C:\Users\21327\AppData\Local\Temp\tmpvvym0fsb\systems.json
+[2026-11-27 15:41:58.149] [info] [cuda] Scene diagonal: 0.04009987413883209
+[2026-11-27 15:41:58.156] [info] [cuda] Adaptive kappa corridor: [6.714380e+08, 6.714380e+10] (meanMass=1.670244e-07, diag=0.04009987413883209, d_hat=1e-05, scale=1.000000e-16, dt=0.01)
+[2026-11-27 15:41:58.156] [info] [cuda] Contact default kappa not set by user; using the kappa lower bound = 671438007.3496132
+[2026-11-27 15:41:58.169] [info] [cuda] >>> Begin Frame: 1
+[2026-11-27 15:41:58.173] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:41:58.232] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:58.235] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:58.235] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:58.235] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:58.235] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.235] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.235] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.235] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.284] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:58.284] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:58.287] [info] LinearFusedPCG: captured CUDA graph (interval = 5, n = 3075)
+[2026-11-27 15:41:58.316] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:41:58.322] [info] >> Newton Tolerance Checker
+============================= [x] Frame 1 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.99762462782052e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:58.323] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:58.325] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:58.325] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:58.329] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:58.329] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:58.329] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:58.329] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.329] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.329] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.329] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.331] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:58.332] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:58.364] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:41:58.369] [info] >> Newton Tolerance Checker
+============================= [x] Frame 1 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2176478150639982e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:58.369] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:58.370] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:58.371] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:58.375] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:58.375] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:58.375] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:58.375] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.375] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.375] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.375] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:58.378] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:58.378] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:58.950] [info] Iterative linear solver iteration count: 805
+[2026-11-27 15:41:58.980] [info] >> Newton Tolerance Checker
+============================= [*] Frame 1 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.0562608356752661e-09/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:58.985] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:58.988] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:58.991] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:41:58.991] [info] <<< End Frame: 1
+[2026-11-27 15:41:58.992] [info] [cuda] >>> Begin Frame: 2
+[2026-11-27 15:41:58.996] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:41:59.027] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.031] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.031] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.031] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.031] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.031] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.031] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.031] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.047] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.047] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.202] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:41:59.229] [info] >> Newton Tolerance Checker
+============================= [x] Frame 2 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997598526113978e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.232] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.235] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.239] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.259] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.264] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.264] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.264] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.264] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.264] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.264] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.275] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.275] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.403] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:41:59.409] [info] >> Newton Tolerance Checker
+============================= [x] Frame 2 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.3965988121772893e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.410] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.411] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.411] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.416] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.417] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.417] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.417] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.417] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.417] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.417] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.419] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.419] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.442] [info] Iterative linear solver iteration count: 95
+[2026-11-27 15:41:59.446] [info] >> Newton Tolerance Checker
+============================= [*] Frame 2 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 3.355058887330719e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.447] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.447] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.448] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:41:59.448] [info] <<< End Frame: 2
+[2026-11-27 15:41:59.448] [info] [cuda] >>> Begin Frame: 3
+[2026-11-27 15:41:59.449] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:41:59.454] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.455] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.455] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.455] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.455] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.455] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.455] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.455] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.458] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.458] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.478] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:41:59.483] [info] >> Newton Tolerance Checker
+============================= [x] Frame 3 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997732323231224e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.484] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.485] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.486] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.489] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.490] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.490] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.490] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.490] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.490] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.490] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.492] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.492] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.523] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:41:59.528] [info] >> Newton Tolerance Checker
+============================= [x] Frame 3 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2214490558151487e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.528] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.529] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.530] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.534] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.534] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.534] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.534] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.534] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.534] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.534] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.536] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.536] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.560] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:41:59.565] [info] >> Newton Tolerance Checker
+============================= [*] Frame 3 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5813767778453685e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.565] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.566] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.567] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:41:59.567] [info] <<< End Frame: 3
+[2026-11-27 15:41:59.567] [info] [cuda] >>> Begin Frame: 4
+[2026-11-27 15:41:59.567] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:41:59.573] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.574] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.574] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.574] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.574] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.574] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.574] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.574] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.577] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.577] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.604] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:41:59.609] [info] >> Newton Tolerance Checker
+============================= [x] Frame 4 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997704835389555e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.609] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.610] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.611] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.614] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.615] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.615] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.615] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.615] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.615] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.615] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.617] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.617] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.723] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:41:59.818] [info] >> Newton Tolerance Checker
+============================= [x] Frame 4 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2412394315127316e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:41:59.833] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.849] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.865] [info] Animation Substep Ratio: 1
+[2026-11-27 15:41:59.907] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:41:59.909] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:41:59.909] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:41:59.909] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.909] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.909] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.909] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:41:59.913] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:41:59.913] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.014] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:00.041] [info] >> Newton Tolerance Checker
+============================= [*] Frame 4 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.65199316862236e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:00.044] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.047] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.050] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:00.050] [info] <<< End Frame: 4
+[2026-11-27 15:42:00.050] [info] [cuda] >>> Begin Frame: 5
+[2026-11-27 15:42:00.054] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:00.078] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.083] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.083] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:00.083] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:00.083] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.083] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.083] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.083] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.105] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.105] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.245] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:00.267] [info] >> Newton Tolerance Checker
+============================= [x] Frame 5 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997736804420325e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:00.270] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.274] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.277] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:00.296] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.300] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.300] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:00.300] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.300] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.300] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.300] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.311] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.311] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.466] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:00.484] [info] >> Newton Tolerance Checker
+============================= [x] Frame 5 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2208413682839059e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:00.488] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.491] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.495] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:00.513] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.517] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.517] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:00.517] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.517] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.517] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.517] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.525] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.525] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.641] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:00.663] [info] >> Newton Tolerance Checker
+============================= [*] Frame 5 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5836533352792356e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:00.666] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.670] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.673] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:00.673] [info] <<< End Frame: 5
+[2026-11-27 15:42:00.674] [info] [cuda] >>> Begin Frame: 6
+[2026-11-27 15:42:00.677] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:00.706] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.709] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.709] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:00.709] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:00.709] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.709] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.709] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.709] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.720] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.720] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.864] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:00.887] [info] >> Newton Tolerance Checker
+============================= [x] Frame 6 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997724318359205e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:00.890] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.894] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.897] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:00.913] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:00.916] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:00.916] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:00.916] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.916] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.916] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.916] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:00.931] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:00.931] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.102] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:01.125] [info] >> Newton Tolerance Checker
+============================= [x] Frame 6 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2301012817862234e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:01.129] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.132] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.136] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:01.152] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.155] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.155] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:01.155] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.155] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.155] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.155] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.163] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.163] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.287] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:01.309] [info] >> Newton Tolerance Checker
+============================= [*] Frame 6 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.588735738246414e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:01.313] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.317] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.320] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:01.320] [info] <<< End Frame: 6
+[2026-11-27 15:42:01.320] [info] [cuda] >>> Begin Frame: 7
+[2026-11-27 15:42:01.324] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:01.349] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.353] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.353] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:01.353] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:01.353] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.353] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.353] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.353] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.361] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.361] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.514] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:01.534] [info] >> Newton Tolerance Checker
+============================= [x] Frame 7 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997701021731962e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:01.539] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.542] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.546] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:01.559] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.562] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.562] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:01.562] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.562] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.562] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.562] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.571] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.571] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.754] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:01.773] [info] >> Newton Tolerance Checker
+============================= [x] Frame 7 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2475941756992436e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:01.775] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.780] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.783] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:01.802] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.805] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.805] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:01.805] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.805] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.805] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.805] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:01.817] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.817] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:01.936] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:01.961] [info] >> Newton Tolerance Checker
+============================= [*] Frame 7 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.580047923201776e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:01.966] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:01.970] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:01.973] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:01.973] [info] <<< End Frame: 7
+[2026-11-27 15:42:01.973] [info] [cuda] >>> Begin Frame: 8
+[2026-11-27 15:42:01.977] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:02.007] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.011] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.011] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:02.011] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:02.011] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.011] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.011] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.011] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.026] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.026] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.166] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:02.185] [info] >> Newton Tolerance Checker
+============================= [x] Frame 8 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.99769268498517e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:02.189] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.193] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.196] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:02.212] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.216] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.216] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:02.216] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.216] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.216] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.216] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.223] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.223] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.376] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:02.394] [info] >> Newton Tolerance Checker
+============================= [x] Frame 8 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2524121138459105e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:02.398] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.402] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.405] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:02.421] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.424] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.424] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:02.424] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.424] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.424] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.424] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.435] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.435] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.559] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:02.577] [info] >> Newton Tolerance Checker
+============================= [*] Frame 8 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.6234949448885853e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:02.581] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.584] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.588] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:02.588] [info] <<< End Frame: 8
+[2026-11-27 15:42:02.588] [info] [cuda] >>> Begin Frame: 9
+[2026-11-27 15:42:02.591] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:02.617] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.620] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.620] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:02.620] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:02.620] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.620] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.620] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.620] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.633] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.633] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.804] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:02.823] [info] >> Newton Tolerance Checker
+============================= [x] Frame 9 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997695195306125e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:02.826] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.830] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.834] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:02.849] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:02.852] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:02.852] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:02.852] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.852] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.852] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.852] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:02.859] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:02.859] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.007] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:03.023] [info] >> Newton Tolerance Checker
+============================= [x] Frame 9 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.251612680434079e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:03.026] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.029] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.032] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:03.047] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.050] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.050] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:03.050] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.050] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.050] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.050] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.059] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.059] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.180] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:03.204] [info] >> Newton Tolerance Checker
+============================= [*] Frame 9 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5925444331017907e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:03.207] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.211] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.215] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:03.215] [info] <<< End Frame: 9
+[2026-11-27 15:42:03.215] [info] [cuda] >>> Begin Frame: 10
+[2026-11-27 15:42:03.219] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:03.250] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.253] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.253] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:03.253] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:03.253] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.253] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.253] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.253] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.268] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.268] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.405] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:03.415] [info] >> Newton Tolerance Checker
+============================= [x] Frame 10 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997688678114692e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:03.420] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.421] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.422] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:03.446] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.449] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.449] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:03.449] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.449] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.449] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.449] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.466] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.466] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.645] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:03.664] [info] >> Newton Tolerance Checker
+============================= [x] Frame 10 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2559594639735226e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:03.667] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.671] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.674] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:03.689] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.693] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.693] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:03.693] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.693] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.693] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.693] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.700] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.701] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.817] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:03.836] [info] >> Newton Tolerance Checker
+============================= [*] Frame 10 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.6106961973839784e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:03.839] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.843] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.847] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:03.847] [info] <<< End Frame: 10
+[2026-11-27 15:42:03.847] [info] [cuda] >>> Begin Frame: 11
+[2026-11-27 15:42:03.850] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:03.877] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:03.880] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:03.880] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:03.880] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:03.880] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.880] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.880] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.880] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:03.892] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:03.892] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.024] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:04.047] [info] >> Newton Tolerance Checker
+============================= [x] Frame 11 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997698335230703e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:04.051] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.054] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.058] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:04.074] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.078] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.078] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:04.078] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.078] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.078] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.078] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.089] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.089] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.242] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:04.265] [info] >> Newton Tolerance Checker
+============================= [x] Frame 11 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.248738010196724e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:04.268] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.272] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.275] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:04.291] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.293] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.293] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:04.293] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.293] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.293] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.293] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.309] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.309] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.430] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:04.453] [info] >> Newton Tolerance Checker
+============================= [*] Frame 11 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5735316242210322e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:04.455] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.460] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.464] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:04.464] [info] <<< End Frame: 11
+[2026-11-27 15:42:04.464] [info] [cuda] >>> Begin Frame: 12
+[2026-11-27 15:42:04.467] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:04.494] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.498] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.498] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:04.498] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:04.498] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.498] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.498] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.498] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.505] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.505] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.648] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:04.667] [info] >> Newton Tolerance Checker
+============================= [x] Frame 12 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.99769707529593e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:04.671] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.675] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.678] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:04.693] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.697] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.697] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:04.697] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.697] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.697] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.697] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.705] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.705] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.889] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:04.912] [info] >> Newton Tolerance Checker
+============================= [x] Frame 12 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2506491519923734e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:04.915] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.919] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.922] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:04.936] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:04.940] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:04.940] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:04.940] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.940] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.940] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.940] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:04.950] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:04.950] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.067] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:05.084] [info] >> Newton Tolerance Checker
+============================= [*] Frame 12 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5279067468006033e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:05.087] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.089] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.093] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:05.093] [info] <<< End Frame: 12
+[2026-11-27 15:42:05.093] [info] [cuda] >>> Begin Frame: 13
+[2026-11-27 15:42:05.096] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:05.122] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.125] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.125] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:05.125] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:05.125] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.125] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.125] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.125] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.132] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.132] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.288] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:05.307] [info] >> Newton Tolerance Checker
+============================= [x] Frame 13 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.99772005338419e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:05.310] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.315] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.319] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:05.328] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.329] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.329] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:05.329] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.329] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.329] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.329] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.339] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.339] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.499] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:05.518] [info] >> Newton Tolerance Checker
+============================= [x] Frame 13 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.23720531331221e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:05.522] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.525] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.529] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:05.544] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.547] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.547] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:05.547] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.547] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.547] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.547] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.555] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.555] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.671] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:05.693] [info] >> Newton Tolerance Checker
+============================= [*] Frame 13 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.585399684934311e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:05.697] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.700] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.704] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:05.704] [info] <<< End Frame: 13
+[2026-11-27 15:42:05.704] [info] [cuda] >>> Begin Frame: 14
+[2026-11-27 15:42:05.706] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:05.736] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.739] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.739] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:05.739] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:05.739] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.739] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.739] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.739] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.750] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.750] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.912] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:05.931] [info] >> Newton Tolerance Checker
+============================= [x] Frame 14 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.99748299482327e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:05.934] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.937] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.941] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:05.956] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:05.960] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:05.960] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:05.960] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.960] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.960] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.960] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:05.967] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:05.967] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.144] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:06.161] [info] >> Newton Tolerance Checker
+============================= [x] Frame 14 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.421972965004967e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:06.166] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.170] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.173] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:06.189] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.192] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.192] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:06.192] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.192] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.192] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.192] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.200] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.200] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.325] [info] Iterative linear solver iteration count: 95
+[2026-11-27 15:42:06.344] [info] >> Newton Tolerance Checker
+============================= [*] Frame 14 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 3.43187761340025e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:06.347] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.351] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.354] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:06.354] [info] <<< End Frame: 14
+[2026-11-27 15:42:06.354] [info] [cuda] >>> Begin Frame: 15
+[2026-11-27 15:42:06.358] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:06.383] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.387] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.387] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:06.387] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:06.387] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.387] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.387] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.387] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.398] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.398] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.544] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:06.562] [info] >> Newton Tolerance Checker
+============================= [x] Frame 15 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.99768437469319e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:06.566] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.569] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.573] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:06.587] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.591] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.591] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:06.591] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.591] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.591] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.591] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.606] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.606] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.765] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:06.784] [info] >> Newton Tolerance Checker
+============================= [x] Frame 15 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2607121492987343e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:06.787] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.791] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.795] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:06.810] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.813] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.813] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:06.813] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.813] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.813] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.813] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:06.824] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.824] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:06.944] [info] Iterative linear solver iteration count: 100
+[2026-11-27 15:42:06.967] [info] >> Newton Tolerance Checker
+============================= [*] Frame 15 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5660939364313374e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:06.969] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:06.974] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:06.977] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:06.977] [info] <<< End Frame: 15
+[2026-11-27 15:42:06.977] [info] [cuda] >>> Begin Frame: 16
+[2026-11-27 15:42:06.981] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:07.014] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.018] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.018] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:07.018] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:07.018] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.018] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.018] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.018] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.034] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.034] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.182] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:07.201] [info] >> Newton Tolerance Checker
+============================= [x] Frame 16 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997715387953323e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:07.205] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.207] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.212] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:07.226] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.230] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.230] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:07.230] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.230] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.230] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.230] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.241] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.241] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.423] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:07.442] [info] >> Newton Tolerance Checker
+============================= [x] Frame 16 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2389244314954028e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:07.445] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.449] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.452] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:07.466] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.469] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.469] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:07.469] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.469] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.469] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.469] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.485] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.485] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.600] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:07.618] [info] >> Newton Tolerance Checker
+============================= [*] Frame 16 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.592925382336865e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:07.621] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.625] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.628] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:07.628] [info] <<< End Frame: 16
+[2026-11-27 15:42:07.628] [info] [cuda] >>> Begin Frame: 17
+[2026-11-27 15:42:07.632] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:07.661] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.663] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.663] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:07.663] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:07.663] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.663] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.663] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.663] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.678] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.678] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.827] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:07.849] [info] >> Newton Tolerance Checker
+============================= [x] Frame 17 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.99769204730966e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:07.854] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.858] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.861] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:07.876] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:07.879] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:07.879] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:07.879] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.879] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.879] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.879] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:07.886] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:07.886] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.053] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:08.071] [info] >> Newton Tolerance Checker
+============================= [x] Frame 17 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2557929332725366e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.075] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.077] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.082] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.096] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.100] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.100] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.100] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.100] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.100] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.100] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.108] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.108] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.232] [info] Iterative linear solver iteration count: 95
+[2026-11-27 15:42:08.257] [info] >> Newton Tolerance Checker
+============================= [*] Frame 17 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.6124009093502453e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.261] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.265] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.268] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:08.268] [info] <<< End Frame: 17
+[2026-11-27 15:42:08.268] [info] [cuda] >>> Begin Frame: 18
+[2026-11-27 15:42:08.272] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:08.298] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.302] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.302] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.302] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.302] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.302] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.302] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.302] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.316] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.316] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.467] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:08.488] [info] >> Newton Tolerance Checker
+============================= [x] Frame 18 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997676510099812e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.491] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.494] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.495] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.514] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.515] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.515] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.515] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.515] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.515] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.515] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.519] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.519] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.552] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:08.557] [info] >> Newton Tolerance Checker
+============================= [x] Frame 18 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2671100674463773e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.558] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.558] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.559] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.563] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.564] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.564] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.564] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.564] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.564] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.564] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.565] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.565] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.592] [info] Iterative linear solver iteration count: 100
+[2026-11-27 15:42:08.597] [info] >> Newton Tolerance Checker
+============================= [*] Frame 18 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5655288637772254e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.598] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.599] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.600] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:08.600] [info] <<< End Frame: 18
+[2026-11-27 15:42:08.600] [info] [cuda] >>> Begin Frame: 19
+[2026-11-27 15:42:08.601] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:08.606] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.607] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.607] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.607] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.607] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.607] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.607] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.607] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.609] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.609] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.640] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:08.644] [info] >> Newton Tolerance Checker
+============================= [x] Frame 19 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997705852608595e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.645] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.646] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.646] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.650] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.650] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.650] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.650] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.650] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.650] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.650] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.653] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.653] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.684] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:08.689] [info] >> Newton Tolerance Checker
+============================= [x] Frame 19 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2475564079449324e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.689] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.690] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.691] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.694] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.695] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.695] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.695] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.695] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.695] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.695] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.696] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.696] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.719] [info] Iterative linear solver iteration count: 90
+[2026-11-27 15:42:08.723] [info] >> Newton Tolerance Checker
+============================= [*] Frame 19 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.6174512171062e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.724] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.725] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.726] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:08.726] [info] <<< End Frame: 19
+[2026-11-27 15:42:08.726] [info] [cuda] >>> Begin Frame: 20
+[2026-11-27 15:42:08.726] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:08.731] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.732] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.732] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.732] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.732] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.732] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.732] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.732] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.735] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.735] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.761] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:08.766] [info] >> Newton Tolerance Checker
+============================= [x] Frame 20 Newton Iteration 0 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 9.997670794079165e-06/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:08.767] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.767] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.782] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:08.876] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:08.892] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:08.892] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:08.892] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.892] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.892] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.892] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:08.940] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:08.940] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.119] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:09.145] [info] >> Newton Tolerance Checker
+============================= [x] Frame 20 Newton Iteration 1 ============================
+    [x] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.2699139159687793e-07/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:09.150] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.153] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.157] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:09.178] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.181] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.181] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:09.181] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.181] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.181] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.181] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.191] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.191] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.353] [info] Iterative linear solver iteration count: 100
+[2026-11-27 15:42:09.379] [info] >> Newton Tolerance Checker
+============================= [*] Frame 20 Newton Iteration 2 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.5915109291021684e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:09.384] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.389] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.394] [info] Newton Iteration Converged with Iteration Count: 2, Max: 1024
+[2026-11-27 15:42:09.394] [info] <<< End Frame: 20
+[2026-11-27 15:42:09.394] [info] [cuda] >>> Begin Frame: 21
+[2026-11-27 15:42:09.397] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:09.435] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.440] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.440] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:09.440] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:09.440] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.440] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.440] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.440] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.453] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.453] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.619] [info] Iterative linear solver iteration count: 125
+[2026-11-27 15:42:09.625] [info] >> Newton Tolerance Checker
+============================= [*] Frame 21 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 5.0681894686767004e-08/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:09.626] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.627] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.627] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:09.627] [info] <<< End Frame: 21
+[2026-11-27 15:42:09.628] [info] [cuda] >>> Begin Frame: 22
+[2026-11-27 15:42:09.628] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:09.636] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.637] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.637] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:09.637] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:09.637] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.637] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.637] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.637] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.640] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.640] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.673] [info] Iterative linear solver iteration count: 130
+[2026-11-27 15:42:09.677] [info] >> Newton Tolerance Checker
+============================= [*] Frame 22 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 4.985024838445496e-08/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:09.678] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.678] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.679] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:09.679] [info] <<< End Frame: 22
+[2026-11-27 15:42:09.679] [info] [cuda] >>> Begin Frame: 23
+[2026-11-27 15:42:09.680] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:09.686] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.686] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.686] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:09.686] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:09.686] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.686] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.686] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.686] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.688] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.688] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.719] [info] Iterative linear solver iteration count: 115
+[2026-11-27 15:42:09.723] [info] >> Newton Tolerance Checker
+============================= [*] Frame 23 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.289178990417108e-09/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:09.724] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.725] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.725] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:09.725] [info] <<< End Frame: 23
+[2026-11-27 15:42:09.725] [info] [cuda] >>> Begin Frame: 24
+[2026-11-27 15:42:09.726] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:09.732] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.733] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.733] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:09.733] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:09.733] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.733] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.733] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.733] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.736] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.736] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.766] [info] Iterative linear solver iteration count: 110
+[2026-11-27 15:42:09.770] [info] >> Newton Tolerance Checker
+============================= [*] Frame 24 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 4.0442389010234514e-10/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:09.771] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.772] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.773] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:09.773] [info] <<< End Frame: 24
+[2026-11-27 15:42:09.773] [info] [cuda] >>> Begin Frame: 25
+[2026-11-27 15:42:09.773] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:09.779] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.780] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.780] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:09.780] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:09.780] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.780] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.780] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.780] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.782] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.782] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.814] [info] Iterative linear solver iteration count: 120
+[2026-11-27 15:42:09.819] [info] >> Newton Tolerance Checker
+============================= [*] Frame 25 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.8439428902641036e-11/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:09.819] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.820] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.821] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:09.821] [info] <<< End Frame: 25
+[2026-11-27 15:42:09.821] [info] [cuda] >>> Begin Frame: 26
+[2026-11-27 15:42:09.821] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:09.827] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:09.828] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:09.828] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:09.828] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:09.828] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.828] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.828] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.828] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:09.831] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:09.831] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:10.711] [info] Iterative linear solver iteration count: 635
+[2026-11-27 15:42:10.717] [info] >> Newton Tolerance Checker
+============================= [*] Frame 26 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 3.2259394666280598e-12/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:10.718] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:10.718] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:10.719] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:10.719] [info] <<< End Frame: 26
+[2026-11-27 15:42:10.719] [info] [cuda] >>> Begin Frame: 27
+[2026-11-27 15:42:10.720] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:10.728] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:10.728] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:10.728] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:10.728] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:10.728] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.728] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.728] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.728] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.731] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:10.731] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:10.879] [info] Iterative linear solver iteration count: 755
+[2026-11-27 15:42:10.881] [info] >> Newton Tolerance Checker
+============================= [*] Frame 27 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 2.2435106001007385e-13/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:10.881] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:10.881] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:10.882] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:10.882] [info] <<< End Frame: 27
+[2026-11-27 15:42:10.882] [info] [cuda] >>> Begin Frame: 28
+[2026-11-27 15:42:10.882] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:10.884] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:10.884] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:10.884] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:10.884] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:10.884] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.884] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.884] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.884] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.885] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:10.885] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:10.937] [info] Iterative linear solver iteration count: 755
+[2026-11-27 15:42:10.939] [info] >> Newton Tolerance Checker
+============================= [*] Frame 28 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 2.588857231594915e-14/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:10.939] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:10.939] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:10.939] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:10.939] [info] <<< End Frame: 28
+[2026-11-27 15:42:10.940] [info] [cuda] >>> Begin Frame: 29
+[2026-11-27 15:42:10.940] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:10.942] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:10.942] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:10.942] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:10.942] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:10.942] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.942] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.942] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.942] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:10.943] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:10.943] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:11.685] [info] Iterative linear solver iteration count: 770
+[2026-11-27 15:42:11.710] [info] >> Newton Tolerance Checker
+============================= [*] Frame 29 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.6283156271691576e-14/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:11.714] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:11.717] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:11.721] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:11.721] [info] <<< End Frame: 29
+[2026-11-27 15:42:11.721] [info] [cuda] >>> Begin Frame: 30
+[2026-11-27 15:42:11.726] [info] [cuda] SimplexTrajectoryFilter Friction PT: 0, EE: 0, PE: 0, PP: 0
+[2026-11-27 15:42:11.757] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:11.760] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:11.760] [info] Animation Substep Ratio: 1
+[2026-11-27 15:42:11.760] [info] DyTopo Effect Assembly: GradientOnly=false, ComponentFlags=Contact|Complement
+[2026-11-27 15:42:11.760] [info] <class uipc::backend::cuda::IPCSimplexFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:11.760] [info] <class uipc::backend::cuda::IPCSimplexNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:11.760] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneFrictionalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:11.760] [info] <class uipc::backend::cuda::IPCVertexHalfPlaneNormalContact> DyTopo Grad3 count: 0, DyTopo Hess3x3 count: 0
+[2026-11-27 15:42:11.774] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:11.774] [info] GlobalLinearSystem has 3075 DoFs, Unique Triplet Count: 5921
+[2026-11-27 15:42:11.930] [info] Iterative linear solver iteration count: 670
+[2026-11-27 15:42:11.933] [info] >> Newton Tolerance Checker
+============================= [*] Frame 30 Newton Iteration 0 ============================
+    [*] <class uipc::backend::cuda::MaxTranslationChecker> Residual/AbsTol: 1.8503569710561716e-14/1.0000000000000001e-07
+--------------------------------------------------------------------------------------------
+[2026-11-27 15:42:11.934] [info] VertexHalfPlaneTrajectoryFilter PHs: 0.
+[2026-11-27 15:42:11.935] [info] SimplexTrajectoryFilter PTs: 0, EEs: 0, PEs: 0, PPs: 0
+[2026-11-27 15:42:11.935] [info] Newton Iteration Converged with Iteration Count: 0, Max: 1024
+[2026-11-27 15:42:11.935] [info] <<< End Frame: 30
+[2026-11-27 15:42:11.942] [info] Cuda Backend Shutdown Success.
+{
+  "passed": true,
+  "strain_ratio": 5.0327185076230885,
+  "elong_rel_err": 0.0249952331073509
+}
+
+--- STDERR ---
+

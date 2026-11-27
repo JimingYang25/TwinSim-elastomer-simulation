@@ -15,7 +15,7 @@
       "total_area_m2": 0.0016000000000000003,
       "interior_hanging_edges": 0,
       "duplicate_verts": 0,
-      "npz_path": "dualtac_twin\\runs\\m2\\meshes\\mesh_coarse.npz"
+      "npz_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m2\\meshes\\mesh_coarse.npz"
     },
     "medium": {
       "n_verts": 92411,
@@ -32,7 +32,7 @@
       "total_area_m2": 0.0016000000000000003,
       "interior_hanging_edges": 0,
       "duplicate_verts": 0,
-      "npz_path": "dualtac_twin\\runs\\m2\\meshes\\mesh_medium.npz"
+      "npz_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m2\\meshes\\mesh_medium.npz"
     },
     "fine": {
       "n_verts": 167775,
@@ -49,7 +49,7 @@
       "total_area_m2": 0.0016,
       "interior_hanging_edges": 0,
       "duplicate_verts": 0,
-      "npz_path": "dualtac_twin\\runs\\m2\\meshes\\mesh_fine.npz"
+      "npz_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m2\\meshes\\mesh_fine.npz"
     }
   },
   "checks": [

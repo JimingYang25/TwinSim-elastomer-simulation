@@ -1,0 +1,14 @@
+{
+  "non_gating": true,
+  "membrane_regression": {
+    "E_target_pa": 2000000000.0,
+    "nu_target": 0.38,
+    "thickness_m": 8e-05,
+    "eps_xx_center": 0.0015560744642479918,
+    "eps_yy_center": -0.0005961883451411909,
+    "nu_eff_center": 0.3831361280189842,
+    "eps_xx_over_global": 0.7780372321239959
+  },
+  "status": "not feasible in 0.0.29",
+  "error": "worker exit=3221226505; tail: [2026-11-27 15:52:27.434] [info] VertexHalfPlaneTrajectoryFilter PHs: 0. | [2026-11-27 15:52:27.434] [info] SimplexTrajectoryFilter PTs: 9, EEs: 40, PEs: 39, PPs: 25 | [2026-11-27 15:52:27.435] [info] VertexHalfPlaneTrajectoryFilter PHs: 0. | [2026-11-27 15:52:27.435] [info] SimplexTrajectoryFilter PTs: 9, EEs: 40, PEs: 39, PPs: 25 | [2026-11-27 15:52:27.436] [warning] Line Search Exits with Max Iteration: 8 (Frame=11, Newton=8, alpha_last=0.0078125, E0=1.937233e-06, E_last=1.937233e-06, rel_E_increase=1.259e-10, ccd_alpha=1, cfl_alpha=1)"
+}

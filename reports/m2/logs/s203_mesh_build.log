@@ -1,0 +1,10 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m2\s203_mesh_build.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m2_gel_film.yaml --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m2 --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m2\s203_mesh.json --fig-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m2\figures
+EXIT: 0
+
+--- STDOUT ---
+[s203:coarse] verts=34,170 tets=180,576 (film=13,920) min_vol=2.121e-12 max_AR=13.83 min_dih=2.52deg
+[s203:medium] verts=92,411 tets=497,520 (film=40,536) min_vol=7.978e-13 max_AR=10.02 min_dih=3.55deg
+[s203:fine] verts=167,775 tets=927,696 (film=53,976) min_vol=6.703e-13 max_AR=11.09 min_dih=3.18deg
+
+--- STDERR ---
+

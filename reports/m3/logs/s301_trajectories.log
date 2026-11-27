@@ -1,0 +1,42 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m3\s301_generate_trajectories.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m3_observability.yaml --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m3 --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m3\s301_trajectories.json
+EXIT: 0
+
+--- STDOUT ---
+[skip] m3_train_01_sphere_r6_center_press (already completed)
+[1/15] m3_train_01_sphere_r6_center_press (train/press): wall=271.1s fail=0 minJ=0.707 fold=0 max|dA|=0.63% max_uxy=0.069mm F=1.072N
+[skip] m3_train_02_sphere_r6_offcenter_press (already completed)
+[2/15] m3_train_02_sphere_r6_offcenter_press (train/press): wall=234.2s fail=0 minJ=0.695 fold=0 max|dA|=0.72% max_uxy=0.077mm F=1.076N
+[skip] m3_train_03_sphere_r9_press (already completed)
+[3/15] m3_train_03_sphere_r9_press (train/press): wall=245.8s fail=0 minJ=0.774 fold=0 max|dA|=0.72% max_uxy=0.063mm F=1.200N
+[skip] m3_train_04_cyl_r5_press (already completed)
+[4/15] m3_train_04_cyl_r5_press (train/press): wall=223.1s fail=0 minJ=0.612 fold=0 max|dA|=0.75% max_uxy=0.069mm F=2.552N
+[skip] m3_train_05_rbox_flat_press (already completed)
+[5/15] m3_train_05_rbox_flat_press (train/press): wall=207.7s fail=0 minJ=0.722 fold=0 max|dA|=1.16% max_uxy=0.059mm F=2.784N
+[skip] m3_train_06_sphere_r6_slide_x (already completed)
+[6/15] m3_train_06_sphere_r6_slide_x (train/slide): wall=829.5s fail=0 minJ=0.355 fold=0 max|dA|=0.39% max_uxy=1.111mm F=0.637N
+[skip] m3_train_07_sphere_r5_slide_oblique (already completed)
+[7/15] m3_train_07_sphere_r5_slide_oblique (train/slide): wall=443.3s fail=0 minJ=0.571 fold=0 max|dA|=0.26% max_uxy=0.791mm F=0.376N
+[skip] m3_train_08_rbox_twist_pos (already completed)
+[8/15] m3_train_08_rbox_twist_pos (train/twist): wall=290.3s fail=0 minJ=0.554 fold=0 max|dA|=0.97% max_uxy=0.647mm F=2.375N
+[skip] m3_train_09_rbox_twist_neg (already completed)
+[9/15] m3_train_09_rbox_twist_neg (train/twist): wall=312.9s fail=0 minJ=0.575 fold=0 max|dA|=0.92% max_uxy=0.675mm F=2.352N
+[skip] m3_test_01_ellipsoid_press (already completed)
+[10/15] m3_test_01_ellipsoid_press (test/press): wall=199.5s fail=0 minJ=0.682 fold=0 max|dA|=0.67% max_uxy=0.072mm F=1.057N
+[skip] m3_test_02_wedge_press (already completed)
+[11/15] m3_test_02_wedge_press (test/press): wall=197.5s fail=0 minJ=0.549 fold=0 max|dA|=0.41% max_uxy=0.072mm F=1.377N
+[skip] m3_test_03_twin_spheres_slide_diag (already completed)
+[12/15] m3_test_03_twin_spheres_slide_diag (test/slide): wall=566.2s fail=0 minJ=0.086 fold=0 max|dA|=0.37% max_uxy=1.165mm F=0.853N
+[skip] m3_test_04_ellipsoid_slide_x (already completed)
+[13/15] m3_test_04_ellipsoid_slide_x (test/slide): wall=479.3s fail=0 minJ=0.488 fold=0 max|dA|=0.38% max_uxy=1.155mm F=0.638N
+[skip] m3_test_05_ellipsoid_twist_neg (already completed)
+[14/15] m3_test_05_ellipsoid_twist_neg (test/twist): wall=283.0s fail=0 minJ=0.661 fold=0 max|dA|=0.47% max_uxy=0.388mm F=0.749N
+[skip] m3_test_06_twin_spheres_twist_pos (already completed)
+[15/15] m3_test_06_twin_spheres_twist_pos (test/twist): wall=364.4s fail=0 minJ=0.598 fold=0 max|dA|=0.35% max_uxy=0.722mm F=0.861N
+{
+  "passed": true,
+  "total_folds": 0,
+  "max_dA_pct": 1.156680829426058
+}
+
+--- STDERR ---
+

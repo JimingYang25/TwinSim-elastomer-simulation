@@ -1,0 +1,46 @@
+{
+  "s301_trajectories": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m3\\logs\\s301_trajectories.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m3\\s301_generate_trajectories.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m3_observability.yaml",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m3",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m3\\s301_trajectories.json"
+    ]
+  },
+  "s302_observability": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m3\\logs\\s302_observability.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m3\\s302_observability_eval.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m3_observability.yaml",
+      "--s301-json",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m3\\s301_trajectories.json",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m3",
+      "--out",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m3\\s302_observability.json"
+    ]
+  },
+  "s303_m3_report": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m3\\logs\\s303_m3_report.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m3\\s303_m3_report.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m3_observability.yaml",
+      "--out-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m3",
+      "--runs-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m3"
+    ]
+  }
+}

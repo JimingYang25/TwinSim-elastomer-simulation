@@ -1,0 +1,42 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m2\s204_trajectories.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m2_gel_film.yaml --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m2 --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m2\s204_trajectories.json --mode all
+EXIT: 1
+
+--- STDOUT ---
+[s204] Medium probe contact_step=10.56s -> sensitivity_mesh_level=medium
+[skip] C1_centre_press (already completed)
+[main:C1_centre_press] wall=632.189s F_hold=1.072N max|dA|=0.63% fail=0
+[skip] C2_press_slide_x (already completed)
+[main:C2_press_slide_x] wall=1423.59s F_hold=0.709N max|dA|=0.44% fail=0
+[skip] C3_press_twist_z (already completed)
+[main:C3_press_twist_z] wall=1117.313s F_hold=2.359N max|dA|=0.92% fail=0
+[skip] C4_edge_press (already completed)
+[main:C4_edge_press] wall=813.877s F_hold=0.673N max|dA|=0.40% fail=0
+[skip] conv_C1_coarse (already completed)
+[conv:conv_C1_coarse] wall=595.055s F_hold=1.236N max|dA|=0.48% fail=0
+[skip] conv_C1_fine (already completed)
+[conv:conv_C1_fine] wall=3156.267s F_hold=0.987N max|dA|=0.76% fail=0
+[skip] conv_C1_dt_0p005 (already completed)
+[dt:conv_C1_dt_0p005] wall=2682.929s F_hold=1.075N fail=0
+[skip] sens_E_0p5GPa (already completed)
+[sens:sens_E_0p5GPa] wall=1044.138s F_hold=0.898N max|dA|=1.52% fail=0
+[skip] sens_E_4GPa (already completed)
+[sens:sens_E_4GPa] wall=1676.661s F_hold=1.182N max|dA|=0.39% fail=0
+[skip] sens_t_0p05mm (already completed)
+[sens:sens_t_0p05mm] wall=1812.715s F_hold=0.990N max|dA|=0.76% fail=0
+[skip] sens_t_0p10mm (already completed)
+[sens:sens_t_0p10mm] wall=1422.38s F_hold=1.122N max|dA|=0.58% fail=0
+[skip] sens_pitch_1p9mm (already completed)
+[sens:sens_pitch_1p9mm] wall=1467.49s F_hold=1.025N max|dA|=0.74% fail=0
+[skip] sens_pitch_2p3mm (already completed)
+[sens:sens_pitch_2p3mm] wall=1038.334s F_hold=1.112N max|dA|=0.55% fail=0
+[skip] ref_gel_only_C1_centre_press (already completed)
+[ref:ref_gel_only_C1_centre_press] wall=98.684s F_hold=0.525N max|dA|=16.04% fail=0
+[skip] ref_gel_only_C4_edge_press (already completed)
+[ref:ref_gel_only_C4_edge_press] wall=44.074s F_hold=0.328N max|dA|=12.57% fail=0
+{
+  "passed": false,
+  "max_dA_nominal_pct": 0.9207898046589598
+}
+
+--- STDERR ---
+

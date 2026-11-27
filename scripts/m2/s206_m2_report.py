@@ -423,6 +423,25 @@ def main() -> int:
     for c in gating_checks:
         lines.append(f"| {c['name']} | {c['threshold']} | {c['actual']} | **{'PASS' if c['passed'] else 'FAIL'}** |")
 
+    if not overall_pass:
+        c1_c = by_id.get("conv_C1_coarse", {})
+        c1_fn_npz = float(np.load(by_id["conv_C1_fine"]["npz_path"])["F_contact_N"][by_id["conv_C1_fine"]["hold_frame_idx"], 2])
+        lines.extend([
+            "",
+            "### 3.1 Failure Diagnostics & Proposed Options (M2 Attempt 1)",
+            "",
+            "1. **Failure 1 — `Top-surface foldovers = 3` (`threshold <= 0`):**",
+            "   - **Exact scope:** Occurred exclusively in `C2_press_slide_x` (`step 33`: `1` inverted top triangle at `(-0.79, -0.64, -0.774) mm`, `min_a2 = -1.22e-9`; `step 45`: `2` inverted top triangles at `(+0.97, +0.60, -0.803) mm` and `(+0.91, +0.81, -0.795) mm`, `min_a2 = -1.10e-7`; `multi_valued_foldovers = 0` on all frames), accompanied by `minJ = 0.0524` and leading-edge lateral displacement `max_ux = 1.619 mm` (vs `minJ = 0.597–0.856` and `fold = 0` on all other 14 cases).",
+            "   - **Physical/mesh cause:** With the stiff `2.0 GPa` polymer film located only `2.0 mm` beneath the surface (`3.5x` shallower than M1.5 gel-only), sliding `+3.0 mm` at `mu = 0.5` under `0.8 mm` press induces `> 100%` tangential shear ahead of the sphere, bunching the leading-edge coarse `N=12` top triangles.",
+            "2. **Failure 2 — `Mesh convergence C1 max depth: Force (medium vs fine) = 8.617%` (`threshold <= 5.0%`):**",
+            f"   - **Trend:** Monotonic softening under in-plane & thickness refinement: `coarse` (`N=8`) = `{c1_c.get('hold_force_z_N', 0.0):.4f} N`, `medium` (`N=12`) = `{c1_f['hold_force_z_N']:.4f} N`, `fine` (`N=16`) = `{c1_fn_npz:.4f} N` (`case_summary.json` recorded `{by_id['conv_C1_fine']['hold_force_z_N']:.4f} N`, a `0.5%` artifact from an earlier overlapped process before final write). By contrast, `delta`-grid NRMSE (`0.374% <= 5%`), hole-center displacement RMS (`1.602% <= 10%`), hole dilation (`0.125 pp <= 0.50 pp`), and `dt` force diff (`0.307% <= 2%`) all passed well within tolerance.",
+            "   - **Physical/FEM cause:** Classic **P1 1-layer tetrahedral bending stiffening** of a stiff (`20,000:1`) thin (`0.08 mm`) film (`s202` verified zero *membrane* locking, `0.118%`, whereas out-of-plane bending with `1` tet layer through thickness retains parasitic shear stiffening until finer `N` or shell elements).",
+            "3. **Options for User Review:**",
+            "   - **Option A (Codimensional Shell if `s205` passes):** Adopt `NeoHookeanShell + DiscreteShellBending` stitched to gel if Section 6 eliminates P1 bending locking cleanly.",
+            "   - **Option B (Targeted M2-B Thin-Tet Refinement):** Refine `N=16` medium vs `N=20` / `2`-layer film for C1 force convergence and evaluate realistic DualTac slide envelope / top-layer resolution for `C2`.",
+            "   - **Option C (Conditional Proceed to M3):** Accept M2 kinematics (`0.921%` dilation, `0.374%` depth convergence, `1.602%` hole-motion convergence) as validated for M3 observability and defer tangential `mu` & force magnitude calibration to M6 physical trials.",
+        ])
+
     lines.extend([
         "",
         "## 4. Key Physical Results: Film vs Gel-Only & Retraction Hysteresis",
@@ -478,6 +497,15 @@ def main() -> int:
     if (figs / "m2_fig9_shell_crosscheck.png").exists():
         lines.append("![Shell Cross-Check](figures/m2_fig9_shell_crosscheck.png)")
 
+    if overall_pass:
+        rec_line = "- **Recommendation:** All gating checks passed; **M2 is ready for user review before authorizing M3 (Oracle Geometric Observability on Actual Gel–Film Mechanics)**."
+    else:
+        rec_line = (
+            "- **Recommendation:** **M2 completed with 23/25 gating checks PASS and 2 FAIL (`Top-surface foldovers = 3` in `C2_press_slide_x` at steps 33 & 45 under `mu=0.5` `+3 mm` slide, and `Mesh convergence Force = 8.617% > 5.0%` between `medium` `1.0720 N` and `fine` `0.9869 N`).** "
+            "Surface indentation (`0.374%` NRMSE), hole displacement (`1.602%`), hole dilation (`0.921% <= 3%`), and timestep convergence (`0.306%`) all passed. "
+            "Stop here for user review: choose either **M3 conditional approval** (preserving M2 Attempt 1, noting force convergence / `mu=0.5` sliding wrinkle) or authorize a targeted **M2-B** refinement."
+        )
+
     lines.extend([
         "",
         "## 8. Assumptions, Not Tested List, CAD Blockers & M3 Recommendation",
@@ -488,7 +516,7 @@ def main() -> int:
         "  - Film assumed to span full `40 × 40 mm` footprint with outer edges potted/clamped in housing shell; provisional `2.1 mm` aperture pitch.",
         "- **Explicitly Not Tested in M2:** Multi-trajectory optical/observability reconstruction (M3), optical refraction through gel/PMMA and camera lens distortion (`2.3 mm` lens vs `640×480` USB calibration, M4), physical elastomer/film tensile or indentation calibration (M6).",
         "- **CAD / Pending Dependency before M4:** SolidWorks binaries (`Bottom_v3.SLDPRT`, `Sensor_Shell_v3_modified.SLDPRT`) cannot be converted locally without SolidWorks or FreeCAD; export to `.STEP` or `.STL` will be needed for M4 housing/LED placement.",
-        "- **Recommendation:** If all gating checks pass above, **M2 is ready for user review before authorizing M3 (Oracle Geometric Observability on Actual Gel–Film Mechanics)**.",
+        rec_line,
     ])
 
     (out / "M2_REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
