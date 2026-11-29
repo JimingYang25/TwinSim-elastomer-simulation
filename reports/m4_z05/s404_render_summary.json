@@ -1,0 +1,46 @@
+{
+  "wall_s": 5.38,
+  "blender_meta": {
+    "roundtrip_gel_rest_m": 9.313003354605165e-10,
+    "roundtrip_film_rest_m": 9.313003354605165e-10,
+    "roundtrip_ind_rest_m": 9.274563200767361e-10,
+    "roundtrip_gel_def_m": 9.313141507982792e-10,
+    "roundtrip_ind_def_m": 4.650522553856229e-10,
+    "blender_reload_shape": [
+      544,
+      704,
+      4
+    ],
+    "blender_reload_sample_pixel": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "exr_reader_vs_blender_reload_diff": 0.0,
+  "exr_write_read_roundtrip_max": 0.0,
+  "mixed_pixel_count": 12963,
+  "mixed_pixel_fraction": 0.042197265625,
+  "label_counts": {
+    "0": 43617,
+    "1": 2548,
+    "2": 261003,
+    "3": 32
+  },
+  "rendered_dir": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05\\rendered",
+  "checks": [
+    {
+      "name": "NPZ -> Blender vertex round-trip max err (m)",
+      "threshold": "<= 1.0e-08",
+      "actual": "9.313e-10",
+      "passed": true
+    },
+    {
+      "name": "OpenEXR write/read round-trip max err",
+      "threshold": "<= 1.0e-05",
+      "actual": "0.000e+00",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

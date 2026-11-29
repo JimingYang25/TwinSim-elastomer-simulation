@@ -1,0 +1,18 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m4\s404_render_optical_passes.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m4_optics.yaml --scene-npz D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m4\m4_optical_scene.npz --work-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m4 --out-json D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m4\s404_render_summary.json
+EXIT: 0
+
+--- STDOUT ---
+{
+  "passed": true,
+  "wall_s": 5.25,
+  "mixed_frac": 0.043430989583333336,
+  "labels": {
+    "0": 45860,
+    "1": 2636,
+    "2": 258672,
+    "3": 32
+  }
+}
+
+--- STDERR ---
+

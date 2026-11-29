@@ -1,0 +1,118 @@
+{
+  "milestone": "M4",
+  "calibration_status": "uncalibrated",
+  "milestone_scope": "camera_and_refractive_optics_soft_film",
+  "cad_export_status": "fallback_parametric",
+  "overall_passed": true,
+  "checks": [
+    {
+      "name": "Test 1 OpenCV pinhole+distortion max err (px)",
+      "threshold": "<= 0.5",
+      "actual": "0.0854",
+      "passed": true
+    },
+    {
+      "name": "Test 1 OpenCV pinhole+distortion median err (px)",
+      "threshold": "<= 0.15",
+      "actual": "0.0247",
+      "passed": true
+    },
+    {
+      "name": "Test 2 Flat-slab Snell refraction max err (px)",
+      "threshold": "<= 0.5",
+      "actual": "0.0617",
+      "passed": true
+    },
+    {
+      "name": "Test 2 Flat-slab Snell refraction median err (px)",
+      "threshold": "<= 0.2",
+      "actual": "0.0274",
+      "passed": true
+    },
+    {
+      "name": "Test 2 Non-zero refraction shift vs pinhole (max px)",
+      "threshold": ">= 1.0",
+      "actual": "17.17",
+      "passed": true
+    },
+    {
+      "name": "NPZ -> Blender vertex round-trip max err (m)",
+      "threshold": "<= 1.0e-08",
+      "actual": "9.313e-10",
+      "passed": true
+    },
+    {
+      "name": "OpenEXR write/read round-trip max err",
+      "threshold": "<= 1.0e-05",
+      "actual": "0.000e+00",
+      "passed": true
+    },
+    {
+      "name": "Zero out-of-FOV refracted apertures",
+      "threshold": "<= 0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check label agreement (interior)",
+      "threshold": ">= 99.5%",
+      "actual": "99.987%",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check aperture ID agreement (interior)",
+      "threshold": ">= 99.5%",
+      "actual": "100.000%",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check object_xyz median err (mm)",
+      "threshold": "<= 0.05",
+      "actual": "0.0105",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check object_xyz P95 err (mm)",
+      "threshold": "<= 0.2",
+      "actual": "0.0515",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check cam_depth median err (mm)",
+      "threshold": "<= 0.05",
+      "actual": "0.0027",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check cam_depth P95 err (mm)",
+      "threshold": "<= 0.2",
+      "actual": "0.0393",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check normal median err (deg)",
+      "threshold": "<= 1.0",
+      "actual": "0.3425",
+      "passed": true
+    },
+    {
+      "name": "Snell cross-check normal P95 err (deg)",
+      "threshold": "<= 3.0",
+      "actual": "0.9894",
+      "passed": true
+    }
+  ],
+  "crosscheck_metrics": {
+    "snell_raytrace_wall_s": 4.654,
+    "tir_pixels": 0,
+    "interior_label_agree": 0.9998740888456329,
+    "interior_aperture_id_agree": 1.0,
+    "xyz_med_mm": 0.010548651012881514,
+    "xyz_p95_mm": 0.05148220781191095,
+    "depth_med_mm": 0.0026899083125746237,
+    "depth_p95_mm": 0.039263792015423175,
+    "normal_med_deg": 0.3424678137738759,
+    "normal_p95_deg": 0.9893945526356114,
+    "interior_obj_pixels": 1420
+  }
+}

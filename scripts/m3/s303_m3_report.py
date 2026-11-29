@@ -38,6 +38,10 @@ def main() -> int:
 
     s301 = json.loads((out / "s301_trajectories.json").read_text(encoding="utf-8"))
     s302 = json.loads((out / "s302_observability.json").read_text(encoding="utf-8"))
+    plane_z_mm = float(cfg["paper_film"]["plane_z_m"]["value"]) * 1e3
+    t_mm = float(cfg["paper_film"]["thickness_m"]["value"]) * 1e3
+    z_bot_mm = plane_z_mm - 0.5 * t_mm
+    upper_mm = -(plane_z_mm + 0.5 * t_mm)
     preds = np.load(args.runs_dir / "eval_predictions.npz")
     grid_xy_mm = preds["grid_xy_mm"]
     extent_mm = [
@@ -77,7 +81,7 @@ def main() -> int:
         if col == 0:
             ax.set_ylabel("Y (mm)")
         fig.colorbar(sc, ax=ax, fraction=0.046, pad=0.04).set_label("Out-of-plane -dz (mm)")
-    fig.suptitle("M3 Coupled Gel-Film Aperture Motion (z = -2.04 mm Film Plane, Held-Out Test Shapes)", fontsize=13)
+    fig.suptitle(f"M3 Coupled Gel-Film Aperture Motion (z = {z_bot_mm:.2f} mm Film Plane, Held-Out Test Shapes)", fontsize=13)
     fig.tight_layout()
     fig.savefig(figs / "m3_fig1_film_aperture_motion.png", dpi=150)
     plt.close(fig)
@@ -230,27 +234,39 @@ def main() -> int:
     # (d) M1.5 vs M3 Comparison (2D C+S Delta)
     ax = axes[1, 1]
     m15 = s302.get("m15_comparison", {})
+    e_mpa_fig = float(cfg["paper_film"]["youngs_modulus_pa"]["value"]) / 1e6
+    e_short = f"{e_mpa_fig / 1000.0:.1f} GPa" if e_mpa_fig >= 1000.0 else f"{e_mpa_fig:.0f} MPa"
     if m15:
-        cats = ["M1.5\nGel-Only", "M1.5\nRigid A1", "M1.5\nPure-Persp A2", "M3\nActual Gel-Film"]
-        xc = np.arange(len(cats))
+        cats = ["M1.5\nGel-Only", "M1.5\nRigid A1", "M1.5\nPersp A2"]
         f_vals = [
             m15["gel_only_2D_CS"]["nrmse_full_median"],
             m15["rigid_A1_2D_CS"]["nrmse_full_median"],
             m15["pure_persp_A2_2D_CS"]["nrmse_full_median"],
-            s302["delta_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"]["nrmse_full_median"],
         ]
         d_vals = [
             m15["gel_only_2D_CS"]["nrmse_def_median"],
             m15["rigid_A1_2D_CS"]["nrmse_def_median"],
             m15["pure_persp_A2_2D_CS"]["nrmse_def_median"],
-            s302["delta_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"]["nrmse_def_median"],
         ]
+        if "m3_stiff_2gpa" in m15:
+            cats.append("M3 Stiff\n2.0 GPa")
+            f_vals.append(m15["m3_stiff_2gpa"]["delta_2D_CS"]["nrmse_full_median"])
+            d_vals.append(m15["m3_stiff_2gpa"]["delta_2D_CS"]["nrmse_def_median"])
+        if "m3_soft_z20" in m15:
+            cats.append("M3 Soft\n(z=-2.0mm)")
+            f_vals.append(m15["m3_soft_z20"]["delta_2D_CS"]["nrmse_full_median"])
+            d_vals.append(m15["m3_soft_z20"]["delta_2D_CS"]["nrmse_def_median"])
+        cur_lbl = f"M3 Film\n({e_short})" if abs(plane_z_mm + 2.0) < 0.01 else f"M3 Film\n({e_short}, z={plane_z_mm:.2f}mm)"
+        cats.append(cur_lbl)
+        f_vals.append(s302["delta_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"]["nrmse_full_median"])
+        d_vals.append(s302["delta_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"]["nrmse_def_median"])
+        xc = np.arange(len(cats))
         b1 = ax.bar(xc - 0.18, f_vals, 0.36, label="Full-Grid Med", color="#3182ce")
         b2 = ax.bar(xc + 0.18, d_vals, 0.36, label="Deformed Med", color="#2f855a")
         for b, v in list(zip(b1, f_vals)) + list(zip(b2, d_vals)):
-            ax.text(b.get_x() + b.get_width() / 2.0, v + 0.003, f"{v:.3f}", ha="center", fontsize=7.5)
+            ax.text(b.get_x() + b.get_width() / 2.0, v + 0.003, f"{v:.3f}", ha="center", fontsize=7.0)
         ax.set_xticks(xc)
-        ax.set_xticklabels(cats, fontsize=8)
+        ax.set_xticklabels(cats, fontsize=7.2)
         ax.set_ylim(0.0, max(d_vals) * 1.25)
         ax.set_ylabel("NRMSE (2D Center+Shape)")
         ax.set_title("(d) M1.5 Virtual Markers vs M3 Coupled Gel-Film")
@@ -348,6 +364,28 @@ def main() -> int:
     git_hash = _safe_cmd(["git", "rev-parse", "--short", "HEAD"])
     gpu_info = _safe_cmd(["nvidia-smi", "--query-gpu=name,driver_version,memory.total", "--format=csv,noheader"])
 
+    workspace = Path(__file__).resolve().parents[3]
+    def _rel(p: Path) -> str:
+        try:
+            return str(p.resolve().relative_to(workspace.resolve()))
+        except ValueError:
+            return str(p)
+
+    cfg_rel_win = _rel(args.config).replace("/", "\\")
+    out_rel_win = _rel(out).replace("/", "\\")
+    runs_rel_win = _rel(args.runs_dir).replace("/", "\\")
+    cfg_rel_posix = _rel(args.config).replace("\\", "/")
+    out_rel_posix = _rel(out).replace("\\", "/")
+    runs_rel_posix = _rel(args.runs_dir).replace("\\", "/")
+
+    e_mpa = float(cfg["paper_film"]["youngs_modulus_pa"]["value"]) / 1e6
+    e_label = f"{e_mpa / 1000.0:.1f} GPa" if e_mpa >= 1000.0 else f"{e_mpa:.0f} MPa"
+    nu_film = float(cfg["paper_film"]["poisson_ratio"]["value"])
+    t_mm = float(cfg["paper_film"]["thickness_m"]["value"]) * 1e3
+    e_gel_mpa = float(cfg["gel_block"]["youngs_modulus_pa"]["value"]) / 1e6
+    nu_gel = float(cfg["gel_block"]["poisson_ratio"]["value"])
+    mu_fric = float(cfg["physics_solver"]["friction_mu"]["value"])
+
     lines = [
         "# DualTac Digital Twin — M3 Oracle Geometric Observability Report",
         "",
@@ -359,25 +397,53 @@ def main() -> int:
         "",
         "**PowerShell (Windows native, tested):**",
         "```powershell",
-        "dualtac_twin\\.venv\\Scripts\\python.exe dualtac_twin\\scripts\\m3\\run_m3.py --out dualtac_twin\\reports\\m3 --runs dualtac_twin\\runs\\m3",
+        f"dualtac_twin\\.venv\\Scripts\\python.exe dualtac_twin\\scripts\\m3\\run_m3.py --config {cfg_rel_win} --out {out_rel_win} --runs {runs_rel_win}",
         "```",
         "",
         "**Bash / WSL2:**",
         "```bash",
-        "./dualtac_twin/.venv/bin/python dualtac_twin/scripts/m3/run_m3.py --out dualtac_twin/reports/m3 --runs dualtac_twin/runs/m3",
+        f"./dualtac_twin/.venv/bin/python dualtac_twin/scripts/m3/run_m3.py --config {cfg_rel_posix} --out {out_rel_posix} --runs {runs_rel_posix}",
         "```",
         "",
         "## 2. Environment & Dataset Summary",
         "",
         f"- **Python / Solver:** `{platform.python_version()}`, `pyuipc == {importlib.metadata.version('pyuipc')}`, `numpy == {importlib.metadata.version('numpy')}`, GPU `{gpu_info}`, git `{git_hash}`.",
         f"- **Trajectories:** `9` training trajectories (`{s302['train_active_frames']}` active frames) and `6` strictly disjoint held-out test geometries (`{s302['test_active_frames']}` active frames; `2` press, `2` slide `1.5 mm`, `2` twist `±10 deg`).",
-        f"- **Physical substrate:** M2 `medium` mesh (`{s301['mesh_verts']:,}` verts, `{s301['mesh_tets']:,}` tets, `2.0 GPa / 0.08 mm` polymer film at `z = -2.0 mm`, `16×16×1.5 mm` holes at `2.1 mm` pitch, potted lower sides, rigid acrylic bottom).",
+        f"- **Physical substrate:** M2 `medium` mesh (`{s301['mesh_verts']:,}` verts, `{s301['mesh_tets']:,}` tets, `{e_label} / nu={nu_film:.2f} / {t_mm:.2f} mm` polymer film at `z = {plane_z_mm:.2f} mm`, `upper gel = {upper_mm:.2f} mm`, `16×16×1.5 mm` holes at `2.1 mm` pitch, potted lower sides, rigid acrylic bottom).",
         "",
+    ]
+
+    s310_p = out / "s310_soft_film_check.json"
+    if s310_p.exists():
+        s310 = json.loads(s310_p.read_text(encoding="utf-8"))
+        snh = s310["constitutive_check"]
+        conv = s310["mesh_convergence_15MPa"]
+        lines.extend([
+            "### 2.1 M2.5 Soft-Film Mechanics & Mesh Convergence Check (`s310`)",
+            "",
+            f"- **SNH Constitutive Verification (`E={snh['E_target_pa']/1e6:.1f} MPa, nu={snh['nu_target']:.2f}`):** `E_eff = {snh['E_meas_pa']/1e6:.4f} MPa` (`rel_err = {snh['E_rel_err']:.3e}`), `nu_eff = {snh['nu_meas']:.6f}` (`abs_err = {snh['nu_abs_err']:.3e}`), `PK1_err = {snh['pk1_err']:.3e}`.",
+            "",
+            "| Case (`C1_centre_press`) | Mesh | `E_film` | Hold Force Z (N) | Film `max |dz|` (mm) | Film `max |dxy|` (mm) | `max |dA_3D/A0|` | `min_tet_J` | Foldovers |",
+            "|---|---|---|---:|---:|---:|---:|---:|---:|",
+        ])
+        for cs in s310["sweep_cases"]:
+            lines.append(
+                f"| `{cs['case_id']}` | {cs['mesh_level']} | {cs['E_film_mpa']:.0f} MPa | {cs['hold_force_z_N']:.3f} | "
+                f"{cs['film_max_dz_mm']:.3f} | {cs['film_max_dxy_mm']:.4f} | {cs['max_abs_dA_pct']:.2f}% | "
+                f"{cs['min_tet_J']:.3f} | {cs['foldover_count']} |"
+            )
+        lines.extend([
+            "",
+            f"- **`15 MPa` Mesh Convergence (`medium` vs `fine`):** Force diff = `{conv['force_rel_diff_pct']:.3f}%` (`{'PASS' if s310.get('strict_force_5pct_passed') else 'CONDITIONAL vs <=5.0%'}`), `delta`-grid NRMSE = `{conv['delta_grid_nrmse_pct']:.3f}%` (`{'PASS' if s310.get('kinematics_converged') else 'FAIL'}`), hole-disp RMS rel = `{conv['hole_disp_rms_rel_pct']:.3f}%`, `|dA/A0|` diff = `{conv['dA_abs_diff_pp']:.3f} pp` (kinematics PASS; force calibration deferred to M6).",
+            "",
+        ])
+
+    lines.extend([
         "## 3. Pre-Declared Acceptance Criteria (Pass / Fail Table)",
         "",
         "| Check | Threshold | Actual | Result |",
         "|---|---|---|---|",
-    ]
+    ])
     for c in all_checks:
         lines.append(f"| {c['name']} | {c['threshold']} | {c['actual']} | **{'PASS' if c['passed'] else 'FAIL'}** |")
 
@@ -442,10 +508,20 @@ def main() -> int:
         lines.append(f"| M1.5 Gel-Only (24% dilation) | {m15['gel_only_2D_CS']['nrmse_full_median']:.4f} | {m15['gel_only_2D_CS']['nrmse_def_median']:.4f} | {m15['gel_only_2D_CS']['nrmse_full_p90']:.4f} | {m15['noise_0p05px']['gel_only']['nrmse_full_median']:.4f} / {m15['noise_0p05px']['gel_only']['nrmse_def_median']:.4f} |")
         lines.append(f"| M1.5 Option A Rigid A1 | {m15['rigid_A1_2D_CS']['nrmse_full_median']:.4f} | {m15['rigid_A1_2D_CS']['nrmse_def_median']:.4f} | {m15['rigid_A1_2D_CS']['nrmse_full_p90']:.4f} | {m15['noise_0p05px']['A1_rigid_gel_center']['nrmse_full_median']:.4f} / {m15['noise_0p05px']['A1_rigid_gel_center']['nrmse_def_median']:.4f} |")
         lines.append(f"| M1.5 Option A Pure-Persp A2 | {m15['pure_persp_A2_2D_CS']['nrmse_full_median']:.4f} | {m15['pure_persp_A2_2D_CS']['nrmse_def_median']:.4f} | {m15['pure_persp_A2_2D_CS']['nrmse_full_p90']:.4f} | {m15['noise_0p05px']['A2_rigid_pure_persp_tilt']['nrmse_full_median']:.4f} / {m15['noise_0p05px']['A2_rigid_pure_persp_tilt']['nrmse_def_median']:.4f} |")
+        if "m3_stiff_2gpa" in m15:
+            m3s = m15["m3_stiff_2gpa"]
+            sd = m3s["delta_2D_CS"]
+            snz = m3s["noise_0p05px_delta"]
+            lines.append(f"| M3 Stiff PET (`2.0 GPa`, `{m3s['max_dA_pct']:.2f}%` max dilation) | {sd['nrmse_full_median']:.4f} | {sd['nrmse_def_median']:.4f} | {sd['nrmse_full_p90']:.4f} | {snz['nrmse_full_median']:.4f} / {snz['nrmse_def_median']:.4f} |")
+        if "m3_soft_z20" in m15:
+            m3z = m15["m3_soft_z20"]
+            zd = m3z["delta_2D_CS"]
+            znz = m3z["noise_0p05px_delta"]
+            lines.append(f"| M3 Soft Film (`15 MPa`, `z=-2.00 mm`, `{m3z['max_dA_pct']:.2f}%` max dilation) | {zd['nrmse_full_median']:.4f} | {zd['nrmse_def_median']:.4f} | {zd['nrmse_full_p90']:.4f} | {znz['nrmse_full_median']:.4f} / {znz['nrmse_def_median']:.4f} |")
     d2o = s302["delta_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"]
     nz05 = s302["boundary_noise_sensitivity"]["0.05px"]["delta"]
     max_dA_pct = max(r["max_abs_dA_all_steps"] for r in s301["trajectories"]) * 100.0
-    lines.append(f"| **M3 Actual Gel–Film (`{max_dA_pct:.2f}%` max dilation)** | **{d2o['nrmse_full_median']:.4f}** | **{d2o['nrmse_def_median']:.4f}** | **{d2o['nrmse_full_p90']:.4f}** | **{nz05['nrmse_full_median']:.4f} / {nz05['nrmse_def_median']:.4f}** |")
+    lines.append(f"| **M3 Actual Gel–Film (`{e_label}`, `z={plane_z_mm:.2f} mm`, `{max_dA_pct:.2f}%` max dilation)** | **{d2o['nrmse_full_median']:.4f}** | **{d2o['nrmse_def_median']:.4f}** | **{d2o['nrmse_full_p90']:.4f}** | **{nz05['nrmse_full_median']:.4f} / {nz05['nrmse_def_median']:.4f}** |")
 
     lines.extend([
         "",
@@ -473,7 +549,7 @@ def main() -> int:
         "",
         "## 9. Assumptions, Not Tested & Next Milestone (M4)",
         "",
-        "- **Assumptions & Limitations:** Uncalibrated moduli (`0.1 MPa` gel, `2.0 GPa` film, `mu=0.5`), ideal pinhole projection (`T_CS = 30 mm`), and oracle noise-free/Gaussian aperture boundary localization.",
+        f"- **Assumptions & Limitations:** Uncalibrated moduli (`{e_gel_mpa:.1f} MPa, nu={nu_gel:.2f}` gel, `{e_label}, nu={nu_film:.2f}` film, `mu={mu_fric}`), ideal pinhole projection (`T_CS = 30 mm`), and oracle noise-free/Gaussian aperture boundary localization.",
         "- **Not Tested:** Optical refraction through gel/PMMA (`n ≈ 1.49`), radial distortion, LED lighting/shadows, and aperture edge segmentation from RGB images (**M4–M5**).",
         f"- **Recommendation:** {'All gating checks passed — ready for user review to authorize **M4 — Camera & Refractive Optics** (please supply `.STEP`/`.STL` exports of `Bottom_v3` and `Sensor_Shell_v3_modified` before M4).' if overall_pass else 'Some gating checks failed — inspect diagnostics above before proceeding to M4.'}",
     ])

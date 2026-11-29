@@ -458,6 +458,35 @@ def main() -> int:
         m15_ref["rigid_A1_2D_CS"] = m15z["variants"]["A1_rigid_gel_center"]["2D_center_plus_shape"]["overall"]
         m15_ref["pure_persp_A2_2D_CS"] = m15z["variants"]["A2_rigid_pure_persp_tilt"]["2D_center_plus_shape"]["overall"]
         m15_ref["noise_0p05px"] = {k: m15z["noise_sweep"][k]["0.05px"] for k in ("gel_only", "A1_rigid_gel_center", "A2_rigid_pure_persp_tilt")}
+    m3_stiff_p = twin_root / "reports" / "m3" / "s302_observability.json"
+    if m3_stiff_p.exists() and m3_stiff_p.resolve() != args.out.resolve():
+        m3s = json.loads(m3_stiff_p.read_text(encoding="utf-8"))
+        m3_s301_p = twin_root / "reports" / "m3" / "s301_trajectories.json"
+        max_dA_stiff_pct = 1.16
+        if m3_s301_p.exists():
+            m3_s301 = json.loads(m3_s301_p.read_text(encoding="utf-8"))
+            max_dA_stiff_pct = max(r["max_abs_dA_all_steps"] for r in m3_s301["trajectories"]) * 100.0
+        m15_ref["m3_stiff_2gpa"] = {
+            "delta_2D_CS": m3s["delta_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"],
+            "u3d_2D_CS": m3s["displacement_3d_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"],
+            "slide_motion_u2d": m3s["displacement_3d_models"]["LocalPatchRidge::2D_center_plus_shape"]["by_regime"]["slide_motion"],
+            "noise_0p05px_delta": m3s["boundary_noise_sensitivity"]["0.05px"]["delta"],
+            "max_dA_pct": max_dA_stiff_pct,
+        }
+    m3_soft_z20_p = twin_root / "reports" / "m3_soft_film" / "s302_observability.json"
+    if m3_soft_z20_p.exists() and m3_soft_z20_p.resolve() != args.out.resolve():
+        m3z = json.loads(m3_soft_z20_p.read_text(encoding="utf-8"))
+        m3_z20_s301_p = twin_root / "reports" / "m3_soft_film" / "s301_trajectories.json"
+        max_dA_z20_pct = 0.0
+        if m3_z20_s301_p.exists():
+            m3_z20_s301 = json.loads(m3_z20_s301_p.read_text(encoding="utf-8"))
+            max_dA_z20_pct = max(r["max_abs_dA_all_steps"] for r in m3_z20_s301["trajectories"]) * 100.0
+        m15_ref["m3_soft_z20"] = {
+            "delta_2D_CS": m3z["delta_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"],
+            "u3d_2D_CS": m3z["displacement_3d_models"]["LocalPatchRidge::2D_center_plus_shape"]["overall"],
+            "noise_0p05px_delta": m3z["boundary_noise_sensitivity"]["0.05px"]["delta"],
+            "max_dA_pct": max_dA_z20_pct,
+        }
 
     # Gating checks
     th = cfg["thresholds"]

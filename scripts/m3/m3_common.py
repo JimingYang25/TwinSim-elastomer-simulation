@@ -59,21 +59,46 @@ __all__ = [
 
 
 def load_m3_medium_mesh(cfg: dict[str, Any], twin_root: Path) -> dict[str, Any]:
-    """Load verified M2 medium mesh if present, else rebuild deterministically from config."""
-    m2_cached = twin_root / "runs" / "m2" / "meshes" / "mesh_medium.npz"
-    if m2_cached.exists():
-        d = np.load(m2_cached)
-        return {k: d[k] for k in d.files}
+    """Load verified M2 medium mesh ONLY if config matches M2 exact geometry/discretization, else rebuild."""
     gel_cfg = cfg["gel_block"]
     film_cfg = cfg["paper_film"]
+    size_m = tuple(float(x) for x in gel_cfg["size_m"]["value"])
+    plane_z_m = float(film_cfg["plane_z_m"]["value"])
+    thickness_m = float(film_cfg["thickness_m"]["value"])
+    grid_count = tuple(int(x) for x in film_cfg["grid_count"]["value"])
+    pitch_m = float(film_cfg["pitch_m"]["value"])
+    diam_m = float(film_cfg["aperture_diameter_m"]["value"])
+    mp = film_cfg["mesh_params"]
+
+    matches_m2_baseline = (
+        abs(size_m[0] - 0.04) < 1e-9
+        and abs(size_m[1] - 0.04) < 1e-9
+        and abs(size_m[2] - 0.007) < 1e-9
+        and abs(plane_z_m - (-0.002)) < 1e-9
+        and abs(thickness_m - 0.00008) < 1e-9
+        and grid_count == (16, 16)
+        and abs(pitch_m - 0.0021) < 1e-9
+        and abs(diam_m - 0.0015) < 1e-9
+        and int(mp["N"]) == 12
+        and int(mp["n_r"]) == 2
+        and int(mp["n_rin"]) == 0
+        and int(mp["n_up"]) == 5
+        and int(mp["n_film"]) == 1
+        and int(mp["n_low"]) == 4
+        and int(mp["n_margin"]) == 3
+    )
+    m2_cached = twin_root / "runs" / "m2" / "meshes" / "mesh_medium.npz"
+    if matches_m2_baseline and m2_cached.exists():
+        d = np.load(m2_cached)
+        return {k: d[k] for k in d.files}
     return build_gel_film_mesh(
-        size_m=tuple(float(x) for x in gel_cfg["size_m"]["value"]),
-        plane_z_m=float(film_cfg["plane_z_m"]["value"]),
-        thickness_m=float(film_cfg["thickness_m"]["value"]),
-        grid_count=tuple(int(x) for x in film_cfg["grid_count"]["value"]),
-        pitch_m=float(film_cfg["pitch_m"]["value"]),
-        aperture_diameter_m=float(film_cfg["aperture_diameter_m"]["value"]),
-        mesh_params=film_cfg["mesh_params"],
+        size_m=size_m,
+        plane_z_m=plane_z_m,
+        thickness_m=thickness_m,
+        grid_count=grid_count,
+        pitch_m=pitch_m,
+        aperture_diameter_m=diam_m,
+        mesh_params=mp,
     )
 
 

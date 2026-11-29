@@ -1,0 +1,12 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m3\s302_observability_eval.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m3_soft_film_z05.yaml --s301-json D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m3_soft_film_z05\s301_trajectories.json --runs-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m3_soft_film_z05 --out D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m3_soft_film_z05\s302_observability.json
+EXIT: 0
+
+--- STDOUT ---
+{
+  "passed": true,
+  "delta_2d_def": 0.10691581965036742,
+  "u3d_2d_def": 0.13890515230342348
+}
+
+--- STDERR ---
+

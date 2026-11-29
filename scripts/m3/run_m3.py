@@ -20,6 +20,7 @@ def run_stage(name: str, cmd: list[str], log_dir: Path, cwd: Path) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--config", default=None, type=Path)
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--runs", required=True, type=Path)
     parser.add_argument("--force", action="store_true")
@@ -28,7 +29,7 @@ def main() -> int:
     twin_root = Path(__file__).resolve().parents[2]
     workspace = twin_root.parent
     sdir = twin_root / "scripts" / "m3"
-    cfg_path = twin_root / "configs" / "m3_observability.yaml"
+    cfg_path = args.config.resolve() if args.config is not None else (twin_root / "configs" / "m3_observability.yaml")
     out = args.out.resolve()
     runs = args.runs.resolve()
     log_dir = out / "logs"

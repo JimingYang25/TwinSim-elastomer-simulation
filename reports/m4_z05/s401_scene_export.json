@@ -1,0 +1,16 @@
+{
+  "trajectory_id": "m3_test_01_ellipsoid_press",
+  "film_E_mpa": 15.0,
+  "gel_verts": 92411,
+  "gel_top_tris": 16584,
+  "film_boundary_tris": 33600,
+  "indenter_tris": 1280,
+  "failed_steps": 0,
+  "min_tet_J": 0.7705577674642082,
+  "min_poly_gap_m": 2.9972147492065074e-07,
+  "foldover_count": 0,
+  "final_force_z_N": 0.6565971569038995,
+  "wall_s": 138.15,
+  "npz_path": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05\\m4_optical_scene.npz",
+  "healthy": true
+}

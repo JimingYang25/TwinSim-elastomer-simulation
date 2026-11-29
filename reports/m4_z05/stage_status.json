@@ -1,0 +1,62 @@
+{
+  "s401_scene_export": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05\\logs\\s401_scene_export.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m4\\s401_export_deformed_optical_scene.py",
+      "--m4-config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m4_optics_z05.yaml",
+      "--out-npz",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05\\m4_optical_scene.npz",
+      "--out-json",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05\\s401_scene_export.json",
+      "--work-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05\\uipc_run"
+    ]
+  },
+  "s403_pinhole_slab": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05\\logs\\s403_pinhole_slab.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m4\\s403_pinhole_slab_test.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m4_optics_z05.yaml",
+      "--work-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05\\cal_tests",
+      "--out-json",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05\\s403_pinhole_and_slab.json"
+    ]
+  },
+  "s404_render_passes": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05\\logs\\s404_render_passes.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m4\\s404_render_optical_passes.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m4_optics_z05.yaml",
+      "--scene-npz",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05\\m4_optical_scene.npz",
+      "--work-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05",
+      "--out-json",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05\\s404_render_summary.json"
+    ]
+  },
+  "s405_verify_report": {
+    "returncode": 0,
+    "log": "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05\\logs\\s405_verify_report.log",
+    "cmd": [
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\.venv\\Scripts\\python.exe",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\scripts\\m4\\s405_m4_verify_and_report.py",
+      "--config",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\configs\\m4_optics_z05.yaml",
+      "--work-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\runs\\m4_z05",
+      "--out-dir",
+      "D:\\Desktop\\projects\\segment_gaussian\\dualtac_twin\\reports\\m4_z05"
+    ]
+  }
+}

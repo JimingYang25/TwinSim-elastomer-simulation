@@ -1,0 +1,174 @@
+# DualTac Digital Twin — M4 Camera & Refractive Optics Configuration (z = -0.54 mm / 0.50 mm Upper Gel)
+# Scope: Optical stack (30mm air + 2mm PMMA + 6.42mm lower gel + 0.08mm perforated black elastomer + 0.50mm upper gel),
+# calibrated OpenCV camera (640x480), 16-LED Gerber ring at camera bottom level, and independent Snell ray-tracer cross-check.
+# Units: strict SI (m, kg, s, Pa) except explicit _mm / _px / _deg fields.
+
+seed:
+  value: 42
+  status: assumed
+
+calibration_status: uncalibrated
+milestone_scope: camera_and_refractive_optics_soft_film_z05
+
+camera:
+  calibration_file:
+    value: metadata/calibration_usb_20261122_181008.json
+    status: measured_candidate
+  image_size_px:
+    value: [640, 480]
+    status: measured_candidate
+  undistorted_pad_px:
+    value: 32
+    status: numerical
+    note: "Extra padding on each side of undistorted Cycles render before Brown-Conrady cv2.remap distortion."
+  pixel_center_offset_px:
+    value: 0.5
+    status: derived
+    formula: "OpenCV integer center (u, v) = Cycles sample center (u + 0.5, v + 0.5)"
+  cam_to_pmma_bottom_air_m:
+    value: 0.030
+    status: user_reported
+    note: "Midpoint of user-reported 20-40 mm range; zero aperture FOV clipping."
+  z_cam_m:
+    value: -0.039
+    status: derived
+    formula: "-(gel_thickness_m + pmma_thickness_m + cam_to_pmma_bottom_air_m) = -(0.007 + 0.002 + 0.030)"
+    inputs: {gel_thickness_m: 0.007, pmma_thickness_m: 0.002, cam_to_pmma_bottom_air_m: 0.030}
+  lens_datasheet:
+    model: "2.3MM-no-distortion-8MP"
+    focal_length_mm: 2.3
+    f_number: 2.5
+    fov_deg_d_h_v: [140.0, 118.0, 87.0]
+    tv_distortion_pct: -3.25
+    status: user_reported
+
+optical_stack:
+  # All interfaces ordered along +Z in Sensor frame S (z=0 at undeformed gel top)
+  gel_size_m:
+    value: [0.040, 0.040, 0.007]
+    status: user_reported
+  pmma_thickness_m:
+    value: 0.002
+    status: user_reported
+  pmma_z_range_m:
+    value: [-0.009, -0.007]
+    status: derived
+  pmma_ior:
+    value: 1.49
+    status: assumed
+  gel_ior:
+    value: 1.41
+    status: assumed
+  film_plane_z_m:
+    value: -0.00054
+    status: user_reported
+    note: "0.50 mm upper silicone (-0.50..0 mm), 0.08 mm film (-0.58..-0.50 mm), 6.42 mm lower silicone (-7.00..-0.58 mm); total gel 7.00 mm."
+  film_thickness_m:
+    value: 0.00008
+    status: assumed
+  film_youngs_modulus_pa:
+    value: 15000000.0
+    status: assumed
+    note: "Approved M3 soft elastomer baseline (15 MPa TPU/latex-like, nu=0.45)."
+  film_color_albedo:
+    value: [0.03, 0.03, 0.03]
+    status: user_reported
+    note: "Opaque matte-black perforated elastomer film."
+  film_roughness:
+    value: 0.85
+    status: assumed
+  shell_wall_albedo:
+    value: [0.04, 0.04, 0.05]
+    status: assumed
+    note: "Opaque dark housing shell bounding the 40x40 mm gel and lower cavity."
+
+led_illumination:
+  gerber_source:
+    value: LED_Frame_38mm_RevB_Gerber.zip
+    status: user_reported
+  pcb_outer_size_m:
+    value: [0.038, 0.038, 0.0016]
+    status: user_reported
+  pcb_cutout_size_m:
+    value: [0.030, 0.030]
+    status: user_reported
+  mount_z_m:
+    value: -0.039
+    status: user_reported
+    note: "User clarified LED frame is at the same Z level as the camera bottom, pointing +Z upward."
+  color_rgb:
+    value: [1.0, 0.98, 0.95]
+    status: assumed
+    note: "Nominal neutral-white LED illumination (uncalibrated intensity/spectrum)."
+  led_area_radius_m:
+    value: 0.0010
+    status: assumed
+  power_watts_total:
+    value: 0.08
+    status: assumed
+    note: "0.005 W per LED across 16 LEDs for AgX contrast without washing out black film."
+  # Center positions in mm relative to board center (from led_frame_rev_b.d356, 0.0001 in units)
+  positions_xy_mm:
+    D1: [-10.001, 17.001]
+    D2: [-3.333, 17.001]
+    D3: [3.334, 17.001]
+    D4: [9.999, 17.001]
+    D5: [16.999, 10.001]
+    D6: [16.999, 3.333]
+    D7: [16.999, -3.334]
+    D8: [16.999, -9.999]
+    D9: [9.999, -16.999]
+    D10: [3.334, -16.999]
+    D11: [-3.333, -16.999]
+    D12: [-10.001, -16.999]
+    D13: [-17.001, -9.999]
+    D14: [-17.001, -3.334]
+    D15: [-17.001, 3.333]
+    D16: [-17.001, 10.001]
+
+blender:
+  exe_path:
+    value: dualtac_twin/.tools/blender-5.2.5-windows-x64/blender.exe
+    status: numerical
+  device_pref:
+    value: OPTIX
+    status: numerical
+  rgb_samples:
+    value: 64
+    status: numerical
+  gt_supersample_spp:
+    value: 16
+    status: numerical
+  transmission_bounces:
+    value: 16
+    status: numerical
+  max_bounces:
+    value: 20
+    status: numerical
+
+reference_physics_case:
+  config_file:
+    value: dualtac_twin/configs/m3_soft_film_z05.yaml
+    status: numerical
+  trajectory_id:
+    value: m3_test_01_ellipsoid_press
+    status: numerical
+    note: "Tilted ellipsoid (radii 7.5x3.5x4.5 mm, yaw 45 deg, pitch 10 deg) at depth 1.0 mm, xy=(4.0, -3.5) mm."
+
+thresholds:
+  pinhole_max_err_px: 0.50
+  pinhole_med_err_px: 0.15
+  slab_snell_max_err_px: 0.50
+  slab_snell_med_err_px: 0.20
+  slab_refraction_shift_min_px: 1.00
+  npz_blender_roundtrip_max_m: 1.0e-8
+  exr_roundtrip_max_abs: 1.0e-5
+  out_of_fov_apertures_max: 0
+  snell_crosscheck_label_agree_min: 0.995
+  snell_crosscheck_aperture_id_agree_min: 0.995
+  snell_crosscheck_xyz_med_mm_max: 0.05
+  snell_crosscheck_xyz_p95_mm_max: 0.20
+  snell_crosscheck_depth_med_mm_max: 0.05
+  snell_crosscheck_depth_p95_mm_max: 0.20
+  snell_crosscheck_normal_med_deg_max: 1.00
+  snell_crosscheck_normal_p95_deg_max: 3.00

@@ -1,0 +1,127 @@
+{
+  "milestone": "M3",
+  "calibration_status": "uncalibrated",
+  "conditional_scope": "coupled_gel_elastomeric_polymer_film_z05_oracle_observability",
+  "pyuipc_version": "0.0.29",
+  "overall_passed": true,
+  "stage_passed": {
+    "s301": true,
+    "s302": true
+  },
+  "checks": [
+    {
+      "name": "Lagrangian 33x33 grid rest barycentric accuracy",
+      "threshold": "<= 1.0e-12 m",
+      "actual": "3.469e-18 m",
+      "passed": true
+    },
+    {
+      "name": "M3 trajectory solver health (all 15 runs)",
+      "threshold": "0 failed/NaN/strict, J>0, poly_gap>0",
+      "actual": "all_healthy=True",
+      "passed": true
+    },
+    {
+      "name": "Max indenter tracking lag (all 15 runs)",
+      "threshold": "<= 1.0e-05 m",
+      "actual": "2.805e-08 m",
+      "passed": true
+    },
+    {
+      "name": "Top-surface foldovers across all M3 saved frames",
+      "threshold": "<= 0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "name": "Gel-film hole dilation max |dA_3D/A0| (all 15 runs)",
+      "threshold": "<= 20.0%",
+      "actual": "12.652%",
+      "passed": true
+    },
+    {
+      "name": "Zero out-of-FOV projected aperture samples (primary 30 mm)",
+      "threshold": "<= 0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "name": "Delta 3D C+S Median Full-Grid NRMSE",
+      "threshold": "<= 0.08",
+      "actual": "0.0166",
+      "passed": true
+    },
+    {
+      "name": "Delta 3D C+S Median Deformed-Region NRMSE",
+      "threshold": "<= 0.15",
+      "actual": "0.0639",
+      "passed": true
+    },
+    {
+      "name": "Delta 3D C+S P90 Full-Grid NRMSE",
+      "threshold": "<= 0.15",
+      "actual": "0.0235",
+      "passed": true
+    },
+    {
+      "name": "Delta 2D C+S Median Full-Grid NRMSE",
+      "threshold": "<= 0.12",
+      "actual": "0.0302",
+      "passed": true
+    },
+    {
+      "name": "Delta 2D C+S Median Deformed-Region NRMSE",
+      "threshold": "<= 0.22",
+      "actual": "0.1069",
+      "passed": true
+    },
+    {
+      "name": "Delta 2D C+S P90 Full-Grid NRMSE",
+      "threshold": "<= 0.2",
+      "actual": "0.0457",
+      "passed": true
+    },
+    {
+      "name": "3D Disp u (3D C+S) Median Full-Grid Vec NRMSE",
+      "threshold": "<= 0.1",
+      "actual": "0.0197",
+      "passed": true
+    },
+    {
+      "name": "3D Disp u (3D C+S) Median Deformed-Region Vec NRMSE",
+      "threshold": "<= 0.2",
+      "actual": "0.0821",
+      "passed": true
+    },
+    {
+      "name": "3D Disp u (2D C+S) Median Full-Grid Vec NRMSE",
+      "threshold": "<= 0.15",
+      "actual": "0.0363",
+      "passed": true
+    },
+    {
+      "name": "3D Disp u (2D C+S) Median Deformed-Region Vec NRMSE",
+      "threshold": "<= 0.28",
+      "actual": "0.1389",
+      "passed": true
+    },
+    {
+      "name": "Regime Delta 2D C+S Def Med NRMSE (press)",
+      "threshold": "<= 0.25",
+      "actual": "0.1356",
+      "passed": true
+    },
+    {
+      "name": "Regime Delta 2D C+S Def Med NRMSE (slide)",
+      "threshold": "<= 0.25",
+      "actual": "0.1078",
+      "passed": true
+    },
+    {
+      "name": "Regime Delta 2D C+S Def Med NRMSE (twist)",
+      "threshold": "<= 0.25",
+      "actual": "0.1054",
+      "passed": true
+    }
+  ]
+}

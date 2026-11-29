@@ -1,0 +1,13 @@
+CMD: D:\Desktop\projects\segment_gaussian\dualtac_twin\.venv\Scripts\python.exe D:\Desktop\projects\segment_gaussian\dualtac_twin\scripts\m4\s403_pinhole_slab_test.py --config D:\Desktop\projects\segment_gaussian\dualtac_twin\configs\m4_optics_z05.yaml --work-dir D:\Desktop\projects\segment_gaussian\dualtac_twin\runs\m4_z05\cal_tests --out-json D:\Desktop\projects\segment_gaussian\dualtac_twin\reports\m4_z05\s403_pinhole_and_slab.json
+EXIT: 0
+
+--- STDOUT ---
+{
+  "passed": true,
+  "t1_max_px": 0.08540232164047741,
+  "t2_max_px": 0.06173062069535095,
+  "max_shift_px": 17.17135761039076
+}
+
+--- STDERR ---
+
