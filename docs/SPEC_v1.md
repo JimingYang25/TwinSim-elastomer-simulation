@@ -99,11 +99,11 @@ All items below remain **starting hypotheses, not measurements**, until confirme
 | Property | Initial value / status | Status |
 |---|---|---|
 | Camera count & type | Single internal USB RGB camera | Confirmed architecture |
-| Layer order | Camera → air → acrylic backing (~2 mm) → lower clear silicone (~5 mm) → embedded perforated paper (~2 mm below upper surface) → upper clear silicone (~2 mm) → external object | `user_reported` |
-| Mesh placement | Embedded perforated paper (< 0.1 mm thick) ~2 mm beneath upper contact surface; 16×16 equidistant circular apertures (1.5 mm diameter), completely encapsulated in silicone. Note: earlier `aperture_mask.png` (14×14) is a legacy illustration only | `user_reported` (pitch/margin or design randomization TBD before M2) |
+| Layer order | Camera → air → acrylic backing (~2 mm) → lower clear silicone (~6.42 mm) → embedded perforated elastomer film (0.08 mm, 0.50 mm below upper surface) → upper clear silicone (0.50 mm) → external object | `user_reported` (film depth confirmed 2026-11-28, §8 item 8; was ~2 mm upper / ~5 mm lower) |
+| Mesh placement | Embedded perforated elastomer film (< 0.1 mm thick) 0.50 mm beneath upper contact surface (mid-plane `z = -0.54 mm`); 16×16 equidistant circular apertures (1.5 mm diameter), completely encapsulated in silicone. Note: earlier `aperture_mask.png` (14×14) is a legacy illustration only | `user_reported` (pitch/margin or design randomization TBD before M2). Film depth `0.50 mm` confirmed as baseline (§8 item 8) |
 | Aperture fill | Completely encapsulated in clear silicone gel (zero air voids) | `user_reported` (resolves prior M2 aperture-fill blocker) |
 | Gel dimensions | **40 × 40 mm** square real sensor gel (`10×10×5 mm` used for M0/M1 solver tests only) | `user_reported` |
-| Gel thickness | **~7 mm** total thickness (~5 mm lower + ~2 mm upper over paper) | `user_reported` (exact tolerance unmeasured) |
+| Gel thickness | **~7 mm** total thickness (6.42 mm lower + 0.08 mm film + 0.50 mm upper) | `user_reported` (exact tolerance unmeasured) |
 | Aperture diameter & layout | **1.5 mm** diameter, **16 × 16** equidistant square grid (may randomize in design space) | `user_reported` diameter & count; pitch/margin TBD before M2 |
 | Mesh thickness | **< 0.1 mm** embedded perforated paper | `user_reported` upper bound (exact thickness & paper grade `unmeasured`) |
 | Gel elastic modulus | Unmeasured — blended Shore **0A : 5A ≈ 5:5 (1:1)** silicone gel (blend ratio may vary/randomize across design modifications; M0/M1 test 0.1 MPa) | `user_reported` blend; modulus `unmeasured` (calibrate in M6) |
@@ -120,7 +120,7 @@ All items below remain **starting hypotheses, not measurements**, until confirme
 
 ### 4.2 Physical Modeling Rules
 - The embedded perforated paper and its 16×16 apertures are completely encapsulated in clear silicone gel with zero air voids (`user_reported`).
-- Because thin perforated paper (< 0.1 mm, high in-plane modulus ~1–5 GPa) is embedded ~2 mm beneath the contact surface inside thick soft silicone (~7 mm), evaluate modeling the paper as a conforming codimensional shell (`NeoHookeanShell` + `DiscreteShellBending`) coupled to the 3D `StableNeoHookean` tet mesh versus ultra-thin 3D tetrahedra before building M2 geometry. If shell elements are used, M2 must demonstrate verified bonded mechanical coupling between the shell and surrounding silicone tetrahedra.
+- Because thin perforated paper (< 0.1 mm, high in-plane modulus ~1–5 GPa) is embedded beneath the contact surface inside thick soft silicone (~7 mm; ~2 mm assumed when this rule was written, 0.50 mm confirmed in §8 item 8), evaluate modeling the paper as a conforming codimensional shell (`NeoHookeanShell` + `DiscreteShellBending`) coupled to the 3D `StableNeoHookean` tet mesh versus ultra-thin 3D tetrahedra before building M2 geometry. If shell elements are used, M2 must demonstrate verified bonded mechanical coupling between the shell and surrounding silicone tetrahedra.
 - Bonded gel and mesh may be modeled via a conforming mesh with region-specific material parameters (or stitched interfaces).
 - Maintain a fixed physics topology across frames and a bijective mapping from FEM surface vertices to exported optical mesh vertices.
 - Never substitute 2D texture warping for 3D mechanical deformation.
@@ -259,9 +259,9 @@ Every milestone report must provide:
 
 ---
 
-## 8. M2 Revision Changelog (2026-11-27, User-Approved)
+## 8. Revision Changelog (M2 onward)
 
-Recorded from user responses prior to **M2 — Actual Gel–Film Structure**:
+Recorded from user responses from **M2 — Actual Gel–Film Structure** onward:
 
 1. **Acrylic base (`~2 mm` PMMA):** Confirmed hard rigid (`user_reported`); cannot deform mechanically in DualTac loading. Modeled as a rigidly fixed bottom plane (`z = -7.0 mm`, `is_fixed = 1` on all bottom nodes) with no deformable PMMA solid body. Optical refraction through PMMA remains scheduled for M4.
 2. **Embedded perforated polymer film (replacing "paper"):** Confirmed laser-cut flexible polymer film of unknown grade (`user_reported`; renamed "perforated polymer film" in M2 reports while preserving `paper` YAML/code key prefixes for continuity).
@@ -273,3 +273,8 @@ Recorded from user responses prior to **M2 — Actual Gel–Film Structure**:
 5. **M2 → M3 Decision (2026-11-27):** User approved Option A (conditional M2 approval, authorizing M3 on the coupled gel–film mechanics with M2 Attempt-1 `qc_m2.json` [23/25 PASS, 2 FAIL] preserved untouched and `foldover == 0` strictly enforced across M3).
 6. **Elastomeric Film Clarification (2026-11-28):** User clarified the laser-cut perforated polymer film is a highly deformable elastomeric material (`E ≈ 5–30 MPa`, TPU/latex/rubber-like, anchored at the potted `40 × 40 mm` shell wall) rather than stiff `2.0 GPa` PET. Preserved M3 (`2.0 GPa`, `reports/m3/`) untouched as an upper-bound reference and added soft-elastomer M2.5/M3 verification (`E_film = 15.0 MPa`, `ν = 0.45`, `ρ = 1200 kg/m³`, `t = 0.08 mm`, sweep `{5, 15, 30} MPa`) archived in `reports/m3_soft_film/`.
 7. **M3 Soft-Film Approval & M4 Optical Stack Confirmation (2026-11-28):** User approved `15.0 MPa` elastomeric film baseline and confirmed M4 optical stack defaults: `2.0 mm` PMMA acrylic backing (`n = 1.49`, `z ∈ [-9.0, -7.0] mm`), `7.0 mm` silicone (`n = 1.41`, `z ∈ [-7.0, 0.0] mm`), `T_CS = 30.0 mm` air gap to PMMA bottom (`z_cam = -39.0 mm`), matte-black opaque perforated elastomeric film (`z ∈ [-2.04, -1.96] mm`), `16` white LEDs from `LED_Frame_38mm_RevB_Gerber.zip` mounted at camera bottom level pointing `+Z`, plus SolidWorks 2026 COM export check for `Bottom_v3.SLDPRT` and `Sensor_Shell_v3_modified.SLDPRT`.
+8. **Film Depth `0.50 mm` (`z05`) Baseline & M4 Completion (2026-11-27/28):**
+   - **Geometry:** `0.50 mm` upper silicone over the film (`user_reported` in `configs/m3_soft_film_z05.yaml` and `configs/m4_optics_z05.yaml`): film `z ∈ [-0.58, -0.50] mm` (mid-plane `z = -0.54 mm`), `6.42 mm` lower silicone (`z ∈ [-7.00, -0.58] mm`), total gel `7.00 mm`; upper `0.50 mm` of side walls free, lower sides potted. All other parameters identical to the `15 MPa` soft-film baseline (item 7); mesh `92,411` verts / `497,520` tets with `n_up = 3`, `n_low = 6` through-thickness layers.
+   - **Results:** M3 (`reports/m3_soft_film_z05/`) PASS — `2D C+S` delta deformed-region median NRMSE `0.1069` (vs `0.0750` at `z = -2.0 mm`), max hole dilation `12.65%`, `foldover = 0`. M4 (`reports/m4_z05/`) PASS — Snell cross-check label agreement `99.983%`, aperture ID agreement `100%`, `object_xyz` median error `0.0102 mm`. The `z = -2.0 mm` runs (`reports/m3_soft_film/`, `reports/m4/`) are preserved unchanged and also PASS.
+   - **CAD status:** SolidWorks 2026 COM headless export timed out (90 s, UI/license wait); both M4 runs use `fallback_parametric` `40 × 40 mm` housing + Rev B LED frame geometry. STEP/STL exports of `Bottom_v3` and `Sensor_Shell_v3_modified` remain pending.
+   - **Decision (2026-11-28):** User confirmed `0.50 mm` upper gel (`z = -0.54 mm`) matches the physical sensor and is the M5 baseline (`configs/m3_soft_film_z05.yaml`, `configs/m4_optics_z05.yaml`). This supersedes the `z = -2.0 mm` film plane in items 2, 3 and 7; those runs remain as references. §4.1 updated accordingly.
